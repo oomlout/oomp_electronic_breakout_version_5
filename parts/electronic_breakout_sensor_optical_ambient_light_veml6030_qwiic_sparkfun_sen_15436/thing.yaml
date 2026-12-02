@@ -70,6 +70,8 @@ item_kind: breakout
 kwargs:
   breakout_pcb_height: 25.4
   breakout_pcb_width: 25.4
+  export_stl: true
+  filter: ''
   modes:
   - 3dpr
   mounting_hole_details:
@@ -118,13 +120,15 @@ kwargs:
     - -10.16
   mounting_layout: full_wrap
   mounting_lift: 3
+  navigation: true
   oobb_name: mounting_plate_default
   oomp_description_extra: ''
   oomp_description_main: mounting_plate_default_
+  oomp_mode: project
+  oomp_run: false
   overwrite: true
-  part_ids:
-  - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
   type: default_mounting_plate_default
+  wait_for_parts: true
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
@@ -451,6 +455,7 @@ oobb_details:
   scad_output: 3dpr_long_side
 oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -1098,6 +1103,7 @@ thing:
       - 0.0
       - 0.0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 59.0
@@ -2613,6 +2619,8 @@ thing:
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4.0
     modes:
     - 3dpr
@@ -2662,10 +2670,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - 0.0
     - 0.0
@@ -2673,6 +2682,7 @@ thing:
     save_type: none
     shape: oobb_plate
     type: positive
+    wait_for_parts: true
     width: 4.0
   - depth: 5
     pos:
@@ -2869,6 +2879,8 @@ thing:
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 6
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -2918,10 +2930,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - 10.16
     - 10.16
@@ -2934,10 +2947,13 @@ thing:
     save_type: none
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -2987,10 +3003,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - 10.16
     - 10.16
@@ -2999,10 +3016,13 @@ thing:
     save_type: none
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 6
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3052,10 +3072,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - -10.16
     - 10.16
@@ -3068,10 +3089,13 @@ thing:
     save_type: none
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3121,10 +3145,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - -10.16
     - 10.16
@@ -3133,10 +3158,13 @@ thing:
     save_type: none
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 6
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3186,10 +3214,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - 10.16
     - -10.16
@@ -3202,10 +3231,13 @@ thing:
     save_type: none
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3255,10 +3287,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - 10.16
     - -10.16
@@ -3267,10 +3300,13 @@ thing:
     save_type: none
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 6
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3320,10 +3356,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - -10.16
     - -10.16
@@ -3336,10 +3373,13 @@ thing:
     save_type: none
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3389,10 +3429,11 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     pos:
     - -10.16
     - -10.16
@@ -3401,9 +3442,10 @@ thing:
     save_type: none
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   components_string:
-  - oobb_plate_shape_positive_type_3_depth_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4.0_width_4.0_height
+  - oobb_plate_shape_positive_type_3_depth_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4.0_width_4.0_height
   - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-22.5_-1_pos
   - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-7.5_-1_pos
   - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_7.5_-1_pos
@@ -3428,14 +3470,14 @@ thing:
   - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_-15.0_-1_pos
   - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_0.0_-1_pos
   - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_15.0_-1_pos
-  - oobb_screw_countersunk_shape_negative_type_m2_5_radius_name_6_depth_10.16_10.16_0_pos_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_10.16_10.16_4.5_pos_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_3.25_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_5_radius_name_6_depth_-10.16_10.16_0_pos_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_-10.16_10.16_4.5_pos_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_3.25_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_5_radius_name_6_depth_10.16_-10.16_0_pos_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_10.16_-10.16_4.5_pos_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_3.25_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_5_radius_name_6_depth_-10.16_-10.16_0_pos_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_-10.16_-10.16_4.5_pos_'electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_3.25_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_5_radius_name_6_depth_10.16_10.16_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_10.16_10.16_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_3.25_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_5_radius_name_6_depth_-10.16_10.16_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_-10.16_10.16_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_3.25_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_5_radius_name_6_depth_10.16_-10.16_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_10.16_-10.16_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_3.25_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_5_radius_name_6_depth_-10.16_-10.16_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_-10.16_-10.16_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_25.4_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':3.048_'id':'h1:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h2:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':10.16}_{'diameter_mm':3.048_'id':'h3:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-10.16}_{'diameter_mm':3.048_'id':'h4:hole:1'_'package':'stand-off-tight'_'plated':false_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-10.16}_mounting_hole_details_m2_5_mounting_hole_radius_name_'m2_5'_'m2_5'_'m2_5'_'m2_5'_mounting_hole_radius_names_10.16_10.16_-10.16_10.16_10.16_-10.16_-10.16_-10.16_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_3.25_radius
   data_gaps:
   - Physical connector/pad map and coordinates not imported.
   - Located mounting holes and complete assembly/connector clearances not imported.
@@ -3473,6 +3515,8 @@ thing:
   kwargs:
     breakout_pcb_height: 25.4
     breakout_pcb_width: 25.4
+    export_stl: true
+    filter: ''
     modes:
     - 3dpr
     mounting_hole_details:
@@ -3521,14 +3565,16 @@ thing:
       - -10.16
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
     oomp_description_extra: ''
     oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
     save_type: none
     type: default_mounting_plate_default
+    wait_for_parts: true
   link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
   link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
   link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
@@ -3857,6 +3903,7 @@ thing:
     scad_output: 3dpr_long_side
   oobb_name: mounting_plate_default
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -4465,6 +4512,7 @@ thing:
   type_3: ambient_light
   type_4: veml6030
   url_chat: ''
+  wait_for_parts: true
   webpage: https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml6030-qwiic.html
   webpage_sparkfun: https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml6030-qwiic.html
 type_1: sensor
@@ -4472,5 +4520,6 @@ type_2: optical
 type_3: ambient_light
 type_4: veml6030
 url_chat: ''
+wait_for_parts: true
 webpage: https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml6030-qwiic.html
 webpage_sparkfun: https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml6030-qwiic.html

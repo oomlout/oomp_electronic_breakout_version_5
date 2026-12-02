@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="210.0000mm" height="297.0000mm"
+     viewBox="0 0 210.0000 297.0000">
+
+  <rect x="0" y="0" width="210.0000" height="297.0000" fill="white" stroke="none" />
+  <rect x="8.0000" y="8.0000" width="194.0000" height="281.0000" fill="none" stroke="#1A1A1A" stroke-width="0.35" />
+  <rect x="10.5000" y="10.5000" width="189.0000" height="276.0000" fill="none" stroke="#1A1A1A" stroke-width="0.7" />
+  <line x1="8.0000" y1="261.0000" x2="202.0000" y2="261.0000" stroke="#1A1A1A" stroke-width="0.35" />
+  <line x1="10.5000" y1="263.5000" x2="199.5000" y2="263.5000" stroke="#1A1A1A" stroke-width="0.7" />
+  <line x1="101.5000" y1="261.0000" x2="101.5000" y2="286.5000" stroke="#1A1A1A" stroke-width="0.35" />
+  <line x1="101.5000" y1="263.5000" x2="101.5000" y2="286.5000" stroke="#1A1A1A" stroke-width="0.7" />
+  <line x1="139.5000" y1="261.0000" x2="139.5000" y2="286.5000" stroke="#1A1A1A" stroke-width="0.35" />
+  <line x1="139.5000" y1="263.5000" x2="139.5000" y2="286.5000" stroke="#1A1A1A" stroke-width="0.7" />
+  <line x1="169.5000" y1="261.0000" x2="169.5000" y2="286.5000" stroke="#1A1A1A" stroke-width="0.35" />
+  <line x1="169.5000" y1="263.5000" x2="169.5000" y2="286.5000" stroke="#1A1A1A" stroke-width="0.7" />
+  <text x="13.5000" y="276.5000" font-family="Swis721 Blk BT, comic sans ms" font-size="5.5000" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1A1A1A" textLength="85.0000" lengthAdjust="spacingAndGlyphs">microcontroller</text>
+  <text x="104.5000" y="271.0000" font-family="Swis721 Blk BT, comic sans ms" font-size="2.8000" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1A1A1A">Dimensions</text>
+  <text x="104.5000" y="276.0000" font-family="Swis721 Blk BT, comic sans ms" font-size="3.5000" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1A1A1A">108.0 × 64.5 mm</text>
+  <text x="142.5000" y="271.0000" font-family="Swis721 Blk BT, comic sans ms" font-size="2.8000" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1A1A1A">Scale</text>
+  <text x="142.5000" y="276.0000" font-family="Swis721 Blk BT, comic sans ms" font-size="3.5000" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1A1A1A">1:1</text>
+  <text x="172.5000" y="271.0000" font-family="Swis721 Blk BT, comic sans ms" font-size="2.8000" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1A1A1A">Date</text>
+  <text x="172.5000" y="276.0000" font-family="Swis721 Blk BT, comic sans ms" font-size="3.5000" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1A1A1A">2026-11-29</text>
+  <g transform="translate(51.0000,102.2500) scale(1.000000)">
+    <rect x="4.0000" y="4.0000" width="100.0000" height="56.5000" fill="#ffffff" stroke="none" />
+      <rect x="45.0000" y="17.0000" width="18.0000" height="23.5000" fill="#22685b" stroke="#17483e" stroke-width="0.25" />
+      <text x="54.0000" y="9.0000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.1000" text-anchor="middle" dominant-baseline="middle" fill="#203b44">Tenstar ESP32-C6 SuperMini (pinout unverified)</text>
+      <text x="54.0000" y="13.0000" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.2000" text-anchor="middle" dominant-baseline="middle" fill="#52666b">18 x 23.5 mm nominal envelope | top view | +Y towards USB</text>
+      <text x="54.0000" y="52.5000" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.2000" text-anchor="middle" dominant-baseline="middle" fill="#52666b">Outline: unverified | holes: not verified</text>
+      <text x="54.0000" y="32.7500" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.4000" text-anchor="middle" dominant-baseline="middle" fill="#ffffff">PINOUT UNVERIFIED</text>
+    <title>Tenstar ESP32-C6 SuperMini (pinout unverified)</title><metadata>{"coordinate_system": {"origin": "centre_of_pcb_outline", "units": "mm", "view": "top_with_usb_at_positive_y", "x_positive": "right", "y_positive": "towards_usb"}, "dimensions_mm": {"assembled_height": null, "height": 23.5, "pcb_thickness": null, "scope": "nominal_catalogue_outline_not_measured", "source_id": "original_catalogue", "status": "unverified", "width": 18}, "data_gaps": ["Assembled component keepouts and USB insertion/cable envelopes have not been captured.", "No revision-specific primary Tenstar header drawing was established. Header GPIO assignments, pad centres and hole locations remain unknown; related SuperMini variants are not substituted."], "sources": [{"accessed": "2026-10-22", "id": "original_catalogue", "local_file": null, "scope": "Nominal dimensions and identity; not manufacturer verification", "title": "Original populate entries in this repository", "url": null}, {"accessed": "2026-10-22", "id": "chip_datasheet", "scope": "GPIO capabilities, electrical limits and strapping; not carrier geometry", "title": "chip_datasheet", "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"}, {"accessed": "2026-10-22", "id": "related_variant", "scope": "Related MakerGO C6 SuperMini has 25 pads, not proof of the Tenstar 20-contact board pinout", "title": "related_variant", "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/makergo_c6_supermini/pins_arduino.h"}]}</metadata>
+  </g>
+</svg>

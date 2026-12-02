@@ -99,43 +99,9 @@ name_space: electronic breakout microcontroller rp2040 pro micro 17 78 mm width 
   02 mm height 24 pin sparkfun dev 18288
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 PRO MICRO 17 78 MM WIDTH 33
   02 MM HEIGHT 24 PIN SPARKFUN DEV 18288
-oobb_details:
-- breakout_description: 17_78_mm_width_33_02_mm_height_24_pin
-  breakout_pcb_height: 33.02
-  breakout_pcb_width: 17.78
-  manufacturer: sparkfun_dev
-  oobb_name: mounting_plate_default
-  part_number: '18288'
-  taxonomy_1: electronic
-  taxonomy_14: sparkfun_dev
-  taxonomy_15: '18288'
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2040
-  taxonomy_5: pro_micro
-  taxonomy_6: 17_78_mm_width_33_02_mm_height_24_pin
-  type_1: microcontroller
-  type_2: rp2040
-  type_3: pro_micro
-- breakout_description: 17_78_mm_width_33_02_mm_height_24_pin
-  breakout_pcb_height: 33.02
-  breakout_pcb_width: 17.78
-  manufacturer: sparkfun_dev
-  oobb_name: mounting_plate_oobb
-  part_number: '18288'
-  scad_output: working_oobb
-  taxonomy_1: electronic
-  taxonomy_14: sparkfun_dev
-  taxonomy_15: '18288'
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2040
-  taxonomy_5: pro_micro
-  taxonomy_6: 17_78_mm_width_33_02_mm_height_24_pin
-  type_1: microcontroller
-  type_2: rp2040
-  type_3: pro_micro
+oobb_details: []
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -153,42 +119,7 @@ oomlout_ai_roboclick_1:
         33 02 mm height 24 pin sparkfun dev 18288
       name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 PRO MICRO 17 78 MM WIDTH
         33 02 MM HEIGHT 24 PIN SPARKFUN DEV 18288
-      oobb_details:
-      - breakout_description: 17_78_mm_width_33_02_mm_height_24_pin
-        breakout_pcb_height: 33.02
-        breakout_pcb_width: 17.78
-        manufacturer: sparkfun_dev
-        oobb_name: mounting_plate_default
-        part_number: '18288'
-        taxonomy_1: electronic
-        taxonomy_14: sparkfun_dev
-        taxonomy_15: '18288'
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2040
-        taxonomy_5: pro_micro
-        taxonomy_6: 17_78_mm_width_33_02_mm_height_24_pin
-        type_1: microcontroller
-        type_2: rp2040
-        type_3: pro_micro
-      - breakout_description: 17_78_mm_width_33_02_mm_height_24_pin
-        breakout_pcb_height: 33.02
-        breakout_pcb_width: 17.78
-        manufacturer: sparkfun_dev
-        oobb_name: mounting_plate_oobb
-        part_number: '18288'
-        scad_output: working_oobb
-        taxonomy_1: electronic
-        taxonomy_14: sparkfun_dev
-        taxonomy_15: '18288'
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2040
-        taxonomy_5: pro_micro
-        taxonomy_6: 17_78_mm_width_33_02_mm_height_24_pin
-        type_1: microcontroller
-        type_2: rp2040
-        type_3: pro_micro
+      oobb_details: []
       part_number: '18288'
       taxonomy_1: electronic
       taxonomy_10: ''
@@ -212,7 +143,7 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0

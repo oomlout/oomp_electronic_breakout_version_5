@@ -99,43 +99,9 @@ name_space: electronic breakout microcontroller rp2350a feather 22 86 mm width 5
   8 mm height 28 pin hstx adafruit 6000
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2350A FEATHER 22 86 MM WIDTH 50
   8 MM HEIGHT 28 PIN HSTX ADAFRUIT 6000
-oobb_details:
-- breakout_description: 22_86_mm_width_50_8_mm_height_28_pin
-  breakout_pcb_height: 50.8
-  breakout_pcb_width: 22.86
-  manufacturer: hstx_adafruit
-  oobb_name: mounting_plate_default
-  part_number: '6000'
-  taxonomy_1: electronic
-  taxonomy_14: hstx_adafruit
-  taxonomy_15: '6000'
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2350a
-  taxonomy_5: feather
-  taxonomy_6: 22_86_mm_width_50_8_mm_height_28_pin
-  type_1: microcontroller
-  type_2: rp2350a
-  type_3: feather
-- breakout_description: 22_86_mm_width_50_8_mm_height_28_pin
-  breakout_pcb_height: 50.8
-  breakout_pcb_width: 22.86
-  manufacturer: hstx_adafruit
-  oobb_name: mounting_plate_oobb
-  part_number: '6000'
-  scad_output: working_oobb
-  taxonomy_1: electronic
-  taxonomy_14: hstx_adafruit
-  taxonomy_15: '6000'
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2350a
-  taxonomy_5: feather
-  taxonomy_6: 22_86_mm_width_50_8_mm_height_28_pin
-  type_1: microcontroller
-  type_2: rp2350a
-  type_3: feather
+oobb_details: []
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -153,42 +119,7 @@ oomlout_ai_roboclick_1:
         50 8 mm height 28 pin hstx adafruit 6000
       name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2350A FEATHER 22 86 MM WIDTH
         50 8 MM HEIGHT 28 PIN HSTX ADAFRUIT 6000
-      oobb_details:
-      - breakout_description: 22_86_mm_width_50_8_mm_height_28_pin
-        breakout_pcb_height: 50.8
-        breakout_pcb_width: 22.86
-        manufacturer: hstx_adafruit
-        oobb_name: mounting_plate_default
-        part_number: '6000'
-        taxonomy_1: electronic
-        taxonomy_14: hstx_adafruit
-        taxonomy_15: '6000'
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2350a
-        taxonomy_5: feather
-        taxonomy_6: 22_86_mm_width_50_8_mm_height_28_pin
-        type_1: microcontroller
-        type_2: rp2350a
-        type_3: feather
-      - breakout_description: 22_86_mm_width_50_8_mm_height_28_pin
-        breakout_pcb_height: 50.8
-        breakout_pcb_width: 22.86
-        manufacturer: hstx_adafruit
-        oobb_name: mounting_plate_oobb
-        part_number: '6000'
-        scad_output: working_oobb
-        taxonomy_1: electronic
-        taxonomy_14: hstx_adafruit
-        taxonomy_15: '6000'
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2350a
-        taxonomy_5: feather
-        taxonomy_6: 22_86_mm_width_50_8_mm_height_28_pin
-        type_1: microcontroller
-        type_2: rp2350a
-        type_3: feather
+      oobb_details: []
       part_number: '6000'
       taxonomy_1: electronic
       taxonomy_10: ''
@@ -212,7 +143,7 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0

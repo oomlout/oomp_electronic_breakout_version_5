@@ -315,64 +315,8 @@ id: electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm
 id_no_class: electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000
 id_no_size: electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000
 id_no_type: electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000
-id_oobb: electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000
 interface_defaults_version: 1
 item_kind: breakout
-kwargs:
-  breakout_pcb_height: 50.8
-  breakout_pcb_width: 22.86
-  modes:
-  - 3dpr
-  mounting_hole_details:
-  - diameter_mm: 2.54
-    id: plain:1
-    package: plain
-    plated: false
-    source_id: mounting_cad
-    x_mm: 8.89
-    y_mm: -22.86
-  - diameter_mm: 2.54
-    id: plain:2
-    package: plain
-    plated: false
-    source_id: mounting_cad
-    x_mm: -8.89
-    y_mm: -22.86
-  - diameter_mm: 2.5
-    id: U$31:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad
-    x_mm: 8.89
-    y_mm: 22.86
-  - diameter_mm: 2.5
-    id: U$32:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad
-    x_mm: -8.89
-    y_mm: 22.86
-  mounting_hole_radius_name: m2
-  mounting_hole_radius_names:
-  - m2
-  - m2
-  - m2
-  - m2
-  mounting_holes:
-  - - 8.89
-    - -22.86
-  - - -8.89
-    - -22.86
-  - - 8.89
-    - 22.86
-  - - -8.89
-    - 22.86
-  mounting_lift: 3
-  oobb_name: mounting_plate_default
-  oomp_description_extra: ''
-  oomp_description_main: mounting_plate_default_
-  overwrite: true
-  type: default_mounting_plate_default
 lab_support:
   automatic_firmware_enable: false
   gpio_matrix_routing: false
@@ -701,10 +645,111 @@ oobb_details:
     - 22.86
   - - -8.89
     - 22.86
+  mounting_layout: full_wrap
   mounting_lift: 3
   oobb_name: mounting_plate_default
-oobb_name: mounting_plate_default
+- breakout_pcb_height: 50.8
+  breakout_pcb_width: 22.86
+  mounting_hole_details:
+  - diameter_mm: 2.54
+    id: plain:1
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: -22.86
+  - diameter_mm: 2.54
+    id: plain:2
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: -22.86
+  - diameter_mm: 2.5
+    id: U$31:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: 22.86
+  - diameter_mm: 2.5
+    id: U$32:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: 22.86
+  mounting_hole_radius_name: m2
+  mounting_hole_radius_names:
+  - m2
+  - m2
+  - m2
+  - m2
+  mounting_holes:
+  - - 8.89
+    - -22.86
+  - - -8.89
+    - -22.86
+  - - 8.89
+    - 22.86
+  - - -8.89
+    - 22.86
+  mounting_layout: short_sides
+  mounting_lift: 3
+  oobb_name: mounting_plate_default
+  scad_output: 3dpr_short_sides
+- breakout_pcb_height: 50.8
+  breakout_pcb_width: 22.86
+  mounting_hole_details:
+  - diameter_mm: 2.54
+    id: plain:1
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: -22.86
+  - diameter_mm: 2.54
+    id: plain:2
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: -22.86
+  - diameter_mm: 2.5
+    id: U$31:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: 22.86
+  - diameter_mm: 2.5
+    id: U$32:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: 22.86
+  mounting_hole_radius_name: m2
+  mounting_hole_radius_names:
+  - m2
+  - m2
+  - m2
+  - m2
+  mounting_holes:
+  - - 8.89
+    - -22.86
+  - - -8.89
+    - -22.86
+  - - 8.89
+    - 22.86
+  - - -8.89
+    - 22.86
+  mounting_layout: long_side
+  mounting_lift: 3
+  oobb_name: mounting_plate_default
+  scad_output: 3dpr_long_side
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -1272,8 +1317,109 @@ oomlout_ai_roboclick_1:
           - 22.86
         - - -8.89
           - 22.86
+        mounting_layout: full_wrap
         mounting_lift: 3
         oobb_name: mounting_plate_default
+      - breakout_pcb_height: 50.8
+        breakout_pcb_width: 22.86
+        mounting_hole_details:
+        - diameter_mm: 2.54
+          id: plain:1
+          package: plain
+          plated: false
+          source_id: mounting_cad
+          x_mm: 8.89
+          y_mm: -22.86
+        - diameter_mm: 2.54
+          id: plain:2
+          package: plain
+          plated: false
+          source_id: mounting_cad
+          x_mm: -8.89
+          y_mm: -22.86
+        - diameter_mm: 2.5
+          id: U$31:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: 8.89
+          y_mm: 22.86
+        - diameter_mm: 2.5
+          id: U$32:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: -8.89
+          y_mm: 22.86
+        mounting_hole_radius_name: m2
+        mounting_hole_radius_names:
+        - m2
+        - m2
+        - m2
+        - m2
+        mounting_holes:
+        - - 8.89
+          - -22.86
+        - - -8.89
+          - -22.86
+        - - 8.89
+          - 22.86
+        - - -8.89
+          - 22.86
+        mounting_layout: short_sides
+        mounting_lift: 3
+        oobb_name: mounting_plate_default
+        scad_output: 3dpr_short_sides
+      - breakout_pcb_height: 50.8
+        breakout_pcb_width: 22.86
+        mounting_hole_details:
+        - diameter_mm: 2.54
+          id: plain:1
+          package: plain
+          plated: false
+          source_id: mounting_cad
+          x_mm: 8.89
+          y_mm: -22.86
+        - diameter_mm: 2.54
+          id: plain:2
+          package: plain
+          plated: false
+          source_id: mounting_cad
+          x_mm: -8.89
+          y_mm: -22.86
+        - diameter_mm: 2.5
+          id: U$31:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: 8.89
+          y_mm: 22.86
+        - diameter_mm: 2.5
+          id: U$32:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: -8.89
+          y_mm: 22.86
+        mounting_hole_radius_name: m2
+        mounting_hole_radius_names:
+        - m2
+        - m2
+        - m2
+        - m2
+        mounting_holes:
+        - - 8.89
+          - -22.86
+        - - -8.89
+          - -22.86
+        - - 8.89
+          - 22.86
+        - - -8.89
+          - 22.86
+        mounting_layout: long_side
+        mounting_lift: 3
+        oobb_name: mounting_plate_default
+        scad_output: 3dpr_long_side
       part_number: '6000'
       pinout_scope: Listed expansion connectors and debug/test pads. USB socket contacts
         and component pads are excluded.
@@ -6488,7 +6634,6 @@ pins:
     type: power
     x_mm: 4.174
     y_mm: 13.478
-project_name: C:\gh\oomp_electronic_breakout_version_5
 schema_version: 1
 sources:
 - accessed: '2026-10-20'

@@ -99,43 +99,9 @@ name_space: electronic breakout microcontroller rp2040 zero 18 mm width 23 5 mm 
   20 pin waveshare rp2040 zero m
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 ZERO 18 MM WIDTH 23 5 MM HEIGHT
   20 PIN WAVESHARE RP2040 ZERO M
-oobb_details:
-- breakout_description: 18_mm_width_23_5_mm_height_20_pin
-  breakout_pcb_height: 23.5
-  breakout_pcb_width: 18
-  manufacturer: waveshare
-  oobb_name: mounting_plate_default
-  part_number: rp2040_zero_m
-  taxonomy_1: electronic
-  taxonomy_14: waveshare
-  taxonomy_15: rp2040_zero_m
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2040
-  taxonomy_5: zero
-  taxonomy_6: 18_mm_width_23_5_mm_height_20_pin
-  type_1: microcontroller
-  type_2: rp2040
-  type_3: zero
-- breakout_description: 18_mm_width_23_5_mm_height_20_pin
-  breakout_pcb_height: 23.5
-  breakout_pcb_width: 18
-  manufacturer: waveshare
-  oobb_name: mounting_plate_oobb
-  part_number: rp2040_zero_m
-  scad_output: working_oobb
-  taxonomy_1: electronic
-  taxonomy_14: waveshare
-  taxonomy_15: rp2040_zero_m
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2040
-  taxonomy_5: zero
-  taxonomy_6: 18_mm_width_23_5_mm_height_20_pin
-  type_1: microcontroller
-  type_2: rp2040
-  type_3: zero
+oobb_details: []
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -153,42 +119,7 @@ oomlout_ai_roboclick_1:
         mm height 20 pin waveshare rp2040 zero m
       name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 ZERO 18 MM WIDTH 23 5
         MM HEIGHT 20 PIN WAVESHARE RP2040 ZERO M
-      oobb_details:
-      - breakout_description: 18_mm_width_23_5_mm_height_20_pin
-        breakout_pcb_height: 23.5
-        breakout_pcb_width: 18
-        manufacturer: waveshare
-        oobb_name: mounting_plate_default
-        part_number: rp2040_zero_m
-        taxonomy_1: electronic
-        taxonomy_14: waveshare
-        taxonomy_15: rp2040_zero_m
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2040
-        taxonomy_5: zero
-        taxonomy_6: 18_mm_width_23_5_mm_height_20_pin
-        type_1: microcontroller
-        type_2: rp2040
-        type_3: zero
-      - breakout_description: 18_mm_width_23_5_mm_height_20_pin
-        breakout_pcb_height: 23.5
-        breakout_pcb_width: 18
-        manufacturer: waveshare
-        oobb_name: mounting_plate_oobb
-        part_number: rp2040_zero_m
-        scad_output: working_oobb
-        taxonomy_1: electronic
-        taxonomy_14: waveshare
-        taxonomy_15: rp2040_zero_m
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2040
-        taxonomy_5: zero
-        taxonomy_6: 18_mm_width_23_5_mm_height_20_pin
-        type_1: microcontroller
-        type_2: rp2040
-        type_3: zero
+      oobb_details: []
       part_number: rp2040_zero_m
       taxonomy_1: electronic
       taxonomy_10: ''
@@ -212,7 +143,7 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0

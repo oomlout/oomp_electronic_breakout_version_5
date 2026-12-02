@@ -34,6 +34,9 @@ Catalogue illustration; consult the source dimensions and datasheet for specific
 <summary>Full part metadata</summary>
 
 ```yaml
+assembly:
+  header_pitch_mm: null
+  headers: unspecified
 bip_39_2_word_array:
 - window
 - winner
@@ -67,11 +70,135 @@ bip_39_full_underscore: window_winner_mixture_wife_bread_winner_sudden_flush_lau
 breakout_description: 18_mm_width_23_5_mm_height_20_pins
 breakout_pcb_height: 23.5
 breakout_pcb_width: 18
+chip:
+  family: esp32_c6
+  identity_scope: catalogue_chip_or_module_label
+  oomp_id: null
+  part_number: esp32_c6
+  silicon_revision: null
+chip_resources:
+  clock_max_mhz: 160
+  cpu_core_count: 1
+  general_purpose_spi_controllers: 1
+  hardware_i2c_controllers: 1
+  hardware_uart_controllers: 2
+  pio_state_machines: 0
+  pwm_channels: 6
+  scope: silicon resources; board routing and firmware may reduce availability
+  source_id: chip_datasheet
+connectors: {}
+coordinate_system:
+  origin: centre_of_pcb_outline
+  units: mm
+  view: top_with_usb_at_positive_y
+  x_positive: right
+  y_positive: towards_usb
+data_gaps:
+- Assembled component keepouts and USB insertion/cable envelopes have not been captured.
+- No revision-specific primary Tenstar header drawing was established. Header GPIO
+  assignments, pad centres and hole locations remain unknown; related SuperMini variants
+  are not substituted.
+default_interfaces:
+  i2c:
+    api: null
+    basis: unknown
+    framework: null
+    notes:
+    - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+      named board or generic SoC default.
+    peripheral: null
+    pin_keys:
+      scl: []
+      sda: []
+    protocol: i2c
+    scl_gpio: null
+    sda_gpio: null
+    signal_status:
+      scl: unverified
+      sda: unverified
+    source_ids: []
+    status: unverified
+    variant: null
+    variant_scope: unverified_carrier
+  spi:
+    api: null
+    basis: unknown
+    framework: null
+    miso_gpio: null
+    mosi_gpio: null
+    notes:
+    - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+      named board or generic SoC default.
+    peripheral: null
+    pin_keys:
+      miso: []
+      mosi: []
+      sck: []
+      ss: []
+    protocol: spi
+    sck_gpio: null
+    signal_status:
+      miso: unverified
+      mosi: unverified
+      sck: unverified
+      ss: unverified
+    source_ids: []
+    ss_gpio: null
+    status: unverified
+    variant: null
+    variant_scope: unverified_carrier
+  uart:
+    api: null
+    basis: unknown
+    framework: null
+    notes:
+    - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+      named board or generic SoC default.
+    peripheral: null
+    pin_keys:
+      rx: []
+      tx: []
+    protocol: uart
+    rx_gpio: null
+    signal_status:
+      rx: unverified
+      tx: unverified
+    source_ids: []
+    status: unverified
+    tx_gpio: null
+    variant: null
+    variant_scope: unverified_carrier
+dimensions_mm:
+  assembled_height: null
+  height: 23.5
+  pcb_thickness: null
+  scope: nominal_catalogue_outline_not_measured
+  source_id: original_catalogue
+  status: unverified
+  width: 18
 directory: parts/electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
+electrical:
+  gpio_5v_tolerant: false
+  logic_voltage_v: 3.3
+  source_id: chip_datasheet
+  usb_connector: null
+form_factor: supermini_20_pin
+gpio_summary:
+  analog_candidates: []
+  automatic_firmware_enable: false
+  exposed: []
+  general_io_candidates: []
 id: electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
 id_no_class: electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
 id_no_size: electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
 id_no_type: electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
+interface_defaults_version: 1
+item_kind: breakout
+lab_support:
+  automatic_firmware_enable: false
+  gpio_matrix_routing: true
+  requires_reviewed_board_profile: true
+  status: catalogue_reference_only
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
@@ -85,6 +212,13 @@ md5_6: fb7f7e
 md5_6_alpha: 9t9q6
 md5_6_alpha_upper: 9T9Q6
 md5_6_upper: FB7F7E
+memory:
+  external_flash_bytes: null
+  psram_bytes: null
+mounting_hole_candidates: []
+mounting_hole_details: []
+mounting_hole_status: not_verified
+mounting_holes: []
 name: Electronic Breakout Microcontroller Esp32 C6 Supermini 20 Pin 18 Mm Width 23
   5 Mm Height 20 Pins Tenstar Esp32 C6 Supermini
 name_no_class: Electronic Breakout Microcontroller Esp32 C6 Supermini 20 Pin 18 Mm
@@ -95,101 +229,201 @@ name_no_type: Electronic Breakout Microcontroller Esp32 C6 Supermini 20 Pin 18 M
   Width 23 5 Mm Height 20 Pins Tenstar Esp32 C6 Supermini
 name_proper: Electronic Breakout Microcontroller Esp32 C6 Supermini 20 Pin 18 Mm Width
   23 5 Mm Height 20 Pins Tenstar Esp32 C6 Supermini
+name_readable: Tenstar ESP32-C6 SuperMini (pinout unverified)
 name_space: electronic breakout microcontroller esp32 c6 supermini 20 pin 18 mm width
   23 5 mm height 20 pins tenstar esp32 c6 supermini
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 C6 SUPERMINI 20 PIN 18 MM WIDTH
   23 5 MM HEIGHT 20 PINS TENSTAR ESP32 C6 SUPERMINI
-oobb_details:
-- breakout_description: 18_mm_width_23_5_mm_height_20_pins
-  breakout_pcb_height: 23.5
-  breakout_pcb_width: 18
-  manufacturer: tenstar
-  oobb_name: mounting_plate_default
-  part_number: esp32_c6_supermini
-  taxonomy_1: electronic
-  taxonomy_14: tenstar
-  taxonomy_15: esp32_c6_supermini
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: esp32_c6
-  taxonomy_5: supermini_20_pin
-  taxonomy_6: 18_mm_width_23_5_mm_height_20_pins
-  type_1: microcontroller
-  type_2: esp32_c6
-  type_3: supermini_20_pin
-- breakout_description: 18_mm_width_23_5_mm_height_20_pins
-  breakout_pcb_height: 23.5
-  breakout_pcb_width: 18
-  manufacturer: tenstar
-  oobb_name: mounting_plate_oobb
-  part_number: esp32_c6_supermini
-  scad_output: working_oobb
-  taxonomy_1: electronic
-  taxonomy_14: tenstar
-  taxonomy_15: esp32_c6_supermini
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: esp32_c6
-  taxonomy_5: supermini_20_pin
-  taxonomy_6: 18_mm_width_23_5_mm_height_20_pins
-  type_1: microcontroller
-  type_2: esp32_c6
-  type_3: supermini_20_pin
+notes: []
+onboard_gpio_connections: []
+oobb_details: []
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly:
+        header_pitch_mm: null
+        headers: unspecified
       breakout_description: 18_mm_width_23_5_mm_height_20_pins
       breakout_pcb_height: 23.5
       breakout_pcb_width: 18
+      chip:
+        family: esp32_c6
+        identity_scope: catalogue_chip_or_module_label
+        oomp_id: null
+        part_number: esp32_c6
+        silicon_revision: null
+      chip_resources:
+        clock_max_mhz: 160
+        cpu_core_count: 1
+        general_purpose_spi_controllers: 1
+        hardware_i2c_controllers: 1
+        hardware_uart_controllers: 2
+        pio_state_machines: 0
+        pwm_channels: 6
+        scope: silicon resources; board routing and firmware may reduce availability
+        source_id: chip_datasheet
+      connectors: {}
+      coordinate_system:
+        origin: centre_of_pcb_outline
+        units: mm
+        view: top_with_usb_at_positive_y
+        x_positive: right
+        y_positive: towards_usb
+      data_gaps:
+      - Assembled component keepouts and USB insertion/cable envelopes have not been
+        captured.
+      - No revision-specific primary Tenstar header drawing was established. Header
+        GPIO assignments, pad centres and hole locations remain unknown; related SuperMini
+        variants are not substituted.
+      default_interfaces:
+        i2c:
+          api: null
+          basis: unknown
+          framework: null
+          notes:
+          - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+            named board or generic SoC default.
+          peripheral: null
+          pin_keys:
+            scl: []
+            sda: []
+          protocol: i2c
+          scl_gpio: null
+          sda_gpio: null
+          signal_status:
+            scl: unverified
+            sda: unverified
+          source_ids: []
+          status: unverified
+          variant: null
+          variant_scope: unverified_carrier
+        spi:
+          api: null
+          basis: unknown
+          framework: null
+          miso_gpio: null
+          mosi_gpio: null
+          notes:
+          - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+            named board or generic SoC default.
+          peripheral: null
+          pin_keys:
+            miso: []
+            mosi: []
+            sck: []
+            ss: []
+          protocol: spi
+          sck_gpio: null
+          signal_status:
+            miso: unverified
+            mosi: unverified
+            sck: unverified
+            ss: unverified
+          source_ids: []
+          ss_gpio: null
+          status: unverified
+          variant: null
+          variant_scope: unverified_carrier
+        uart:
+          api: null
+          basis: unknown
+          framework: null
+          notes:
+          - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+            named board or generic SoC default.
+          peripheral: null
+          pin_keys:
+            rx: []
+            tx: []
+          protocol: uart
+          rx_gpio: null
+          signal_status:
+            rx: unverified
+            tx: unverified
+          source_ids: []
+          status: unverified
+          tx_gpio: null
+          variant: null
+          variant_scope: unverified_carrier
+      dimensions_mm:
+        assembled_height: null
+        height: 23.5
+        pcb_thickness: null
+        scope: nominal_catalogue_outline_not_measured
+        source_id: original_catalogue
+        status: unverified
+        width: 18
       directory: parts\electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
+      electrical:
+        gpio_5v_tolerant: false
+        logic_voltage_v: 3.3
+        source_id: chip_datasheet
+        usb_connector: null
+      form_factor: supermini_20_pin
+      gpio_summary:
+        analog_candidates: []
+        automatic_firmware_enable: false
+        exposed: []
+        general_io_candidates: []
+      interface_defaults_version: 1
+      item_kind: breakout
+      lab_support:
+        automatic_firmware_enable: false
+        gpio_matrix_routing: true
+        requires_reviewed_board_profile: true
+        status: catalogue_reference_only
       manufacturer: tenstar
+      memory:
+        external_flash_bytes: null
+        psram_bytes: null
+      mounting_hole_candidates: []
+      mounting_hole_details: []
+      mounting_hole_status: not_verified
+      mounting_holes: []
       name: electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
       name_proper: Electronic Breakout Microcontroller Esp32 C6 Supermini 20 Pin 18
         Mm Width 23 5 Mm Height 20 Pins Tenstar Esp32 C6 Supermini
+      name_readable: Tenstar ESP32-C6 SuperMini (pinout unverified)
       name_space: electronic breakout microcontroller esp32 c6 supermini 20 pin 18
         mm width 23 5 mm height 20 pins tenstar esp32 c6 supermini
       name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 C6 SUPERMINI 20 PIN 18
         MM WIDTH 23 5 MM HEIGHT 20 PINS TENSTAR ESP32 C6 SUPERMINI
-      oobb_details:
-      - breakout_description: 18_mm_width_23_5_mm_height_20_pins
-        breakout_pcb_height: 23.5
-        breakout_pcb_width: 18
-        manufacturer: tenstar
-        oobb_name: mounting_plate_default
-        part_number: esp32_c6_supermini
-        taxonomy_1: electronic
-        taxonomy_14: tenstar
-        taxonomy_15: esp32_c6_supermini
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: esp32_c6
-        taxonomy_5: supermini_20_pin
-        taxonomy_6: 18_mm_width_23_5_mm_height_20_pins
-        type_1: microcontroller
-        type_2: esp32_c6
-        type_3: supermini_20_pin
-      - breakout_description: 18_mm_width_23_5_mm_height_20_pins
-        breakout_pcb_height: 23.5
-        breakout_pcb_width: 18
-        manufacturer: tenstar
-        oobb_name: mounting_plate_oobb
-        part_number: esp32_c6_supermini
-        scad_output: working_oobb
-        taxonomy_1: electronic
-        taxonomy_14: tenstar
-        taxonomy_15: esp32_c6_supermini
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: esp32_c6
-        taxonomy_5: supermini_20_pin
-        taxonomy_6: 18_mm_width_23_5_mm_height_20_pins
-        type_1: microcontroller
-        type_2: esp32_c6
-        type_3: supermini_20_pin
+      notes: []
+      onboard_gpio_connections: []
+      oobb_details: []
       part_number: esp32_c6_supermini
+      pinout_scope: Expansion connectors and explicitly listed test pads; USB socket
+        contacts excluded.
+      pinout_status: not_established
+      pins: {}
+      schema_version: 1
+      sources:
+      - accessed: '2026-10-22'
+        id: original_catalogue
+        local_file: null
+        scope: Nominal dimensions and identity; not manufacturer verification
+        title: Original populate entries in this repository
+        url: null
+      - accessed: '2026-10-22'
+        id: chip_datasheet
+        scope: GPIO capabilities, electrical limits and strapping; not carrier geometry
+        title: chip_datasheet
+        url: https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf
+      - accessed: '2026-10-22'
+        id: related_variant
+        scope: Related MakerGO C6 SuperMini has 25 pads, not proof of the Tenstar
+          20-contact board pinout
+        title: related_variant
+        url: https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/makergo_c6_supermini/pins_arduino.h
+      svg_details:
+        height: 23.5
+        stylesheet: microcontroller
+        svg_name: microcontroller
+        width: 18
       taxonomy_1: electronic
       taxonomy_10: ''
       taxonomy_11: ''
@@ -212,12 +446,40 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini
 part_number: esp32_c6_supermini
+pinout_scope: Expansion connectors and explicitly listed test pads; USB socket contacts
+  excluded.
+pinout_status: not_established
+pins: {}
+schema_version: 1
+sources:
+- accessed: '2026-10-22'
+  id: original_catalogue
+  local_file: null
+  scope: Nominal dimensions and identity; not manufacturer verification
+  title: Original populate entries in this repository
+  url: null
+- accessed: '2026-10-22'
+  id: chip_datasheet
+  scope: GPIO capabilities, electrical limits and strapping; not carrier geometry
+  title: chip_datasheet
+  url: https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf
+- accessed: '2026-10-22'
+  id: related_variant
+  scope: Related MakerGO C6 SuperMini has 25 pads, not proof of the Tenstar 20-contact
+    board pinout
+  title: related_variant
+  url: https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/makergo_c6_supermini/pins_arduino.h
+svg_details:
+  height: 23.5
+  stylesheet: microcontroller
+  svg_name: microcontroller
+  width: 18
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

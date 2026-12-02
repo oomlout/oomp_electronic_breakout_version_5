@@ -99,43 +99,9 @@ name_space: electronic breakout microcontroller rp2350a pico 21 mm width 51 mm h
   40 pin raspberry pi pico 2 with headers
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2350A PICO 21 MM WIDTH 51 MM HEIGHT
   40 PIN RASPBERRY PI PICO 2 WITH HEADERS
-oobb_details:
-- breakout_description: 21_mm_width_51_mm_height_40_pin
-  breakout_pcb_height: 51
-  breakout_pcb_width: 21
-  manufacturer: raspberry_pi
-  oobb_name: mounting_plate_default
-  part_number: pico_2_with_headers
-  taxonomy_1: electronic
-  taxonomy_14: raspberry_pi
-  taxonomy_15: pico_2_with_headers
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2350a
-  taxonomy_5: pico
-  taxonomy_6: 21_mm_width_51_mm_height_40_pin
-  type_1: microcontroller
-  type_2: rp2350a
-  type_3: pico
-- breakout_description: 21_mm_width_51_mm_height_40_pin
-  breakout_pcb_height: 51
-  breakout_pcb_width: 21
-  manufacturer: raspberry_pi
-  oobb_name: mounting_plate_oobb
-  part_number: pico_2_with_headers
-  scad_output: working_oobb
-  taxonomy_1: electronic
-  taxonomy_14: raspberry_pi
-  taxonomy_15: pico_2_with_headers
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2350a
-  taxonomy_5: pico
-  taxonomy_6: 21_mm_width_51_mm_height_40_pin
-  type_1: microcontroller
-  type_2: rp2350a
-  type_3: pico
+oobb_details: []
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -153,42 +119,7 @@ oomlout_ai_roboclick_1:
         mm height 40 pin raspberry pi pico 2 with headers
       name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2350A PICO 21 MM WIDTH 51
         MM HEIGHT 40 PIN RASPBERRY PI PICO 2 WITH HEADERS
-      oobb_details:
-      - breakout_description: 21_mm_width_51_mm_height_40_pin
-        breakout_pcb_height: 51
-        breakout_pcb_width: 21
-        manufacturer: raspberry_pi
-        oobb_name: mounting_plate_default
-        part_number: pico_2_with_headers
-        taxonomy_1: electronic
-        taxonomy_14: raspberry_pi
-        taxonomy_15: pico_2_with_headers
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2350a
-        taxonomy_5: pico
-        taxonomy_6: 21_mm_width_51_mm_height_40_pin
-        type_1: microcontroller
-        type_2: rp2350a
-        type_3: pico
-      - breakout_description: 21_mm_width_51_mm_height_40_pin
-        breakout_pcb_height: 51
-        breakout_pcb_width: 21
-        manufacturer: raspberry_pi
-        oobb_name: mounting_plate_oobb
-        part_number: pico_2_with_headers
-        scad_output: working_oobb
-        taxonomy_1: electronic
-        taxonomy_14: raspberry_pi
-        taxonomy_15: pico_2_with_headers
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2350a
-        taxonomy_5: pico
-        taxonomy_6: 21_mm_width_51_mm_height_40_pin
-        type_1: microcontroller
-        type_2: rp2350a
-        type_3: pico
+      oobb_details: []
       part_number: pico_2_with_headers
       taxonomy_1: electronic
       taxonomy_10: ''
@@ -212,7 +143,7 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0

@@ -128,6 +128,7 @@ notes:
 - 'Analog-only exception: three XYZ voltage outputs and no I2C interface.'
 oobb_details: []
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false

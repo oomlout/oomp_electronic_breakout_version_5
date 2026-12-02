@@ -73,6 +73,8 @@ item_kind: breakout
 kwargs:
   breakout_pcb_height: 30.48
   breakout_pcb_width: 25.4
+  export_stl: true
+  filter: ''
   modes:
   - 3dpr
   mounting_hole_details:
@@ -121,14 +123,16 @@ kwargs:
     - 12.7
   mounting_layout: long_side
   mounting_lift: 3
+  navigation: true
   oobb_name: mounting_plate_default
   oomp_description_extra: ''
   oomp_description_main: mounting_plate_default_
+  oomp_mode: project
+  oomp_run: false
   overwrite: true
-  part_ids:
-  - electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
   scad_output: 3dpr_long_side
   type: default_mounting_plate_default
+  wait_for_parts: true
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
@@ -459,6 +463,7 @@ oobb_details:
   scad_output: 3dpr_long_side
 oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -1086,5 +1091,6 @@ type_2: encoder
 type_3: rotary
 type_4: qwiic_twist
 url_chat: ''
+wait_for_parts: true
 webpage: https://www.sparkfun.com/sparkfun-qwiic-twist-rgb-rotary-encoder-breakout.html
 webpage_sparkfun: https://www.sparkfun.com/sparkfun-qwiic-twist-rgb-rotary-encoder-breakout.html

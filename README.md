@@ -15,7 +15,7 @@ Representative example: Electronic Breakout Input Remote Control Servo Tester 18
 
 ## Parts
 
-Browse **105 records** in the [part folders](parts/).
+Browse **116 records** in the [part folders](parts/).
 
 ## Assembly
 

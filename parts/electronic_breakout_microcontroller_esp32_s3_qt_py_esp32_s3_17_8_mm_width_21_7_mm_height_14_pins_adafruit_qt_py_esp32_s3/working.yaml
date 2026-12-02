@@ -1,3 +1,6 @@
+assembly:
+    header_pitch_mm: 2.54
+    headers: without_headers
 bip_39_2_word_array:
 - sail
 - nominee
@@ -29,13 +32,225 @@ bip_39_full_space: sail nominee rice live glass grid tumble famous comic tooth o
     melody
 bip_39_full_underscore: sail_nominee_rice_live_glass_grid_tumble_famous_comic_tooth_outer_melody
 breakout_description: 17_8_mm_width_21_7_mm_height_14_pins
-breakout_pcb_height: 21.7
-breakout_pcb_width: 17.8
+breakout_pcb_height: 20.701
+breakout_pcb_width: 17.78
+chip:
+    family: esp32_s3
+    identity_scope: catalogue_chip_or_module_label
+    oomp_id: null
+    part_number: esp32_s3
+    silicon_revision: null
+chip_resources:
+    clock_max_mhz: 240
+    cpu_core_count: 2
+    general_purpose_spi_controllers: 2
+    hardware_i2c_controllers: 2
+    hardware_uart_controllers: 3
+    pio_state_machines: 0
+    pwm_channels: 8
+    scope: silicon resources; board routing and firmware may reduce availability
+    source_id: chip_datasheet
+connectors: {}
+coordinate_system:
+    origin: centre_of_pcb_outline
+    units: mm
+    view: top_with_usb_at_positive_y
+    x_positive: right
+    y_positive: towards_usb
+data_gaps:
+- Assembled component keepouts and USB insertion/cable envelopes have not been captured.
+- Catalogue lacks a numeric QT Py S3 SKU; flash/PSRAM configuration must be selected
+    before flashing.
+- Chip package/module pad numbers are not fully transcribed; null chip_pin_number
+    values must not be replaced with carrier-header numbers.
+default_interfaces:
+    i2c:
+        api: Wire
+        basis: framework_defaults
+        framework: arduino-esp32
+        notes: []
+        peripheral: null
+        pin_keys:
+            scl:
+            - JP1_6
+            - JP1_6C
+            sda:
+            - JP1_5
+            - JP1_5C
+        protocol: i2c
+        scl_gpio: 6
+        sda_gpio: 7
+        signal_status:
+            scl: mapped
+            sda: mapped
+        source_ids:
+        - interface_variant
+        - interface_variant_other_sku
+        - interface_board_selection
+        - interface_runtime_i2c
+        status: documented
+        variant: adafruit_qtpy_esp32s3_n4r2
+        variant_scope: board_variant
+    i2c_secondary:
+        api: Wire1
+        basis: framework_defaults
+        framework: arduino-esp32
+        notes:
+        - Separate STEMMA QT connector bus.
+        peripheral: null
+        pin_keys:
+            scl:
+            - CONN1_4
+            sda:
+            - CONN1_3
+        protocol: i2c
+        scl_gpio: 40
+        sda_gpio: 41
+        signal_status:
+            scl: mapped
+            sda: mapped
+        source_ids:
+        - interface_variant
+        - interface_variant_other_sku
+        - interface_board_selection
+        - interface_runtime_i2c
+        status: documented
+        variant: adafruit_qtpy_esp32s3_n4r2
+        variant_scope: board_variant
+    spi:
+        api: SPI
+        basis: framework_defaults
+        framework: arduino-esp32
+        miso_gpio: 37
+        mosi_gpio: 35
+        notes:
+        - ss is the framework chip-select alias/default, not an automatically asserted
+            CS. Select and drive CS as required by the peripheral and library.
+        peripheral: null
+        pin_keys:
+            miso:
+            - JP3_3
+            - JP3_3C
+            mosi:
+            - JP3_4
+            - JP3_4C
+            sck:
+            - JP3_2
+            - JP3_2C
+            ss: []
+        protocol: spi
+        sck_gpio: 36
+        signal_status:
+            miso: mapped
+            mosi: mapped
+            sck: mapped
+            ss: not_in_pinout
+        source_ids:
+        - interface_variant
+        - interface_variant_other_sku
+        - interface_board_selection
+        - interface_runtime_spi
+        ss_gpio: 42
+        status: documented
+        variant: adafruit_qtpy_esp32s3_n4r2
+        variant_scope: board_variant
+    uart:
+        api: null
+        basis: framework_pin_aliases
+        framework: arduino-esp32
+        notes:
+        - UART GPIOs are distinct from USB CDC/USB Serial. The meaning of Serial depends
+            on the core and USB build settings.
+        - TX/RX are board variant aliases. Pass the GPIOs explicitly to the selected
+            HardwareSerial instance; no-argument pin selection can use SoC UART defaults
+            instead.
+        peripheral: null
+        pin_keys:
+            rx:
+            - JP3_1
+            - JP3_1C
+            tx:
+            - JP1_7
+            - JP1_7C
+        protocol: uart
+        rx_gpio: 16
+        signal_status:
+            rx: mapped
+            tx: mapped
+        source_ids:
+        - interface_variant
+        - interface_variant_other_sku
+        - interface_board_selection
+        - interface_runtime_uart
+        status: documented
+        tx_gpio: 5
+        variant: adafruit_qtpy_esp32s3_n4r2
+        variant_scope: board_variant
+dimensions_mm:
+    assembled_height: null
+    height: 20.701
+    pcb_thickness: null
+    scope: pcb_outline_excludes_usb_overhang
+    source_id: cad
+    status: manufacturer_cad
+    width: 17.78
 directory: parts/electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
+electrical:
+    gpio_5v_tolerant: false
+    logic_voltage_v: 3.3
+    source_id: chip_datasheet
+    usb_connector: usb_c
+form_factor: qt_py_esp32_s3
+gpio_summary:
+    analog_candidates:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 16
+    - 17
+    - 18
+    automatic_firmware_enable: false
+    exposed:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 16
+    - 17
+    - 18
+    - 35
+    - 36
+    - 37
+    - 40
+    - 41
+    general_io_candidates:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 16
+    - 17
+    - 18
+    - 35
+    - 36
+    - 37
+    - 40
+    - 41
 id: electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
 id_no_class: electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
 id_no_size: electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
 id_no_type: electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
+interface_defaults_version: 1
+item_kind: breakout
+lab_support:
+    automatic_firmware_enable: false
+    gpio_matrix_routing: true
+    requires_reviewed_board_profile: true
+    status: catalogue_reference_only
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
@@ -49,6 +264,13 @@ md5_6: be32be
 md5_6_alpha: 7f5xa
 md5_6_alpha_upper: 7F5XA
 md5_6_upper: BE32BE
+memory:
+    external_flash_bytes: null
+    psram_bytes: null
+mounting_hole_candidates: []
+mounting_hole_details: []
+mounting_hole_status: none_in_manufacturer_cad
+mounting_holes: []
 name: Electronic Breakout Microcontroller Esp32 S3 Qt Py Esp32 S3 17 8 Mm Width 21
     7 Mm Height 14 Pins Adafruit Qt Py Esp32 S3
 name_no_class: Electronic Breakout Microcontroller Esp32 S3 Qt Py Esp32 S3 17 8 Mm
@@ -59,101 +281,1583 @@ name_no_type: Electronic Breakout Microcontroller Esp32 S3 Qt Py Esp32 S3 17 8 M
     Width 21 7 Mm Height 14 Pins Adafruit Qt Py Esp32 S3
 name_proper: Electronic Breakout Microcontroller Esp32 S3 Qt Py Esp32 S3 17 8 Mm Width
     21 7 Mm Height 14 Pins Adafruit Qt Py Esp32 S3
+name_readable: Adafruit QT Py ESP32-S3 (memory SKU unresolved)
 name_space: electronic breakout microcontroller esp32 s3 qt py esp32 s3 17 8 mm width
     21 7 mm height 14 pins adafruit qt py esp32 s3
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 S3 QT PY ESP32 S3 17 8 MM WIDTH
     21 7 MM HEIGHT 14 PINS ADAFRUIT QT PY ESP32 S3
-oobb_details:
--   breakout_description: 17_8_mm_width_21_7_mm_height_14_pins
-    breakout_pcb_height: 21.7
-    breakout_pcb_width: 17.8
-    manufacturer: adafruit
-    oobb_name: mounting_plate_default
-    part_number: qt_py_esp32_s3
-    taxonomy_1: electronic
-    taxonomy_14: adafruit
-    taxonomy_15: qt_py_esp32_s3
-    taxonomy_2: breakout
-    taxonomy_3: microcontroller
-    taxonomy_4: esp32_s3
-    taxonomy_5: qt_py_esp32_s3
-    taxonomy_6: 17_8_mm_width_21_7_mm_height_14_pins
-    type_1: microcontroller
-    type_2: esp32_s3
-    type_3: qt_py_esp32_s3
--   breakout_description: 17_8_mm_width_21_7_mm_height_14_pins
-    breakout_pcb_height: 21.7
-    breakout_pcb_width: 17.8
-    manufacturer: adafruit
-    oobb_name: mounting_plate_oobb
-    part_number: qt_py_esp32_s3
-    scad_output: working_oobb
-    taxonomy_1: electronic
-    taxonomy_14: adafruit
-    taxonomy_15: qt_py_esp32_s3
-    taxonomy_2: breakout
-    taxonomy_3: microcontroller
-    taxonomy_4: esp32_s3
-    taxonomy_5: qt_py_esp32_s3
-    taxonomy_6: 17_8_mm_width_21_7_mm_height_14_pins
-    type_1: microcontroller
-    type_2: esp32_s3
-    type_3: qt_py_esp32_s3
+notes: []
+onboard_gpio_connections:
+-   function: neopix_pwr
+    gpio: 38
+    source_id: cad_schematic
+oobb_details: []
 oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     -   command: text_jinja_template
         convert_to_pdf: false
         convert_to_png: false
         dict_data:
+            assembly:
+                header_pitch_mm: 2.54
+                headers: without_headers
             breakout_description: 17_8_mm_width_21_7_mm_height_14_pins
-            breakout_pcb_height: 21.7
-            breakout_pcb_width: 17.8
+            breakout_pcb_height: 20.701
+            breakout_pcb_width: 17.78
+            chip:
+                family: esp32_s3
+                identity_scope: catalogue_chip_or_module_label
+                oomp_id: null
+                part_number: esp32_s3
+                silicon_revision: null
+            chip_resources:
+                clock_max_mhz: 240
+                cpu_core_count: 2
+                general_purpose_spi_controllers: 2
+                hardware_i2c_controllers: 2
+                hardware_uart_controllers: 3
+                pio_state_machines: 0
+                pwm_channels: 8
+                scope: silicon resources; board routing and firmware may reduce availability
+                source_id: chip_datasheet
+            connectors: {}
+            coordinate_system:
+                origin: centre_of_pcb_outline
+                units: mm
+                view: top_with_usb_at_positive_y
+                x_positive: right
+                y_positive: towards_usb
+            data_gaps:
+            - Assembled component keepouts and USB insertion/cable envelopes have
+                not been captured.
+            - Catalogue lacks a numeric QT Py S3 SKU; flash/PSRAM configuration must
+                be selected before flashing.
+            - Chip package/module pad numbers are not fully transcribed; null chip_pin_number
+                values must not be replaced with carrier-header numbers.
+            default_interfaces:
+                i2c:
+                    api: Wire
+                    basis: framework_defaults
+                    framework: arduino-esp32
+                    notes: []
+                    peripheral: null
+                    pin_keys:
+                        scl:
+                        - JP1_6
+                        - JP1_6C
+                        sda:
+                        - JP1_5
+                        - JP1_5C
+                    protocol: i2c
+                    scl_gpio: 6
+                    sda_gpio: 7
+                    signal_status:
+                        scl: mapped
+                        sda: mapped
+                    source_ids:
+                    - interface_variant
+                    - interface_variant_other_sku
+                    - interface_board_selection
+                    - interface_runtime_i2c
+                    status: documented
+                    variant: adafruit_qtpy_esp32s3_n4r2
+                    variant_scope: board_variant
+                i2c_secondary:
+                    api: Wire1
+                    basis: framework_defaults
+                    framework: arduino-esp32
+                    notes:
+                    - Separate STEMMA QT connector bus.
+                    peripheral: null
+                    pin_keys:
+                        scl:
+                        - CONN1_4
+                        sda:
+                        - CONN1_3
+                    protocol: i2c
+                    scl_gpio: 40
+                    sda_gpio: 41
+                    signal_status:
+                        scl: mapped
+                        sda: mapped
+                    source_ids:
+                    - interface_variant
+                    - interface_variant_other_sku
+                    - interface_board_selection
+                    - interface_runtime_i2c
+                    status: documented
+                    variant: adafruit_qtpy_esp32s3_n4r2
+                    variant_scope: board_variant
+                spi:
+                    api: SPI
+                    basis: framework_defaults
+                    framework: arduino-esp32
+                    miso_gpio: 37
+                    mosi_gpio: 35
+                    notes:
+                    - ss is the framework chip-select alias/default, not an automatically
+                        asserted CS. Select and drive CS as required by the peripheral
+                        and library.
+                    peripheral: null
+                    pin_keys:
+                        miso:
+                        - JP3_3
+                        - JP3_3C
+                        mosi:
+                        - JP3_4
+                        - JP3_4C
+                        sck:
+                        - JP3_2
+                        - JP3_2C
+                        ss: []
+                    protocol: spi
+                    sck_gpio: 36
+                    signal_status:
+                        miso: mapped
+                        mosi: mapped
+                        sck: mapped
+                        ss: not_in_pinout
+                    source_ids:
+                    - interface_variant
+                    - interface_variant_other_sku
+                    - interface_board_selection
+                    - interface_runtime_spi
+                    ss_gpio: 42
+                    status: documented
+                    variant: adafruit_qtpy_esp32s3_n4r2
+                    variant_scope: board_variant
+                uart:
+                    api: null
+                    basis: framework_pin_aliases
+                    framework: arduino-esp32
+                    notes:
+                    - UART GPIOs are distinct from USB CDC/USB Serial. The meaning
+                        of Serial depends on the core and USB build settings.
+                    - TX/RX are board variant aliases. Pass the GPIOs explicitly to
+                        the selected HardwareSerial instance; no-argument pin selection
+                        can use SoC UART defaults instead.
+                    peripheral: null
+                    pin_keys:
+                        rx:
+                        - JP3_1
+                        - JP3_1C
+                        tx:
+                        - JP1_7
+                        - JP1_7C
+                    protocol: uart
+                    rx_gpio: 16
+                    signal_status:
+                        rx: mapped
+                        tx: mapped
+                    source_ids:
+                    - interface_variant
+                    - interface_variant_other_sku
+                    - interface_board_selection
+                    - interface_runtime_uart
+                    status: documented
+                    tx_gpio: 5
+                    variant: adafruit_qtpy_esp32s3_n4r2
+                    variant_scope: board_variant
+            dimensions_mm:
+                assembled_height: null
+                height: 20.701
+                pcb_thickness: null
+                scope: pcb_outline_excludes_usb_overhang
+                source_id: cad
+                status: manufacturer_cad
+                width: 17.78
             directory: parts\electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
+            electrical:
+                gpio_5v_tolerant: false
+                logic_voltage_v: 3.3
+                source_id: chip_datasheet
+                usb_connector: usb_c
+            form_factor: qt_py_esp32_s3
+            gpio_summary:
+                analog_candidates:
+                - 5
+                - 6
+                - 7
+                - 8
+                - 9
+                - 16
+                - 17
+                - 18
+                automatic_firmware_enable: false
+                exposed:
+                - 5
+                - 6
+                - 7
+                - 8
+                - 9
+                - 16
+                - 17
+                - 18
+                - 35
+                - 36
+                - 37
+                - 40
+                - 41
+                general_io_candidates:
+                - 5
+                - 6
+                - 7
+                - 8
+                - 9
+                - 16
+                - 17
+                - 18
+                - 35
+                - 36
+                - 37
+                - 40
+                - 41
+            interface_defaults_version: 1
+            item_kind: breakout
+            lab_support:
+                automatic_firmware_enable: false
+                gpio_matrix_routing: true
+                requires_reviewed_board_profile: true
+                status: catalogue_reference_only
             manufacturer: adafruit
+            memory:
+                external_flash_bytes: null
+                psram_bytes: null
+            mounting_hole_candidates: []
+            mounting_hole_details: []
+            mounting_hole_status: none_in_manufacturer_cad
+            mounting_holes: []
             name: electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
             name_proper: Electronic Breakout Microcontroller Esp32 S3 Qt Py Esp32
                 S3 17 8 Mm Width 21 7 Mm Height 14 Pins Adafruit Qt Py Esp32 S3
+            name_readable: Adafruit QT Py ESP32-S3 (memory SKU unresolved)
             name_space: electronic breakout microcontroller esp32 s3 qt py esp32 s3
                 17 8 mm width 21 7 mm height 14 pins adafruit qt py esp32 s3
             name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 S3 QT PY ESP32 S3
                 17 8 MM WIDTH 21 7 MM HEIGHT 14 PINS ADAFRUIT QT PY ESP32 S3
-            oobb_details:
-            -   breakout_description: 17_8_mm_width_21_7_mm_height_14_pins
-                breakout_pcb_height: 21.7
-                breakout_pcb_width: 17.8
-                manufacturer: adafruit
-                oobb_name: mounting_plate_default
-                part_number: qt_py_esp32_s3
-                taxonomy_1: electronic
-                taxonomy_14: adafruit
-                taxonomy_15: qt_py_esp32_s3
-                taxonomy_2: breakout
-                taxonomy_3: microcontroller
-                taxonomy_4: esp32_s3
-                taxonomy_5: qt_py_esp32_s3
-                taxonomy_6: 17_8_mm_width_21_7_mm_height_14_pins
-                type_1: microcontroller
-                type_2: esp32_s3
-                type_3: qt_py_esp32_s3
-            -   breakout_description: 17_8_mm_width_21_7_mm_height_14_pins
-                breakout_pcb_height: 21.7
-                breakout_pcb_width: 17.8
-                manufacturer: adafruit
-                oobb_name: mounting_plate_oobb
-                part_number: qt_py_esp32_s3
-                scad_output: working_oobb
-                taxonomy_1: electronic
-                taxonomy_14: adafruit
-                taxonomy_15: qt_py_esp32_s3
-                taxonomy_2: breakout
-                taxonomy_3: microcontroller
-                taxonomy_4: esp32_s3
-                taxonomy_5: qt_py_esp32_s3
-                taxonomy_6: 17_8_mm_width_21_7_mm_height_14_pins
-                type_1: microcontroller
-                type_2: esp32_s3
-                type_3: qt_py_esp32_s3
+            notes: []
+            onboard_gpio_connections:
+            -   function: neopix_pwr
+                gpio: 38
+                source_id: cad_schematic
+            oobb_details: []
             part_number: qt_py_esp32_s3
+            pinout_scope: Expansion connectors and explicitly listed test pads; USB
+                socket contacts excluded.
+            pinout_status: documented_contact_inventory
+            pins:
+                CONN1_1:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: false
+                    capabilities: []
+                    chip_pin_number: null
+                    connector: CONN1
+                    default_interface_roles: []
+                    direction: not_applicable
+                    drill_mm: null
+                    functions:
+                    - GND
+                    - GND
+                    gpio: null
+                    name: GND
+                    number: '1'
+                    pad_kind: surface_pad
+                    restrictions: []
+                    signal_types: []
+                    source_id: cad
+                    surface: top
+                    type: ground
+                    x_mm: 0.6844
+                    y_mm: -5.2584
+                CONN1_2:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: false
+                    capabilities: []
+                    chip_pin_number: null
+                    connector: CONN1
+                    default_interface_roles: []
+                    direction: not_applicable
+                    drill_mm: null
+                    functions:
+                    - 3.3V
+                    - 3.3V
+                    gpio: null
+                    name: 3.3V
+                    number: '2'
+                    pad_kind: surface_pad
+                    restrictions: []
+                    signal_types: []
+                    source_id: cad
+                    surface: top
+                    type: power
+                    x_mm: 1.6844
+                    y_mm: -5.2584
+                CONN1_3:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: CONN1
+                    default_interface_roles:
+                    -   interface: i2c_secondary
+                        signal: sda
+                    direction: bidirectional
+                    drill_mm: null
+                    functions:
+                    - SDA1
+                    gpio: 41
+                    input_only: false
+                    lab_analog_eligible: false
+                    logic_voltage_v: 3.3
+                    name: SDA1
+                    number: '3'
+                    pad_kind: surface_pad
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 2.6844
+                    y_mm: -5.2584
+                CONN1_4:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: CONN1
+                    default_interface_roles:
+                    -   interface: i2c_secondary
+                        signal: scl
+                    direction: bidirectional
+                    drill_mm: null
+                    functions:
+                    - SCL1
+                    gpio: 40
+                    input_only: false
+                    lab_analog_eligible: false
+                    logic_voltage_v: 3.3
+                    name: SCL1
+                    number: '4'
+                    pad_kind: surface_pad
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 3.6844
+                    y_mm: -5.2584
+                JP1_1:
+                    adc_channel: 7
+                    adc_unit: 2
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles: []
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - A0
+                    gpio: 18
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: A0
+                    number: '1'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -7.62
+                    y_mm: 7.62
+                JP1_1C:
+                    adc_channel: 7
+                    adc_unit: 2
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles: []
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - A0
+                    gpio: 18
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: A0
+                    number: 1C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -8.89
+                    y_mm: 7.62
+                JP1_2:
+                    adc_channel: 6
+                    adc_unit: 2
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles: []
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - A1
+                    gpio: 17
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: A1
+                    number: '2'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -7.62
+                    y_mm: 5.08
+                JP1_2C:
+                    adc_channel: 6
+                    adc_unit: 2
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles: []
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - A1
+                    gpio: 17
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: A1
+                    number: 2C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -8.89
+                    y_mm: 5.08
+                JP1_3:
+                    adc_channel: 8
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles: []
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - A2
+                    gpio: 9
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: A2
+                    number: '3'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -7.62
+                    y_mm: 2.54
+                JP1_3C:
+                    adc_channel: 8
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles: []
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - A2
+                    gpio: 9
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: A2
+                    number: 3C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -8.89
+                    y_mm: 2.54
+                JP1_4:
+                    adc_channel: 7
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles: []
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - A3
+                    gpio: 8
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: A3
+                    number: '4'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -7.62
+                    y_mm: 0.0
+                JP1_4C:
+                    adc_channel: 7
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles: []
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - A3
+                    gpio: 8
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: A3
+                    number: 4C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -8.89
+                    y_mm: 0.0
+                JP1_5:
+                    adc_channel: 6
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles:
+                    -   interface: i2c
+                        signal: sda
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - SDA
+                    gpio: 7
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: SDA
+                    number: '5'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -7.62
+                    y_mm: -2.54
+                JP1_5C:
+                    adc_channel: 6
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles:
+                    -   interface: i2c
+                        signal: sda
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - SDA
+                    gpio: 7
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: SDA
+                    number: 5C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -8.89
+                    y_mm: -2.54
+                JP1_6:
+                    adc_channel: 5
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles:
+                    -   interface: i2c
+                        signal: scl
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - SCL
+                    gpio: 6
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: SCL
+                    number: '6'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -7.62
+                    y_mm: -5.08
+                JP1_6C:
+                    adc_channel: 5
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles:
+                    -   interface: i2c
+                        signal: scl
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - SCL
+                    gpio: 6
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: SCL
+                    number: 6C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -8.89
+                    y_mm: -5.08
+                JP1_7:
+                    adc_channel: 4
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles:
+                    -   interface: uart
+                        signal: tx
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - TX
+                    gpio: 5
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: TX
+                    number: '7'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -7.62
+                    y_mm: -7.62
+                JP1_7C:
+                    adc_channel: 4
+                    adc_unit: 1
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP1
+                    default_interface_roles:
+                    -   interface: uart
+                        signal: tx
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - TX
+                    gpio: 5
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: TX
+                    number: 7C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: -8.89
+                    y_mm: -7.62
+                JP3_1:
+                    adc_channel: 5
+                    adc_unit: 2
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles:
+                    -   interface: uart
+                        signal: rx
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - RX
+                    gpio: 16
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: RX
+                    number: '1'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 7.62
+                    y_mm: -7.62
+                JP3_1C:
+                    adc_channel: 5
+                    adc_unit: 2
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    - analog_input
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles:
+                    -   interface: uart
+                        signal: rx
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - RX
+                    gpio: 16
+                    input_only: false
+                    lab_analog_eligible: true
+                    logic_voltage_v: 3.3
+                    name: RX
+                    number: 1C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    - analog
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 8.89
+                    y_mm: -7.62
+                JP3_2:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles:
+                    -   interface: spi
+                        signal: sck
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - SCK
+                    gpio: 36
+                    input_only: false
+                    lab_analog_eligible: false
+                    logic_voltage_v: 3.3
+                    name: SCK
+                    number: '2'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 7.62
+                    y_mm: -5.08
+                JP3_2C:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles:
+                    -   interface: spi
+                        signal: sck
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - SCK
+                    gpio: 36
+                    input_only: false
+                    lab_analog_eligible: false
+                    logic_voltage_v: 3.3
+                    name: SCK
+                    number: 2C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 8.89
+                    y_mm: -5.08
+                JP3_3:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles:
+                    -   interface: spi
+                        signal: miso
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - MISO
+                    gpio: 37
+                    input_only: false
+                    lab_analog_eligible: false
+                    logic_voltage_v: 3.3
+                    name: MISO
+                    number: '3'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 7.62
+                    y_mm: -2.54
+                JP3_3C:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles:
+                    -   interface: spi
+                        signal: miso
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - MISO
+                    gpio: 37
+                    input_only: false
+                    lab_analog_eligible: false
+                    logic_voltage_v: 3.3
+                    name: MISO
+                    number: 3C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 8.89
+                    y_mm: -2.54
+                JP3_4:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles:
+                    -   interface: spi
+                        signal: mosi
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - MOSI
+                    gpio: 35
+                    input_only: false
+                    lab_analog_eligible: false
+                    logic_voltage_v: 3.3
+                    name: MOSI
+                    number: '4'
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 7.62
+                    y_mm: 0.0
+                JP3_4C:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: true
+                    capabilities:
+                    - gpio
+                    - digital_input
+                    - digital_output
+                    - pwm
+                    capability_source_id: chip_datasheet
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles:
+                    -   interface: spi
+                        signal: mosi
+                    direction: bidirectional
+                    drill_mm: 1.0
+                    functions:
+                    - MOSI
+                    gpio: 35
+                    input_only: false
+                    lab_analog_eligible: false
+                    logic_voltage_v: 3.3
+                    name: MOSI
+                    number: 4C
+                    pad_kind: through_hole
+                    restrictions: []
+                    routable_peripherals:
+                    - uart
+                    - spi
+                    - i2c
+                    - i2s
+                    - rmt
+                    - pwm
+                    signal_types:
+                    - digital
+                    source_id: cad
+                    surface: top
+                    type: gpio
+                    x_mm: 8.89
+                    y_mm: 0.0
+                JP3_5:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: false
+                    capabilities: []
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles: []
+                    direction: not_applicable
+                    drill_mm: 1.0
+                    functions:
+                    - 3.3V
+                    - 3.3V
+                    gpio: null
+                    name: 3.3V
+                    number: '5'
+                    pad_kind: through_hole
+                    restrictions: []
+                    signal_types: []
+                    source_id: cad
+                    surface: top
+                    type: power
+                    x_mm: 7.62
+                    y_mm: 2.54
+                JP3_5C:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: false
+                    capabilities: []
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles: []
+                    direction: not_applicable
+                    drill_mm: 1.0
+                    functions:
+                    - 3.3V
+                    - 3.3V
+                    gpio: null
+                    name: 3.3V
+                    number: 5C
+                    pad_kind: through_hole
+                    restrictions: []
+                    signal_types: []
+                    source_id: cad
+                    surface: top
+                    type: power
+                    x_mm: 8.89
+                    y_mm: 2.54
+                JP3_6:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: false
+                    capabilities: []
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles: []
+                    direction: not_applicable
+                    drill_mm: 1.0
+                    functions:
+                    - GND
+                    - GND
+                    gpio: null
+                    name: GND
+                    number: '6'
+                    pad_kind: through_hole
+                    restrictions: []
+                    signal_types: []
+                    source_id: cad
+                    surface: top
+                    type: ground
+                    x_mm: 7.62
+                    y_mm: 5.08
+                JP3_6C:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: false
+                    capabilities: []
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles: []
+                    direction: not_applicable
+                    drill_mm: 1.0
+                    functions:
+                    - GND
+                    - GND
+                    gpio: null
+                    name: GND
+                    number: 6C
+                    pad_kind: through_hole
+                    restrictions: []
+                    signal_types: []
+                    source_id: cad
+                    surface: top
+                    type: ground
+                    x_mm: 8.89
+                    y_mm: 5.08
+                JP3_7:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: false
+                    capabilities: []
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles: []
+                    direction: not_applicable
+                    drill_mm: 1.0
+                    functions:
+                    - +5V
+                    - +5V
+                    gpio: null
+                    name: +5V
+                    number: '7'
+                    pad_kind: through_hole
+                    restrictions: []
+                    signal_types: []
+                    source_id: cad
+                    surface: top
+                    type: power
+                    x_mm: 7.62
+                    y_mm: 7.62
+                JP3_7C:
+                    adc_channel: null
+                    adc_unit: null
+                    aliases: []
+                    available_for_general_io: false
+                    capabilities: []
+                    chip_pin_number: null
+                    connector: JP3
+                    default_interface_roles: []
+                    direction: not_applicable
+                    drill_mm: 1.0
+                    functions:
+                    - +5V
+                    - +5V
+                    gpio: null
+                    name: +5V
+                    number: 7C
+                    pad_kind: through_hole
+                    restrictions: []
+                    signal_types: []
+                    source_id: cad
+                    surface: top
+                    type: power
+                    x_mm: 8.89
+                    y_mm: 7.62
+            schema_version: 1
+            sources:
+            -   accessed: '2026-10-22'
+                id: original_catalogue
+                local_file: null
+                scope: Nominal dimensions and identity; not manufacturer verification
+                title: Original populate entries in this repository
+                url: null
+            -   accessed: '2026-10-22'
+                id: chip_datasheet
+                scope: GPIO capabilities, electrical limits and strapping; not carrier
+                    geometry
+                title: chip_datasheet
+                url: https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf
+            -   accessed: '2026-10-22'
+                id: board_guide
+                scope: Board identity, connector pinout and documented functions
+                title: qtpy_s3 manufacturer guide
+                url: https://learn.adafruit.com/adafruit-qt-py-esp32-s3/downloads
+            -   accessed: '2026-10-22'
+                id: cad
+                local_file: reference/Adafruit QT Py ESP32-S3.brd
+                scope: Manufacturer CAD; see revision and product applicability notes
+                sha256: 25d1099881e85b492b1f9fcda87ef51981218c897d224dcefa8af8a71485cc39
+                title: cad
+                url: https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/Adafruit%20QT%20Py%20ESP32-S3.brd
+            -   accessed: '2026-10-22'
+                id: cad_schematic
+                local_file: reference/Adafruit QT Py ESP32-S3.sch
+                scope: Manufacturer CAD; see revision and product applicability notes
+                sha256: 5e50d2242105b1dcf9be8398c63cb8502333e5d861953078ba296ecd088f6360
+                title: cad_schematic
+                url: https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/Adafruit%20QT%20Py%20ESP32-S3.sch
+            -   id: interface_variant
+                local_file: reference/interface_defaults/esp32_adafruit_qtpy_esp32s3_n4r2.h
+                retrieved_date: '2026-10-23'
+                revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+                scope: Arduino variant pin assignments; not a physical header drawing
+                sha256: 42249857aaede7255529641f26be99e7e0ab8270c8310f3ea204e6151f6c01ce
+                url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/variants/adafruit_qtpy_esp32s3_n4r2/pins_arduino.h
+            -   id: interface_variant_other_sku
+                local_file: reference/interface_defaults/esp32_adafruit_qtpy_esp32s3_nopsram.h
+                retrieved_date: '2026-10-23'
+                revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+                scope: Both published QT Py S3 memory variants have identical bus
+                    pin aliases
+                sha256: 4cbd0d84d06c01fc0533e4577cc1d4b5d6825f258fd792c38a099497a1b0d807
+                url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/variants/adafruit_qtpy_esp32s3_nopsram/pins_arduino.h
+            -   content_scope: excerpt_of_board_names_and_variant_selections
+                id: interface_board_selection
+                local_file: reference/interface_defaults/esp32_boards.txt
+                retrieved_date: '2026-10-23'
+                revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+                scope: Framework board names and variant selection; generic selections
+                    remain explicitly scoped
+                sha256: 7a4ed03707cf8a6a2a31daa150450903540a7636f021626b0c4f53b9fc11787d
+                source_document_sha256: 11b90d1f4795ec365418635749b685a2f3d8320d0e163d886aa2099e81277b07
+                url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/boards.txt
+            -   id: interface_runtime_uart
+                local_file: reference/interface_defaults/esp32_HardwareSerial.cpp
+                retrieved_date: '2026-10-23'
+                revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+                scope: Framework API construction/default behavior; USB Serial is
+                    separate from UART pin aliases
+                sha256: a555861fb4f28a2a4c1d903a8152d714902fee2510c9eaf3ad5311dbcd779035
+                url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/cores/esp32/HardwareSerial.cpp
+            -   id: interface_runtime_i2c
+                local_file: reference/interface_defaults/esp32_Wire.cpp
+                retrieved_date: '2026-10-23'
+                revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+                scope: Framework API construction/default behavior; USB Serial is
+                    separate from UART pin aliases
+                sha256: 0454e5becf7acaa6f7cb466397682d762461f678cbb88644f31f313e653b71bc
+                url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/libraries/Wire/src/Wire.cpp
+            -   id: interface_runtime_spi
+                local_file: reference/interface_defaults/esp32_SPI.cpp
+                retrieved_date: '2026-10-23'
+                revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+                scope: Framework API construction/default behavior; USB Serial is
+                    separate from UART pin aliases
+                sha256: 4caea80d21fa230a528322d9eb900880a0acd9c91cb355bc5cec514ea02ecaed
+                url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/libraries/SPI/src/SPI.cpp
+            svg_details:
+                height: 20.701
+                stylesheet: microcontroller
+                svg_name: microcontroller
+                width: 17.78
             taxonomy_1: electronic
             taxonomy_10: ''
             taxonomy_11: ''
@@ -176,12 +1880,1325 @@ oomlout_ai_roboclick_1:
         dict_data_files: {}
         dict_data_files_exists: {}
         file_output: label_oomp.svg
-        file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
         search_and_replace: []
     file_test: label_oomp.pdf
     retries_until_complete: 0
 oomp_key: oomp_electronic_breakout_microcontroller_esp32_s3_qt_py_esp32_s3_17_8_mm_width_21_7_mm_height_14_pins_adafruit_qt_py_esp32_s3
 part_number: qt_py_esp32_s3
+pinout_scope: Expansion connectors and explicitly listed test pads; USB socket contacts
+    excluded.
+pinout_status: documented_contact_inventory
+pins:
+    CONN1_1:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: false
+        capabilities: []
+        chip_pin_number: null
+        connector: CONN1
+        default_interface_roles: []
+        direction: not_applicable
+        drill_mm: null
+        functions:
+        - GND
+        - GND
+        gpio: null
+        name: GND
+        number: '1'
+        pad_kind: surface_pad
+        restrictions: []
+        signal_types: []
+        source_id: cad
+        surface: top
+        type: ground
+        x_mm: 0.6844
+        y_mm: -5.2584
+    CONN1_2:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: false
+        capabilities: []
+        chip_pin_number: null
+        connector: CONN1
+        default_interface_roles: []
+        direction: not_applicable
+        drill_mm: null
+        functions:
+        - 3.3V
+        - 3.3V
+        gpio: null
+        name: 3.3V
+        number: '2'
+        pad_kind: surface_pad
+        restrictions: []
+        signal_types: []
+        source_id: cad
+        surface: top
+        type: power
+        x_mm: 1.6844
+        y_mm: -5.2584
+    CONN1_3:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: CONN1
+        default_interface_roles:
+        -   interface: i2c_secondary
+            signal: sda
+        direction: bidirectional
+        drill_mm: null
+        functions:
+        - SDA1
+        gpio: 41
+        input_only: false
+        lab_analog_eligible: false
+        logic_voltage_v: 3.3
+        name: SDA1
+        number: '3'
+        pad_kind: surface_pad
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 2.6844
+        y_mm: -5.2584
+    CONN1_4:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: CONN1
+        default_interface_roles:
+        -   interface: i2c_secondary
+            signal: scl
+        direction: bidirectional
+        drill_mm: null
+        functions:
+        - SCL1
+        gpio: 40
+        input_only: false
+        lab_analog_eligible: false
+        logic_voltage_v: 3.3
+        name: SCL1
+        number: '4'
+        pad_kind: surface_pad
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 3.6844
+        y_mm: -5.2584
+    JP1_1:
+        adc_channel: 7
+        adc_unit: 2
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles: []
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - A0
+        gpio: 18
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: A0
+        number: '1'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -7.62
+        y_mm: 7.62
+    JP1_1C:
+        adc_channel: 7
+        adc_unit: 2
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles: []
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - A0
+        gpio: 18
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: A0
+        number: 1C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -8.89
+        y_mm: 7.62
+    JP1_2:
+        adc_channel: 6
+        adc_unit: 2
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles: []
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - A1
+        gpio: 17
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: A1
+        number: '2'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -7.62
+        y_mm: 5.08
+    JP1_2C:
+        adc_channel: 6
+        adc_unit: 2
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles: []
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - A1
+        gpio: 17
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: A1
+        number: 2C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -8.89
+        y_mm: 5.08
+    JP1_3:
+        adc_channel: 8
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles: []
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - A2
+        gpio: 9
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: A2
+        number: '3'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -7.62
+        y_mm: 2.54
+    JP1_3C:
+        adc_channel: 8
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles: []
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - A2
+        gpio: 9
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: A2
+        number: 3C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -8.89
+        y_mm: 2.54
+    JP1_4:
+        adc_channel: 7
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles: []
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - A3
+        gpio: 8
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: A3
+        number: '4'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -7.62
+        y_mm: 0.0
+    JP1_4C:
+        adc_channel: 7
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles: []
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - A3
+        gpio: 8
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: A3
+        number: 4C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -8.89
+        y_mm: 0.0
+    JP1_5:
+        adc_channel: 6
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles:
+        -   interface: i2c
+            signal: sda
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - SDA
+        gpio: 7
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: SDA
+        number: '5'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -7.62
+        y_mm: -2.54
+    JP1_5C:
+        adc_channel: 6
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles:
+        -   interface: i2c
+            signal: sda
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - SDA
+        gpio: 7
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: SDA
+        number: 5C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -8.89
+        y_mm: -2.54
+    JP1_6:
+        adc_channel: 5
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles:
+        -   interface: i2c
+            signal: scl
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - SCL
+        gpio: 6
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: SCL
+        number: '6'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -7.62
+        y_mm: -5.08
+    JP1_6C:
+        adc_channel: 5
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles:
+        -   interface: i2c
+            signal: scl
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - SCL
+        gpio: 6
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: SCL
+        number: 6C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -8.89
+        y_mm: -5.08
+    JP1_7:
+        adc_channel: 4
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles:
+        -   interface: uart
+            signal: tx
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - TX
+        gpio: 5
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: TX
+        number: '7'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -7.62
+        y_mm: -7.62
+    JP1_7C:
+        adc_channel: 4
+        adc_unit: 1
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP1
+        default_interface_roles:
+        -   interface: uart
+            signal: tx
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - TX
+        gpio: 5
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: TX
+        number: 7C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: -8.89
+        y_mm: -7.62
+    JP3_1:
+        adc_channel: 5
+        adc_unit: 2
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles:
+        -   interface: uart
+            signal: rx
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - RX
+        gpio: 16
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: RX
+        number: '1'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 7.62
+        y_mm: -7.62
+    JP3_1C:
+        adc_channel: 5
+        adc_unit: 2
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        - analog_input
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles:
+        -   interface: uart
+            signal: rx
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - RX
+        gpio: 16
+        input_only: false
+        lab_analog_eligible: true
+        logic_voltage_v: 3.3
+        name: RX
+        number: 1C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        - analog
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 8.89
+        y_mm: -7.62
+    JP3_2:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles:
+        -   interface: spi
+            signal: sck
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - SCK
+        gpio: 36
+        input_only: false
+        lab_analog_eligible: false
+        logic_voltage_v: 3.3
+        name: SCK
+        number: '2'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 7.62
+        y_mm: -5.08
+    JP3_2C:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles:
+        -   interface: spi
+            signal: sck
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - SCK
+        gpio: 36
+        input_only: false
+        lab_analog_eligible: false
+        logic_voltage_v: 3.3
+        name: SCK
+        number: 2C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 8.89
+        y_mm: -5.08
+    JP3_3:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles:
+        -   interface: spi
+            signal: miso
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - MISO
+        gpio: 37
+        input_only: false
+        lab_analog_eligible: false
+        logic_voltage_v: 3.3
+        name: MISO
+        number: '3'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 7.62
+        y_mm: -2.54
+    JP3_3C:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles:
+        -   interface: spi
+            signal: miso
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - MISO
+        gpio: 37
+        input_only: false
+        lab_analog_eligible: false
+        logic_voltage_v: 3.3
+        name: MISO
+        number: 3C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 8.89
+        y_mm: -2.54
+    JP3_4:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles:
+        -   interface: spi
+            signal: mosi
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - MOSI
+        gpio: 35
+        input_only: false
+        lab_analog_eligible: false
+        logic_voltage_v: 3.3
+        name: MOSI
+        number: '4'
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 7.62
+        y_mm: 0.0
+    JP3_4C:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: true
+        capabilities:
+        - gpio
+        - digital_input
+        - digital_output
+        - pwm
+        capability_source_id: chip_datasheet
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles:
+        -   interface: spi
+            signal: mosi
+        direction: bidirectional
+        drill_mm: 1.0
+        functions:
+        - MOSI
+        gpio: 35
+        input_only: false
+        lab_analog_eligible: false
+        logic_voltage_v: 3.3
+        name: MOSI
+        number: 4C
+        pad_kind: through_hole
+        restrictions: []
+        routable_peripherals:
+        - uart
+        - spi
+        - i2c
+        - i2s
+        - rmt
+        - pwm
+        signal_types:
+        - digital
+        source_id: cad
+        surface: top
+        type: gpio
+        x_mm: 8.89
+        y_mm: 0.0
+    JP3_5:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: false
+        capabilities: []
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles: []
+        direction: not_applicable
+        drill_mm: 1.0
+        functions:
+        - 3.3V
+        - 3.3V
+        gpio: null
+        name: 3.3V
+        number: '5'
+        pad_kind: through_hole
+        restrictions: []
+        signal_types: []
+        source_id: cad
+        surface: top
+        type: power
+        x_mm: 7.62
+        y_mm: 2.54
+    JP3_5C:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: false
+        capabilities: []
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles: []
+        direction: not_applicable
+        drill_mm: 1.0
+        functions:
+        - 3.3V
+        - 3.3V
+        gpio: null
+        name: 3.3V
+        number: 5C
+        pad_kind: through_hole
+        restrictions: []
+        signal_types: []
+        source_id: cad
+        surface: top
+        type: power
+        x_mm: 8.89
+        y_mm: 2.54
+    JP3_6:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: false
+        capabilities: []
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles: []
+        direction: not_applicable
+        drill_mm: 1.0
+        functions:
+        - GND
+        - GND
+        gpio: null
+        name: GND
+        number: '6'
+        pad_kind: through_hole
+        restrictions: []
+        signal_types: []
+        source_id: cad
+        surface: top
+        type: ground
+        x_mm: 7.62
+        y_mm: 5.08
+    JP3_6C:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: false
+        capabilities: []
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles: []
+        direction: not_applicable
+        drill_mm: 1.0
+        functions:
+        - GND
+        - GND
+        gpio: null
+        name: GND
+        number: 6C
+        pad_kind: through_hole
+        restrictions: []
+        signal_types: []
+        source_id: cad
+        surface: top
+        type: ground
+        x_mm: 8.89
+        y_mm: 5.08
+    JP3_7:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: false
+        capabilities: []
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles: []
+        direction: not_applicable
+        drill_mm: 1.0
+        functions:
+        - +5V
+        - +5V
+        gpio: null
+        name: +5V
+        number: '7'
+        pad_kind: through_hole
+        restrictions: []
+        signal_types: []
+        source_id: cad
+        surface: top
+        type: power
+        x_mm: 7.62
+        y_mm: 7.62
+    JP3_7C:
+        adc_channel: null
+        adc_unit: null
+        aliases: []
+        available_for_general_io: false
+        capabilities: []
+        chip_pin_number: null
+        connector: JP3
+        default_interface_roles: []
+        direction: not_applicable
+        drill_mm: 1.0
+        functions:
+        - +5V
+        - +5V
+        gpio: null
+        name: +5V
+        number: 7C
+        pad_kind: through_hole
+        restrictions: []
+        signal_types: []
+        source_id: cad
+        surface: top
+        type: power
+        x_mm: 8.89
+        y_mm: 7.62
+schema_version: 1
+sources:
+-   accessed: '2026-10-22'
+    id: original_catalogue
+    local_file: null
+    scope: Nominal dimensions and identity; not manufacturer verification
+    title: Original populate entries in this repository
+    url: null
+-   accessed: '2026-10-22'
+    id: chip_datasheet
+    scope: GPIO capabilities, electrical limits and strapping; not carrier geometry
+    title: chip_datasheet
+    url: https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf
+-   accessed: '2026-10-22'
+    id: board_guide
+    scope: Board identity, connector pinout and documented functions
+    title: qtpy_s3 manufacturer guide
+    url: https://learn.adafruit.com/adafruit-qt-py-esp32-s3/downloads
+-   accessed: '2026-10-22'
+    id: cad
+    local_file: reference/Adafruit QT Py ESP32-S3.brd
+    scope: Manufacturer CAD; see revision and product applicability notes
+    sha256: 25d1099881e85b492b1f9fcda87ef51981218c897d224dcefa8af8a71485cc39
+    title: cad
+    url: https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/Adafruit%20QT%20Py%20ESP32-S3.brd
+-   accessed: '2026-10-22'
+    id: cad_schematic
+    local_file: reference/Adafruit QT Py ESP32-S3.sch
+    scope: Manufacturer CAD; see revision and product applicability notes
+    sha256: 5e50d2242105b1dcf9be8398c63cb8502333e5d861953078ba296ecd088f6360
+    title: cad_schematic
+    url: https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/Adafruit%20QT%20Py%20ESP32-S3.sch
+-   id: interface_variant
+    local_file: reference/interface_defaults/esp32_adafruit_qtpy_esp32s3_n4r2.h
+    retrieved_date: '2026-10-23'
+    revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+    scope: Arduino variant pin assignments; not a physical header drawing
+    sha256: 42249857aaede7255529641f26be99e7e0ab8270c8310f3ea204e6151f6c01ce
+    url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/variants/adafruit_qtpy_esp32s3_n4r2/pins_arduino.h
+-   id: interface_variant_other_sku
+    local_file: reference/interface_defaults/esp32_adafruit_qtpy_esp32s3_nopsram.h
+    retrieved_date: '2026-10-23'
+    revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+    scope: Both published QT Py S3 memory variants have identical bus pin aliases
+    sha256: 4cbd0d84d06c01fc0533e4577cc1d4b5d6825f258fd792c38a099497a1b0d807
+    url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/variants/adafruit_qtpy_esp32s3_nopsram/pins_arduino.h
+-   content_scope: excerpt_of_board_names_and_variant_selections
+    id: interface_board_selection
+    local_file: reference/interface_defaults/esp32_boards.txt
+    retrieved_date: '2026-10-23'
+    revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+    scope: Framework board names and variant selection; generic selections remain
+        explicitly scoped
+    sha256: 7a4ed03707cf8a6a2a31daa150450903540a7636f021626b0c4f53b9fc11787d
+    source_document_sha256: 11b90d1f4795ec365418635749b685a2f3d8320d0e163d886aa2099e81277b07
+    url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/boards.txt
+-   id: interface_runtime_uart
+    local_file: reference/interface_defaults/esp32_HardwareSerial.cpp
+    retrieved_date: '2026-10-23'
+    revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+    scope: Framework API construction/default behavior; USB Serial is separate from
+        UART pin aliases
+    sha256: a555861fb4f28a2a4c1d903a8152d714902fee2510c9eaf3ad5311dbcd779035
+    url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/cores/esp32/HardwareSerial.cpp
+-   id: interface_runtime_i2c
+    local_file: reference/interface_defaults/esp32_Wire.cpp
+    retrieved_date: '2026-10-23'
+    revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+    scope: Framework API construction/default behavior; USB Serial is separate from
+        UART pin aliases
+    sha256: 0454e5becf7acaa6f7cb466397682d762461f678cbb88644f31f313e653b71bc
+    url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/libraries/Wire/src/Wire.cpp
+-   id: interface_runtime_spi
+    local_file: reference/interface_defaults/esp32_SPI.cpp
+    retrieved_date: '2026-10-23'
+    revision: 6b41cf6f6f272538ee91746f26c5068e2ca692e4
+    scope: Framework API construction/default behavior; USB Serial is separate from
+        UART pin aliases
+    sha256: 4caea80d21fa230a528322d9eb900880a0acd9c91cb355bc5cec514ea02ecaed
+    url: https://raw.githubusercontent.com/espressif/arduino-esp32/6b41cf6f6f272538ee91746f26c5068e2ca692e4/libraries/SPI/src/SPI.cpp
+svg_details:
+    height: 20.701
+    stylesheet: microcontroller
+    svg_name: microcontroller
+    width: 17.78
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

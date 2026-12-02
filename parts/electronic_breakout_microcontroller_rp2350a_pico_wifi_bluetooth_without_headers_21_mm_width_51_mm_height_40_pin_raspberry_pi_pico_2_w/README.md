@@ -100,47 +100,9 @@ name_space: electronic breakout microcontroller rp2350a pico wifi bluetooth with
   headers 21 mm width 51 mm height 40 pin raspberry pi pico 2 w
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2350A PICO WIFI BLUETOOTH WITHOUT
   HEADERS 21 MM WIDTH 51 MM HEIGHT 40 PIN RASPBERRY PI PICO 2 W
-oobb_details:
-- breakout_description: 21_mm_width_51_mm_height_40_pin
-  breakout_pcb_height: 51
-  breakout_pcb_width: 21
-  manufacturer: raspberry_pi
-  oobb_name: mounting_plate_default
-  part_number: pico_2_w
-  taxonomy_1: electronic
-  taxonomy_14: raspberry_pi
-  taxonomy_15: pico_2_w
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2350a
-  taxonomy_5: pico
-  taxonomy_6: wifi_bluetooth_without_headers
-  taxonomy_7: 21_mm_width_51_mm_height_40_pin
-  type_1: microcontroller
-  type_2: rp2350a
-  type_3: pico
-  type_4: wifi_bluetooth_without_headers
-- breakout_description: 21_mm_width_51_mm_height_40_pin
-  breakout_pcb_height: 51
-  breakout_pcb_width: 21
-  manufacturer: raspberry_pi
-  oobb_name: mounting_plate_oobb
-  part_number: pico_2_w
-  scad_output: working_oobb
-  taxonomy_1: electronic
-  taxonomy_14: raspberry_pi
-  taxonomy_15: pico_2_w
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2350a
-  taxonomy_5: pico
-  taxonomy_6: wifi_bluetooth_without_headers
-  taxonomy_7: 21_mm_width_51_mm_height_40_pin
-  type_1: microcontroller
-  type_2: rp2350a
-  type_3: pico
-  type_4: wifi_bluetooth_without_headers
+oobb_details: []
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -158,46 +120,7 @@ oomlout_ai_roboclick_1:
         without headers 21 mm width 51 mm height 40 pin raspberry pi pico 2 w
       name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2350A PICO WIFI BLUETOOTH
         WITHOUT HEADERS 21 MM WIDTH 51 MM HEIGHT 40 PIN RASPBERRY PI PICO 2 W
-      oobb_details:
-      - breakout_description: 21_mm_width_51_mm_height_40_pin
-        breakout_pcb_height: 51
-        breakout_pcb_width: 21
-        manufacturer: raspberry_pi
-        oobb_name: mounting_plate_default
-        part_number: pico_2_w
-        taxonomy_1: electronic
-        taxonomy_14: raspberry_pi
-        taxonomy_15: pico_2_w
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2350a
-        taxonomy_5: pico
-        taxonomy_6: wifi_bluetooth_without_headers
-        taxonomy_7: 21_mm_width_51_mm_height_40_pin
-        type_1: microcontroller
-        type_2: rp2350a
-        type_3: pico
-        type_4: wifi_bluetooth_without_headers
-      - breakout_description: 21_mm_width_51_mm_height_40_pin
-        breakout_pcb_height: 51
-        breakout_pcb_width: 21
-        manufacturer: raspberry_pi
-        oobb_name: mounting_plate_oobb
-        part_number: pico_2_w
-        scad_output: working_oobb
-        taxonomy_1: electronic
-        taxonomy_14: raspberry_pi
-        taxonomy_15: pico_2_w
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2350a
-        taxonomy_5: pico
-        taxonomy_6: wifi_bluetooth_without_headers
-        taxonomy_7: 21_mm_width_51_mm_height_40_pin
-        type_1: microcontroller
-        type_2: rp2350a
-        type_3: pico
-        type_4: wifi_bluetooth_without_headers
+      oobb_details: []
       part_number: pico_2_w
       taxonomy_1: electronic
       taxonomy_10: ''
@@ -222,7 +145,7 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0

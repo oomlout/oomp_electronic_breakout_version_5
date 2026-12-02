@@ -360,11 +360,6 @@ sources:
   registered_at: '2026-11-06T11:19:17+00:00'
   sha256: b662713323f687433ee7a65d4d8269d9f73e740923a0d9157d3bfd397d21fd52
   url: https://www.adafruit.com/product/1231
-svg_details:
-- export_pdf: true
-  stylesheet: coordinate
-  svg_name: coordinate_diagram
-  svg_output: working_coordinate_diagram
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

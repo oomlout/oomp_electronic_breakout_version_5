@@ -3,17 +3,17 @@ $fn = 50;
 difference() {
 	union() {
 		hull() {
-			translate(v = [-24.5, 9.5, 0]) {
-				cylinder(h = 3, r = 5);
+			translate(v = [-22.5, 7.5, 0]) {
+				cylinder(h = 3, r = 7);
 			}
-			translate(v = [24.5, 9.5, 0]) {
-				cylinder(h = 3, r = 5);
+			translate(v = [22.5, 7.5, 0]) {
+				cylinder(h = 3, r = 7);
 			}
-			translate(v = [-24.5, -9.5, 0]) {
-				cylinder(h = 3, r = 5);
+			translate(v = [-22.5, -7.5, 0]) {
+				cylinder(h = 3, r = 7);
 			}
-			translate(v = [24.5, -9.5, 0]) {
-				cylinder(h = 3, r = 5);
+			translate(v = [22.5, -7.5, 0]) {
+				cylinder(h = 3, r = 7);
 			}
 		}
 		translate(v = [-7.62, 5.08, 3.0]) {

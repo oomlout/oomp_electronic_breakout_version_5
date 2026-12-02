@@ -731,6 +731,7 @@ oobb_details:
   oobb_name: mounting_plate_default
   scad_output: 3dpr_long_side
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -3379,14 +3380,10 @@ oomlout_ai_roboclick_1:
         sha256: d11c270a8086a1596a9d8f10c78ce962fc98513d00abc000227d8bd57d0e753b
         url: https://raw.githubusercontent.com/adafruit/Adafruit-Feather-RP2040-PCB/ea88166891ee0a1697a3899a5d55ab3722a2f125/README.md
       svg_details:
-      - height: 50.8
+        height: 50.8
         stylesheet: microcontroller
         svg_name: microcontroller
         width: 22.86
-      - export_pdf: true
-        stylesheet: coordinate
-        svg_name: coordinate_diagram
-        svg_output: working_coordinate_diagram
       taxonomy_1: electronic
       taxonomy_10: ''
       taxonomy_11: ''
@@ -5410,14 +5407,10 @@ sources:
   sha256: d11c270a8086a1596a9d8f10c78ce962fc98513d00abc000227d8bd57d0e753b
   url: https://raw.githubusercontent.com/adafruit/Adafruit-Feather-RP2040-PCB/ea88166891ee0a1697a3899a5d55ab3722a2f125/README.md
 svg_details:
-- height: 50.8
+  height: 50.8
   stylesheet: microcontroller
   svg_name: microcontroller
   width: 22.86
-- export_pdf: true
-  stylesheet: coordinate
-  svg_name: coordinate_diagram
-  svg_output: working_coordinate_diagram
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

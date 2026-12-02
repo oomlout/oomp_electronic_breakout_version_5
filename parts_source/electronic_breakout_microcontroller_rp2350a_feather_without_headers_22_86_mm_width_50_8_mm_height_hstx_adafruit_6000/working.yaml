@@ -550,8 +550,109 @@ oobb_details:
     - 22.86
   - - -8.89
     - 22.86
+  mounting_layout: full_wrap
   mounting_lift: 3
   oobb_name: mounting_plate_default
+- breakout_pcb_height: 50.8
+  breakout_pcb_width: 22.86
+  mounting_hole_details:
+  - diameter_mm: 2.54
+    id: plain:1
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: -22.86
+  - diameter_mm: 2.54
+    id: plain:2
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: -22.86
+  - diameter_mm: 2.5
+    id: U$31:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: 22.86
+  - diameter_mm: 2.5
+    id: U$32:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: 22.86
+  mounting_hole_radius_name: m2
+  mounting_hole_radius_names:
+  - m2
+  - m2
+  - m2
+  - m2
+  mounting_holes:
+  - - 8.89
+    - -22.86
+  - - -8.89
+    - -22.86
+  - - 8.89
+    - 22.86
+  - - -8.89
+    - 22.86
+  mounting_layout: short_sides
+  mounting_lift: 3
+  oobb_name: mounting_plate_default
+  scad_output: 3dpr_short_sides
+- breakout_pcb_height: 50.8
+  breakout_pcb_width: 22.86
+  mounting_hole_details:
+  - diameter_mm: 2.54
+    id: plain:1
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: -22.86
+  - diameter_mm: 2.54
+    id: plain:2
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: -22.86
+  - diameter_mm: 2.5
+    id: U$31:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: 22.86
+  - diameter_mm: 2.5
+    id: U$32:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: 22.86
+  mounting_hole_radius_name: m2
+  mounting_hole_radius_names:
+  - m2
+  - m2
+  - m2
+  - m2
+  mounting_holes:
+  - - 8.89
+    - -22.86
+  - - -8.89
+    - -22.86
+  - - 8.89
+    - 22.86
+  - - -8.89
+    - 22.86
+  mounting_layout: long_side
+  mounting_lift: 3
+  oobb_name: mounting_plate_default
+  scad_output: 3dpr_long_side
 part_number: '6000'
 pinout_scope: Listed expansion connectors and debug/test pads. USB socket contacts
   and component pads are excluded.

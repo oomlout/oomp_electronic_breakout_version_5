@@ -100,47 +100,9 @@ name_space: electronic breakout microcontroller rp2040 feather without headers 2
   86 mm width 50 8 mm height 28 pin adafruit 4884
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 FEATHER WITHOUT HEADERS 22
   86 MM WIDTH 50 8 MM HEIGHT 28 PIN ADAFRUIT 4884
-oobb_details:
-- breakout_description: 22_86_mm_width_50_8_mm_height_28_pin
-  breakout_pcb_height: 50.8
-  breakout_pcb_width: 22.86
-  manufacturer: adafruit
-  oobb_name: mounting_plate_default
-  part_number: '4884'
-  taxonomy_1: electronic
-  taxonomy_14: adafruit
-  taxonomy_15: '4884'
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2040
-  taxonomy_5: feather
-  taxonomy_6: without_headers
-  taxonomy_7: 22_86_mm_width_50_8_mm_height_28_pin
-  type_1: microcontroller
-  type_2: rp2040
-  type_3: feather
-  type_4: without_headers
-- breakout_description: 22_86_mm_width_50_8_mm_height_28_pin
-  breakout_pcb_height: 50.8
-  breakout_pcb_width: 22.86
-  manufacturer: adafruit
-  oobb_name: mounting_plate_oobb
-  part_number: '4884'
-  scad_output: working_oobb
-  taxonomy_1: electronic
-  taxonomy_14: adafruit
-  taxonomy_15: '4884'
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: rp2040
-  taxonomy_5: feather
-  taxonomy_6: without_headers
-  taxonomy_7: 22_86_mm_width_50_8_mm_height_28_pin
-  type_1: microcontroller
-  type_2: rp2040
-  type_3: feather
-  type_4: without_headers
+oobb_details: []
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -158,46 +120,7 @@ oomlout_ai_roboclick_1:
         22 86 mm width 50 8 mm height 28 pin adafruit 4884
       name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 FEATHER WITHOUT HEADERS
         22 86 MM WIDTH 50 8 MM HEIGHT 28 PIN ADAFRUIT 4884
-      oobb_details:
-      - breakout_description: 22_86_mm_width_50_8_mm_height_28_pin
-        breakout_pcb_height: 50.8
-        breakout_pcb_width: 22.86
-        manufacturer: adafruit
-        oobb_name: mounting_plate_default
-        part_number: '4884'
-        taxonomy_1: electronic
-        taxonomy_14: adafruit
-        taxonomy_15: '4884'
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2040
-        taxonomy_5: feather
-        taxonomy_6: without_headers
-        taxonomy_7: 22_86_mm_width_50_8_mm_height_28_pin
-        type_1: microcontroller
-        type_2: rp2040
-        type_3: feather
-        type_4: without_headers
-      - breakout_description: 22_86_mm_width_50_8_mm_height_28_pin
-        breakout_pcb_height: 50.8
-        breakout_pcb_width: 22.86
-        manufacturer: adafruit
-        oobb_name: mounting_plate_oobb
-        part_number: '4884'
-        scad_output: working_oobb
-        taxonomy_1: electronic
-        taxonomy_14: adafruit
-        taxonomy_15: '4884'
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: rp2040
-        taxonomy_5: feather
-        taxonomy_6: without_headers
-        taxonomy_7: 22_86_mm_width_50_8_mm_height_28_pin
-        type_1: microcontroller
-        type_2: rp2040
-        type_3: feather
-        type_4: without_headers
+      oobb_details: []
       part_number: '4884'
       taxonomy_1: electronic
       taxonomy_10: ''
@@ -222,7 +145,7 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0

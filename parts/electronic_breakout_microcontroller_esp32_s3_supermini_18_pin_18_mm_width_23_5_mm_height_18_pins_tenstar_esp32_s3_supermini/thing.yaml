@@ -1,3 +1,6 @@
+assembly:
+  header_pitch_mm: null
+  headers: unspecified
 bip_39_2_word_array:
 - join
 - river
@@ -31,42 +34,149 @@ bip_39_full_underscore: join_river_table_picnic_pigeon_similar_load_frog_behind_
 breakout_description: 18_mm_width_23_5_mm_height_18_pins
 breakout_pcb_height: 23.5
 breakout_pcb_width: 18
+chip:
+  family: esp32_s3
+  identity_scope: catalogue_chip_or_module_label
+  oomp_id: null
+  part_number: esp32_s3
+  silicon_revision: null
+chip_resources:
+  clock_max_mhz: 240
+  cpu_core_count: 2
+  general_purpose_spi_controllers: 2
+  hardware_i2c_controllers: 2
+  hardware_uart_controllers: 3
+  pio_state_machines: 0
+  pwm_channels: 8
+  scope: silicon resources; board routing and firmware may reduce availability
+  source_id: chip_datasheet
+connectors: {}
+coordinate_system:
+  origin: centre_of_pcb_outline
+  units: mm
+  view: top_with_usb_at_positive_y
+  x_positive: right
+  y_positive: towards_usb
+data_gaps:
+- Assembled component keepouts and USB insertion/cable envelopes have not been captured.
+- No revision-specific primary Tenstar header drawing was established. Header GPIO
+  assignments, pad centres and hole locations remain unknown; related SuperMini variants
+  are not substituted.
+default_interfaces:
+  i2c:
+    api: null
+    basis: unknown
+    framework: null
+    notes:
+    - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+      named board or generic SoC default.
+    peripheral: null
+    pin_keys:
+      scl: []
+      sda: []
+    protocol: i2c
+    scl_gpio: null
+    sda_gpio: null
+    signal_status:
+      scl: unverified
+      sda: unverified
+    source_ids: []
+    status: unverified
+    variant: null
+    variant_scope: unverified_carrier
+  spi:
+    api: null
+    basis: unknown
+    framework: null
+    miso_gpio: null
+    mosi_gpio: null
+    notes:
+    - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+      named board or generic SoC default.
+    peripheral: null
+    pin_keys:
+      miso: []
+      mosi: []
+      sck: []
+      ss: []
+    protocol: spi
+    sck_gpio: null
+    signal_status:
+      miso: unverified
+      mosi: unverified
+      sck: unverified
+      ss: unverified
+    source_ids: []
+    ss_gpio: null
+    status: unverified
+    variant: null
+    variant_scope: unverified_carrier
+  uart:
+    api: null
+    basis: unknown
+    framework: null
+    notes:
+    - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+      named board or generic SoC default.
+    peripheral: null
+    pin_keys:
+      rx: []
+      tx: []
+    protocol: uart
+    rx_gpio: null
+    signal_status:
+      rx: unverified
+      tx: unverified
+    source_ids: []
+    status: unverified
+    tx_gpio: null
+    variant: null
+    variant_scope: unverified_carrier
+dimensions_mm:
+  assembled_height: null
+  height: 23.5
+  pcb_thickness: null
+  scope: nominal_catalogue_outline_not_measured
+  source_id: original_catalogue
+  status: unverified
+  width: 18
 directory: parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
+electrical:
+  gpio_5v_tolerant: false
+  logic_voltage_v: 3.3
+  source_id: chip_datasheet
+  usb_connector: null
+form_factor: supermini_18_pin
+gpio_summary:
+  analog_candidates: []
+  automatic_firmware_enable: false
+  exposed: []
+  general_io_candidates: []
 id: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
 id_no_class: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
 id_no_size: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
 id_no_type: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
-id_oobb: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
+id_svg: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
+interface_defaults_version: 1
+item_kind: breakout
 kwargs:
-  breakout_description: 18_mm_width_23_5_mm_height_18_pins
-  breakout_pcb_height: 23.5
-  breakout_pcb_width: 18
   filter: ''
-  manufacturer: tenstar
-  modes:
-  - 3dpr
-  mounting_layout: full_wrap
-  navigation: true
-  oobb_name: mounting_plate_default
+  height: 23.5
+  navigation: false
   oomp_description_extra: ''
-  oomp_description_main: mounting_plate_default_
+  oomp_description_main: _
   oomp_mode: project
-  oomp_run: true
   overwrite: true
-  part_number: esp32_s3_supermini
-  taxonomy_1: electronic
-  taxonomy_14: tenstar
-  taxonomy_15: esp32_s3_supermini
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: esp32_s3
-  taxonomy_5: supermini_18_pin
-  taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-  typ: all
-  type: default_mounting_plate_default
-  type_1: microcontroller
-  type_2: esp32_s3
-  type_3: supermini_18_pin
+  part_styles: {}
+  stylesheet: microcontroller
+  type: default_microcontroller
+  wait_for_parts: true
+  width: 18
+lab_support:
+  automatic_firmware_enable: false
+  gpio_matrix_routing: true
+  requires_reviewed_board_profile: true
+  status: catalogue_reference_only
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
@@ -80,6 +190,13 @@ md5_6: 78375b
 md5_6_alpha: 4ov2z
 md5_6_alpha_upper: 4OV2Z
 md5_6_upper: 78375B
+memory:
+  external_flash_bytes: null
+  psram_bytes: null
+mounting_hole_candidates: []
+mounting_hole_details: []
+mounting_hole_status: not_verified
+mounting_holes: []
 name: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin 18 Mm Width 23
   5 Mm Height 18 Pins Tenstar Esp32 S3 Supermini
 name_no_class: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin 18 Mm
@@ -90,102 +207,196 @@ name_no_type: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin 18 M
   Width 23 5 Mm Height 18 Pins Tenstar Esp32 S3 Supermini
 name_proper: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin 18 Mm Width
   23 5 Mm Height 18 Pins Tenstar Esp32 S3 Supermini
+name_readable: Tenstar ESP32-S3 SuperMini (pinout unverified)
 name_space: electronic breakout microcontroller esp32 s3 supermini 18 pin 18 mm width
   23 5 mm height 18 pins tenstar esp32 s3 supermini
 name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 S3 SUPERMINI 18 PIN 18 MM WIDTH
   23 5 MM HEIGHT 18 PINS TENSTAR ESP32 S3 SUPERMINI
-oobb_details:
-- breakout_description: 18_mm_width_23_5_mm_height_18_pins
-  breakout_pcb_height: 23.5
-  breakout_pcb_width: 18
-  manufacturer: tenstar
-  oobb_name: mounting_plate_default
-  part_number: esp32_s3_supermini
-  taxonomy_1: electronic
-  taxonomy_14: tenstar
-  taxonomy_15: esp32_s3_supermini
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: esp32_s3
-  taxonomy_5: supermini_18_pin
-  taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-  type_1: microcontroller
-  type_2: esp32_s3
-  type_3: supermini_18_pin
-- breakout_description: 18_mm_width_23_5_mm_height_18_pins
-  breakout_pcb_height: 23.5
-  breakout_pcb_width: 18
-  manufacturer: tenstar
-  oobb_name: mounting_plate_oobb
-  part_number: esp32_s3_supermini
-  scad_output: working_oobb
-  taxonomy_1: electronic
-  taxonomy_14: tenstar
-  taxonomy_15: esp32_s3_supermini
-  taxonomy_2: breakout
-  taxonomy_3: microcontroller
-  taxonomy_4: esp32_s3
-  taxonomy_5: supermini_18_pin
-  taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-  type_1: microcontroller
-  type_2: esp32_s3
-  type_3: supermini_18_pin
-oobb_name: mounting_plate_default
+notes: []
+onboard_gpio_connections: []
+oobb_details: []
+oobb_name: microcontroller
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly:
+        header_pitch_mm: null
+        headers: unspecified
       breakout_description: 18_mm_width_23_5_mm_height_18_pins
       breakout_pcb_height: 23.5
       breakout_pcb_width: 18
+      chip:
+        family: esp32_s3
+        identity_scope: catalogue_chip_or_module_label
+        oomp_id: null
+        part_number: esp32_s3
+        silicon_revision: null
+      chip_resources:
+        clock_max_mhz: 240
+        cpu_core_count: 2
+        general_purpose_spi_controllers: 2
+        hardware_i2c_controllers: 2
+        hardware_uart_controllers: 3
+        pio_state_machines: 0
+        pwm_channels: 8
+        scope: silicon resources; board routing and firmware may reduce availability
+        source_id: chip_datasheet
+      connectors: {}
+      coordinate_system:
+        origin: centre_of_pcb_outline
+        units: mm
+        view: top_with_usb_at_positive_y
+        x_positive: right
+        y_positive: towards_usb
+      data_gaps:
+      - Assembled component keepouts and USB insertion/cable envelopes have not been
+        captured.
+      - No revision-specific primary Tenstar header drawing was established. Header
+        GPIO assignments, pad centres and hole locations remain unknown; related SuperMini
+        variants are not substituted.
+      default_interfaces:
+        i2c:
+          api: null
+          basis: unknown
+          framework: null
+          notes:
+          - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+            named board or generic SoC default.
+          peripheral: null
+          pin_keys:
+            scl: []
+            sda: []
+          protocol: i2c
+          scl_gpio: null
+          sda_gpio: null
+          signal_status:
+            scl: unverified
+            sda: unverified
+          source_ids: []
+          status: unverified
+          variant: null
+          variant_scope: unverified_carrier
+        spi:
+          api: null
+          basis: unknown
+          framework: null
+          miso_gpio: null
+          mosi_gpio: null
+          notes:
+          - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+            named board or generic SoC default.
+          peripheral: null
+          pin_keys:
+            miso: []
+            mosi: []
+            sck: []
+            ss: []
+          protocol: spi
+          sck_gpio: null
+          signal_status:
+            miso: unverified
+            mosi: unverified
+            sck: unverified
+            ss: unverified
+          source_ids: []
+          ss_gpio: null
+          status: unverified
+          variant: null
+          variant_scope: unverified_carrier
+        uart:
+          api: null
+          basis: unknown
+          framework: null
+          notes:
+          - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+            named board or generic SoC default.
+          peripheral: null
+          pin_keys:
+            rx: []
+            tx: []
+          protocol: uart
+          rx_gpio: null
+          signal_status:
+            rx: unverified
+            tx: unverified
+          source_ids: []
+          status: unverified
+          tx_gpio: null
+          variant: null
+          variant_scope: unverified_carrier
+      dimensions_mm:
+        assembled_height: null
+        height: 23.5
+        pcb_thickness: null
+        scope: nominal_catalogue_outline_not_measured
+        source_id: original_catalogue
+        status: unverified
+        width: 18
       directory: parts\electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
+      electrical:
+        gpio_5v_tolerant: false
+        logic_voltage_v: 3.3
+        source_id: chip_datasheet
+        usb_connector: null
+      form_factor: supermini_18_pin
+      gpio_summary:
+        analog_candidates: []
+        automatic_firmware_enable: false
+        exposed: []
+        general_io_candidates: []
+      interface_defaults_version: 1
+      item_kind: breakout
+      lab_support:
+        automatic_firmware_enable: false
+        gpio_matrix_routing: true
+        requires_reviewed_board_profile: true
+        status: catalogue_reference_only
       manufacturer: tenstar
+      memory:
+        external_flash_bytes: null
+        psram_bytes: null
+      mounting_hole_candidates: []
+      mounting_hole_details: []
+      mounting_hole_status: not_verified
+      mounting_holes: []
       name: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
       name_proper: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin 18
         Mm Width 23 5 Mm Height 18 Pins Tenstar Esp32 S3 Supermini
+      name_readable: Tenstar ESP32-S3 SuperMini (pinout unverified)
       name_space: electronic breakout microcontroller esp32 s3 supermini 18 pin 18
         mm width 23 5 mm height 18 pins tenstar esp32 s3 supermini
       name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 S3 SUPERMINI 18 PIN 18
         MM WIDTH 23 5 MM HEIGHT 18 PINS TENSTAR ESP32 S3 SUPERMINI
-      oobb_details:
-      - breakout_description: 18_mm_width_23_5_mm_height_18_pins
-        breakout_pcb_height: 23.5
-        breakout_pcb_width: 18
-        manufacturer: tenstar
-        oobb_name: mounting_plate_default
-        part_number: esp32_s3_supermini
-        taxonomy_1: electronic
-        taxonomy_14: tenstar
-        taxonomy_15: esp32_s3_supermini
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: esp32_s3
-        taxonomy_5: supermini_18_pin
-        taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-        type_1: microcontroller
-        type_2: esp32_s3
-        type_3: supermini_18_pin
-      - breakout_description: 18_mm_width_23_5_mm_height_18_pins
-        breakout_pcb_height: 23.5
-        breakout_pcb_width: 18
-        manufacturer: tenstar
-        oobb_name: mounting_plate_oobb
-        part_number: esp32_s3_supermini
-        scad_output: working_oobb
-        taxonomy_1: electronic
-        taxonomy_14: tenstar
-        taxonomy_15: esp32_s3_supermini
-        taxonomy_2: breakout
-        taxonomy_3: microcontroller
-        taxonomy_4: esp32_s3
-        taxonomy_5: supermini_18_pin
-        taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-        type_1: microcontroller
-        type_2: esp32_s3
-        type_3: supermini_18_pin
+      notes: []
+      onboard_gpio_connections: []
+      oobb_details: []
       part_number: esp32_s3_supermini
+      pinout_scope: Expansion connectors and explicitly listed test pads; USB socket
+        contacts excluded.
+      pinout_status: not_established
+      pins: {}
+      schema_version: 1
+      sources:
+      - accessed: '2026-10-22'
+        id: original_catalogue
+        local_file: null
+        scope: Nominal dimensions and identity; not manufacturer verification
+        title: Original populate entries in this repository
+        url: null
+      - accessed: '2026-10-22'
+        id: chip_datasheet
+        scope: GPIO capabilities, electrical limits and strapping; not carrier geometry
+        title: chip_datasheet
+        url: https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf
+      svg_details:
+        height: 23.5
+        stylesheet: microcontroller
+        svg_name: microcontroller
+        width: 18
       taxonomy_1: electronic
       taxonomy_10: ''
       taxonomy_11: ''
@@ -208,13 +419,35 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
 part_number: esp32_s3_supermini
-project_name: C:\gh\oomp_electronic_breakout
+pinout_scope: Expansion connectors and explicitly listed test pads; USB socket contacts
+  excluded.
+pinout_status: not_established
+pins: {}
+project_name: C:\gh\oomp_electronic_breakout_version_5
+schema_version: 1
+sources:
+- accessed: '2026-10-22'
+  id: original_catalogue
+  local_file: null
+  scope: Nominal dimensions and identity; not manufacturer verification
+  title: Original populate entries in this repository
+  url: null
+- accessed: '2026-10-22'
+  id: chip_datasheet
+  scope: GPIO capabilities, electrical limits and strapping; not carrier geometry
+  title: chip_datasheet
+  url: https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf
+svg_details:
+  height: 23.5
+  stylesheet: microcontroller
+  svg_name: microcontroller
+  width: 18
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -343,6 +576,14 @@ taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 thing:
+  _svg_detail:
+    height: 23.5
+    stylesheet: microcontroller
+    svg_name: microcontroller
+    width: 18
+  assembly:
+    header_pitch_mm: null
+    headers: unspecified
   bip_39_2_word_array:
   - join
   - river
@@ -376,1036 +617,159 @@ thing:
   breakout_description: 18_mm_width_23_5_mm_height_18_pins
   breakout_pcb_height: 23.5
   breakout_pcb_width: 18
-  classification: oobb
+  chip:
+    family: esp32_s3
+    identity_scope: catalogue_chip_or_module_label
+    oomp_id: null
+    part_number: esp32_s3
+    silicon_revision: null
+  chip_resources:
+    clock_max_mhz: 240
+    cpu_core_count: 2
+    general_purpose_spi_controllers: 2
+    hardware_i2c_controllers: 2
+    hardware_uart_controllers: 3
+    pio_state_machines: 0
+    pwm_channels: 8
+    scope: silicon resources; board routing and firmware may reduce availability
+    source_id: chip_datasheet
+  classification: svg
   color: ''
-  components:
-  - - depth: 3
-      height: 4.0
-      pos:
-      - 0.0
-      - 0.0
-      - 0
-      shape: rounded_rectangle
-      size:
-      - 59.0
-      - 59.0
-      - 3
-      type: positive
-      width: 4.0
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - -22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - -7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - -7.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - -7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 7.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -7.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -7.5
-      - -22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -7.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -7.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -7.5
-      - 22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -7.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 7.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 7.5
-      - -22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 7.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 7.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 7.5
-      - 22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 7.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - -22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - -7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - -7.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - -7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 7.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - -15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - -15.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - -15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 0.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 0.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 0.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 15.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -15.0
-      - -22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -15.0
-      - -22.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -15.0
-      - -22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -15.0
-      - 22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -15.0
-      - 22.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -15.0
-      - 22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 0.0
-      - -22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 0.0
-      - -22.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 0.0
-      - -22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 0.0
-      - 22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 0.0
-      - 22.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 0.0
-      - 22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 15.0
-      - -22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 15.0
-      - -22.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 15.0
-      - -22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 15.0
-      - 22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 15.0
-      - 22.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 15.0
-      - 22.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - -15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - -15.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - -15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 0.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 0.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 0.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 15.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  components_objects:
-  - breakout_description: 18_mm_width_23_5_mm_height_18_pins
-    breakout_pcb_height: 23.5
-    breakout_pcb_width: 18
-    depth: 3
-    filter: ''
-    height: 4.0
-    manufacturer: tenstar
-    modes:
-    - 3dpr
-    mounting_layout: full_wrap
-    navigation: true
-    oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
-    oomp_mode: project
-    oomp_run: true
-    overwrite: true
-    part_number: esp32_s3_supermini
-    pos:
-    - 0.0
-    - 0.0
-    - 0
-    shape: oobb_plate
-    taxonomy_1: electronic
-    taxonomy_14: tenstar
-    taxonomy_15: esp32_s3_supermini
-    taxonomy_2: breakout
-    taxonomy_3: microcontroller
-    taxonomy_4: esp32_s3
-    taxonomy_5: supermini_18_pin
-    taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-    typ: all
-    type: positive
-    type_1: microcontroller
-    type_2: esp32_s3
-    type_3: supermini_18_pin
-    width: 4.0
-  - depth: 5
-    pos:
-    - -22.5
-    - -22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - -7.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 7.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -7.5
-    - -22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -7.5
-    - 22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 7.5
-    - -22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 7.5
-    - 22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - -22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - -7.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 7.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - -15.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 0.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 15.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -15.0
-    - -22.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -15.0
-    - 22.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 0.0
-    - -22.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 0.0
-    - 22.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 15.0
-    - -22.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 15.0
-    - 22.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - -15.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 0.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 15.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  components_string:
-  - oobb_plate_shape_positive_type_3_depth_18_mm_width_23_5_mm_height_18_pins_breakout_description_23.5_breakout_pcb_height_18_breakout_pcb_width_tenstar_manufacturer_'3dpr'_modes_true_navigation_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_project_oomp_mode_true_oomp_run_true_overwrite_esp32_s3_supermini_part_number_electronic_taxonomy_1_tenstar_taxonomy_14_esp32_s3_supermini_taxonomy_15_breakout_taxonomy_2_microcontroller_taxonomy_3_esp32_s3_taxonomy_4_supermini_18_pin_taxonomy_5_18_mm_width_23_5_mm_height_18_pins_taxonomy_6_all_typ_microcontroller_type_1_esp32_s3_type_2_supermini_18_pin_type_3_full_wrap_mounting_layout_4.0_width_4.0_height
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-7.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_7.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-7.5_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-7.5_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_7.5_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_7.5_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_-7.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_7.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-22.5_-15.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-22.5_0.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-22.5_15.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-15.0_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-15.0_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_0.0_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_0.0_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_15.0_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_15.0_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_-15.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_0.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_15.0_-1_pos
-  description: default mounting plate default 0x0x0
+  connectors: {}
+  coordinate_system:
+    origin: centre_of_pcb_outline
+    units: mm
+    view: top_with_usb_at_positive_y
+    x_positive: right
+    y_positive: towards_usb
+  data_gaps:
+  - Assembled component keepouts and USB insertion/cable envelopes have not been captured.
+  - No revision-specific primary Tenstar header drawing was established. Header GPIO
+    assignments, pad centres and hole locations remain unknown; related SuperMini
+    variants are not substituted.
+  default_interfaces:
+    i2c:
+      api: null
+      basis: unknown
+      framework: null
+      notes:
+      - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+        named board or generic SoC default.
+      peripheral: null
+      pin_keys:
+        scl: []
+        sda: []
+      protocol: i2c
+      scl_gpio: null
+      sda_gpio: null
+      signal_status:
+        scl: unverified
+        sda: unverified
+      source_ids: []
+      status: unverified
+      variant: null
+      variant_scope: unverified_carrier
+    spi:
+      api: null
+      basis: unknown
+      framework: null
+      miso_gpio: null
+      mosi_gpio: null
+      notes:
+      - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+        named board or generic SoC default.
+      peripheral: null
+      pin_keys:
+        miso: []
+        mosi: []
+        sck: []
+        ss: []
+      protocol: spi
+      sck_gpio: null
+      signal_status:
+        miso: unverified
+        mosi: unverified
+        sck: unverified
+        ss: unverified
+      source_ids: []
+      ss_gpio: null
+      status: unverified
+      variant: null
+      variant_scope: unverified_carrier
+    uart:
+      api: null
+      basis: unknown
+      framework: null
+      notes:
+      - Revision-specific carrier pinout is unverified. Do not substitute a similarly
+        named board or generic SoC default.
+      peripheral: null
+      pin_keys:
+        rx: []
+        tx: []
+      protocol: uart
+      rx_gpio: null
+      signal_status:
+        rx: unverified
+        tx: unverified
+      source_ids: []
+      status: unverified
+      tx_gpio: null
+      variant: null
+      variant_scope: unverified_carrier
+  depth: 3
+  depth_mm: 3
+  description: ''
   description_extra: ''
   description_main: ''
+  dimensions_mm:
+    assembled_height: null
+    height: 23.5
+    pcb_thickness: null
+    scope: nominal_catalogue_outline_not_measured
+    source_id: original_catalogue
+    status: unverified
+    width: 18
   directory: parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
+  electrical:
+    gpio_5v_tolerant: false
+    logic_voltage_v: 3.3
+    source_id: chip_datasheet
+    usb_connector: null
+  extra: ''
+  form_factor: supermini_18_pin
+  gpio_summary:
+    analog_candidates: []
+    automatic_firmware_enable: false
+    exposed: []
+    general_io_candidates: []
+  height: 23.5
+  height_mm: 351.5
   id: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
   id_no_class: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
   id_no_size: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
   id_no_type: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
+  interface_defaults_version: 1
+  item_kind: breakout
   kwargs:
-    breakout_description: 18_mm_width_23_5_mm_height_18_pins
-    breakout_pcb_height: 23.5
-    breakout_pcb_width: 18
     filter: ''
-    manufacturer: tenstar
-    modes:
-    - 3dpr
-    navigation: true
-    oobb_name: mounting_plate_default
+    height: 23.5
+    navigation: false
     oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_description_main: _
     oomp_mode: project
-    oomp_run: true
     overwrite: true
-    part_number: esp32_s3_supermini
+    part_styles: {}
     save_type: all
-    taxonomy_1: electronic
-    taxonomy_14: tenstar
-    taxonomy_15: esp32_s3_supermini
-    taxonomy_2: breakout
-    taxonomy_3: microcontroller
-    taxonomy_4: esp32_s3
-    taxonomy_5: supermini_18_pin
-    taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-    typ: all
-    type: default_mounting_plate_default
-    type_1: microcontroller
-    type_2: esp32_s3
-    type_3: supermini_18_pin
+    stylesheet: microcontroller
+    type: default_microcontroller
+    wait_for_parts: true
+    width: 18
+  lab_support:
+    automatic_firmware_enable: false
+    gpio_matrix_routing: true
+    requires_reviewed_board_profile: true
+    status: catalogue_reference_only
   link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
   link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
   link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
@@ -1419,6 +783,13 @@ thing:
   md5_6_alpha: 4ov2z
   md5_6_alpha_upper: 4OV2Z
   md5_6_upper: 78375B
+  memory:
+    external_flash_bytes: null
+    psram_bytes: null
+  mounting_hole_candidates: []
+  mounting_hole_details: []
+  mounting_hole_status: not_verified
+  mounting_holes: []
   name: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin 18 Mm Width
     23 5 Mm Height 18 Pins Tenstar Esp32 S3 Supermini
   name_no_class: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin 18
@@ -1429,104 +800,196 @@ thing:
     Width 23 5 Mm Height 18 Pins Tenstar Esp32 S3 Supermini
   name_proper: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin 18 Mm
     Width 23 5 Mm Height 18 Pins Tenstar Esp32 S3 Supermini
-  name_short: Default Mounting Plate Default
+  name_readable: Tenstar ESP32-S3 SuperMini (pinout unverified)
   name_space: electronic breakout microcontroller esp32 s3 supermini 18 pin 18 mm
     width 23 5 mm height 18 pins tenstar esp32 s3 supermini
-  name_text: Oobb Part Default Mounting Plate Default
   name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 S3 SUPERMINI 18 PIN 18 MM
     WIDTH 23 5 MM HEIGHT 18 PINS TENSTAR ESP32 S3 SUPERMINI
-  oobb_details:
-  - breakout_description: 18_mm_width_23_5_mm_height_18_pins
-    breakout_pcb_height: 23.5
-    breakout_pcb_width: 18
-    manufacturer: tenstar
-    oobb_name: mounting_plate_default
-    part_number: esp32_s3_supermini
-    taxonomy_1: electronic
-    taxonomy_14: tenstar
-    taxonomy_15: esp32_s3_supermini
-    taxonomy_2: breakout
-    taxonomy_3: microcontroller
-    taxonomy_4: esp32_s3
-    taxonomy_5: supermini_18_pin
-    taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-    type_1: microcontroller
-    type_2: esp32_s3
-    type_3: supermini_18_pin
-  - breakout_description: 18_mm_width_23_5_mm_height_18_pins
-    breakout_pcb_height: 23.5
-    breakout_pcb_width: 18
-    manufacturer: tenstar
-    oobb_name: mounting_plate_oobb
-    part_number: esp32_s3_supermini
-    scad_output: working_oobb
-    taxonomy_1: electronic
-    taxonomy_14: tenstar
-    taxonomy_15: esp32_s3_supermini
-    taxonomy_2: breakout
-    taxonomy_3: microcontroller
-    taxonomy_4: esp32_s3
-    taxonomy_5: supermini_18_pin
-    taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-    type_1: microcontroller
-    type_2: esp32_s3
-    type_3: supermini_18_pin
-  oobb_name: mounting_plate_default
+  notes: []
+  onboard_gpio_connections: []
+  oobb_details: []
+  oobb_name: microcontroller
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly:
+          header_pitch_mm: null
+          headers: unspecified
         breakout_description: 18_mm_width_23_5_mm_height_18_pins
         breakout_pcb_height: 23.5
         breakout_pcb_width: 18
+        chip:
+          family: esp32_s3
+          identity_scope: catalogue_chip_or_module_label
+          oomp_id: null
+          part_number: esp32_s3
+          silicon_revision: null
+        chip_resources:
+          clock_max_mhz: 240
+          cpu_core_count: 2
+          general_purpose_spi_controllers: 2
+          hardware_i2c_controllers: 2
+          hardware_uart_controllers: 3
+          pio_state_machines: 0
+          pwm_channels: 8
+          scope: silicon resources; board routing and firmware may reduce availability
+          source_id: chip_datasheet
+        connectors: {}
+        coordinate_system:
+          origin: centre_of_pcb_outline
+          units: mm
+          view: top_with_usb_at_positive_y
+          x_positive: right
+          y_positive: towards_usb
+        data_gaps:
+        - Assembled component keepouts and USB insertion/cable envelopes have not
+          been captured.
+        - No revision-specific primary Tenstar header drawing was established. Header
+          GPIO assignments, pad centres and hole locations remain unknown; related
+          SuperMini variants are not substituted.
+        default_interfaces:
+          i2c:
+            api: null
+            basis: unknown
+            framework: null
+            notes:
+            - Revision-specific carrier pinout is unverified. Do not substitute a
+              similarly named board or generic SoC default.
+            peripheral: null
+            pin_keys:
+              scl: []
+              sda: []
+            protocol: i2c
+            scl_gpio: null
+            sda_gpio: null
+            signal_status:
+              scl: unverified
+              sda: unverified
+            source_ids: []
+            status: unverified
+            variant: null
+            variant_scope: unverified_carrier
+          spi:
+            api: null
+            basis: unknown
+            framework: null
+            miso_gpio: null
+            mosi_gpio: null
+            notes:
+            - Revision-specific carrier pinout is unverified. Do not substitute a
+              similarly named board or generic SoC default.
+            peripheral: null
+            pin_keys:
+              miso: []
+              mosi: []
+              sck: []
+              ss: []
+            protocol: spi
+            sck_gpio: null
+            signal_status:
+              miso: unverified
+              mosi: unverified
+              sck: unverified
+              ss: unverified
+            source_ids: []
+            ss_gpio: null
+            status: unverified
+            variant: null
+            variant_scope: unverified_carrier
+          uart:
+            api: null
+            basis: unknown
+            framework: null
+            notes:
+            - Revision-specific carrier pinout is unverified. Do not substitute a
+              similarly named board or generic SoC default.
+            peripheral: null
+            pin_keys:
+              rx: []
+              tx: []
+            protocol: uart
+            rx_gpio: null
+            signal_status:
+              rx: unverified
+              tx: unverified
+            source_ids: []
+            status: unverified
+            tx_gpio: null
+            variant: null
+            variant_scope: unverified_carrier
+        dimensions_mm:
+          assembled_height: null
+          height: 23.5
+          pcb_thickness: null
+          scope: nominal_catalogue_outline_not_measured
+          source_id: original_catalogue
+          status: unverified
+          width: 18
         directory: parts\electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
+        electrical:
+          gpio_5v_tolerant: false
+          logic_voltage_v: 3.3
+          source_id: chip_datasheet
+          usb_connector: null
+        form_factor: supermini_18_pin
+        gpio_summary:
+          analog_candidates: []
+          automatic_firmware_enable: false
+          exposed: []
+          general_io_candidates: []
+        interface_defaults_version: 1
+        item_kind: breakout
+        lab_support:
+          automatic_firmware_enable: false
+          gpio_matrix_routing: true
+          requires_reviewed_board_profile: true
+          status: catalogue_reference_only
         manufacturer: tenstar
+        memory:
+          external_flash_bytes: null
+          psram_bytes: null
+        mounting_hole_candidates: []
+        mounting_hole_details: []
+        mounting_hole_status: not_verified
+        mounting_holes: []
         name: electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
         name_proper: Electronic Breakout Microcontroller Esp32 S3 Supermini 18 Pin
           18 Mm Width 23 5 Mm Height 18 Pins Tenstar Esp32 S3 Supermini
+        name_readable: Tenstar ESP32-S3 SuperMini (pinout unverified)
         name_space: electronic breakout microcontroller esp32 s3 supermini 18 pin
           18 mm width 23 5 mm height 18 pins tenstar esp32 s3 supermini
         name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 S3 SUPERMINI 18 PIN
           18 MM WIDTH 23 5 MM HEIGHT 18 PINS TENSTAR ESP32 S3 SUPERMINI
-        oobb_details:
-        - breakout_description: 18_mm_width_23_5_mm_height_18_pins
-          breakout_pcb_height: 23.5
-          breakout_pcb_width: 18
-          manufacturer: tenstar
-          oobb_name: mounting_plate_default
-          part_number: esp32_s3_supermini
-          taxonomy_1: electronic
-          taxonomy_14: tenstar
-          taxonomy_15: esp32_s3_supermini
-          taxonomy_2: breakout
-          taxonomy_3: microcontroller
-          taxonomy_4: esp32_s3
-          taxonomy_5: supermini_18_pin
-          taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-          type_1: microcontroller
-          type_2: esp32_s3
-          type_3: supermini_18_pin
-        - breakout_description: 18_mm_width_23_5_mm_height_18_pins
-          breakout_pcb_height: 23.5
-          breakout_pcb_width: 18
-          manufacturer: tenstar
-          oobb_name: mounting_plate_oobb
-          part_number: esp32_s3_supermini
-          scad_output: working_oobb
-          taxonomy_1: electronic
-          taxonomy_14: tenstar
-          taxonomy_15: esp32_s3_supermini
-          taxonomy_2: breakout
-          taxonomy_3: microcontroller
-          taxonomy_4: esp32_s3
-          taxonomy_5: supermini_18_pin
-          taxonomy_6: 18_mm_width_23_5_mm_height_18_pins
-          type_1: microcontroller
-          type_2: esp32_s3
-          type_3: supermini_18_pin
+        notes: []
+        onboard_gpio_connections: []
+        oobb_details: []
         part_number: esp32_s3_supermini
+        pinout_scope: Expansion connectors and explicitly listed test pads; USB socket
+          contacts excluded.
+        pinout_status: not_established
+        pins: {}
+        schema_version: 1
+        sources:
+        - accessed: '2026-10-22'
+          id: original_catalogue
+          local_file: null
+          scope: Nominal dimensions and identity; not manufacturer verification
+          title: Original populate entries in this repository
+          url: null
+        - accessed: '2026-10-22'
+          id: chip_datasheet
+          scope: GPIO capabilities, electrical limits and strapping; not carrier geometry
+          title: chip_datasheet
+          url: https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf
+        svg_details:
+          height: 23.5
+          stylesheet: microcontroller
+          svg_name: microcontroller
+          width: 18
         taxonomy_1: electronic
         taxonomy_10: ''
         taxonomy_11: ''
@@ -1549,14 +1012,180 @@ thing:
       dict_data_files: {}
       dict_data_files_exists: {}
       file_output: label_oomp.svg
-      file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+      file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
       search_and_replace: []
     file_test: label_oomp.pdf
     retries_until_complete: 0
   oomp_key: oomp_electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini
   part_number: esp32_s3_supermini
-  short_name: ''
-  size: default_mounting_plate_default
+  pinout_scope: Expansion connectors and explicitly listed test pads; USB socket contacts
+    excluded.
+  pinout_status: not_established
+  pins: {}
+  schema_version: 1
+  size: ''
+  sources:
+  - accessed: '2026-10-22'
+    id: original_catalogue
+    local_file: null
+    scope: Nominal dimensions and identity; not manufacturer verification
+    title: Original populate entries in this repository
+    url: null
+  - accessed: '2026-10-22'
+    id: chip_datasheet
+    scope: GPIO capabilities, electrical limits and strapping; not carrier geometry
+    title: chip_datasheet
+    url: https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf
+  styles:
+    board:
+      color: '#22685b'
+      stroke: '#17483e'
+      stroke_width: 0.25
+    hole:
+      color: '#ffffff'
+      stroke: '#8c7948'
+      stroke_width: 0.18
+    label:
+      color: '#203b44'
+      font: DejaVu Sans, Arial, sans-serif
+      halign: center
+      size: 1.35
+      stroke: none
+      stroke_width: 0
+      valign: center
+    label.board:
+      color: '#ffffff'
+      size: 1.4
+    label.detail:
+      color: '#52666b'
+      size: 1.2
+    label.title:
+      size: 2.1
+    pad:
+      color: '#e9bd57'
+      stroke: '#805d12'
+      stroke_width: 0.15
+    pad.analog:
+      color: '#ab8fe0'
+    pad.ground:
+      color: '#b9c4c9'
+    pad.power:
+      color: '#eea06c'
+    pad.reserved:
+      color: '#d7d7d7'
+      stroke: '#a84848'
+      stroke_width: 0.3
+  svg_components:
+  - color: '#ffffff'
+    pos:
+    - 0.0
+    - -3.5
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: rect
+    size:
+    - 100
+    - 56.5
+    - 0
+    stroke: none
+    stroke_width: 0
+  - color: '#22685b'
+    pos:
+    - 0
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: rect
+    size:
+    - 18
+    - 23.5
+    - 0
+    stroke: '#17483e'
+    stroke_width: 0.25
+    style_name: board
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: center
+    pos:
+    - 0
+    - 19.75
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 2.1
+    stroke: none
+    stroke_width: 0
+    style_name: label.title
+    text: Tenstar ESP32-S3 SuperMini (pinout unverified)
+    valign: center
+  - color: '#52666b'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: center
+    pos:
+    - 0
+    - 15.75
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.2
+    stroke: none
+    stroke_width: 0
+    style_name: label.detail
+    text: 18 x 23.5 mm nominal envelope | top view | +Y towards USB
+    valign: center
+  - color: '#52666b'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: center
+    pos:
+    - 0
+    - -23.75
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.2
+    stroke: none
+    stroke_width: 0
+    style_name: label.detail
+    text: 'Outline: unverified | holes: not verified'
+    valign: center
+  - color: '#ffffff'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: center
+    pos:
+    - 0
+    - -4
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.4
+    stroke: none
+    stroke_width: 0
+    style_name: label.board
+    text: PINOUT UNVERIFIED
+    valign: center
+  svg_details:
+    height: 23.5
+    stylesheet: microcontroller
+    svg_name: microcontroller
+    width: 18
   taxonomy_1: electronic
   taxonomy_10: ''
   taxonomy_11: ''
@@ -1684,12 +1313,16 @@ thing:
   taxonomy_7: ''
   taxonomy_8: ''
   taxonomy_9: ''
-  type: part
+  type: default_microcontroller
   type_1: microcontroller
   type_2: esp32_s3
   type_3: supermini_18_pin
   url_chat: ''
+  wait_for_parts: true
+  width: 18
+  width_mm: 269.0
 type_1: microcontroller
 type_2: esp32_s3
 type_3: supermini_18_pin
 url_chat: ''
+wait_for_parts: true

@@ -72,6 +72,8 @@ item_kind: breakout
 kwargs:
   breakout_pcb_height: 25.4
   breakout_pcb_width: 25.4
+  export_stl: true
+  filter: ''
   modes:
   - 3dpr
   mounting_hole_details:
@@ -120,14 +122,16 @@ kwargs:
     - -10.16
   mounting_layout: short_sides
   mounting_lift: 3
+  navigation: true
   oobb_name: mounting_plate_default
   oomp_description_extra: ''
   oomp_description_main: mounting_plate_default_
+  oomp_mode: project
+  oomp_run: false
   overwrite: true
-  part_ids:
-  - electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397
   scad_output: 3dpr_short_sides
   type: default_mounting_plate_default
+  wait_for_parts: true
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397
@@ -449,6 +453,7 @@ oobb_details:
   scad_output: 3dpr_long_side
 oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -1063,5 +1068,6 @@ type_2: motion
 type_3: imu_6_axis
 type_4: bmi270
 url_chat: ''
+wait_for_parts: true
 webpage: https://www.sparkfun.com/sparkfun-6dof-imu-breakout-bmi270-qwiic.html
 webpage_sparkfun: https://www.sparkfun.com/sparkfun-6dof-imu-breakout-bmi270-qwiic.html

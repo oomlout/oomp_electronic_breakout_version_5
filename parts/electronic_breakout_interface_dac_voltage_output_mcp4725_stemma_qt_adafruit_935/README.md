@@ -97,69 +97,10 @@ id: electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_
 id_no_class: electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
 id_no_size: electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
 id_no_type: electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
-id_oobb: electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
 interface_scope: documented_board_interfaces_only
 interfaces:
 - i2c
 item_kind: breakout
-kwargs:
-  breakout_pcb_height: 17.78
-  breakout_pcb_width: 25.4
-  modes:
-  - 3dpr
-  mounting_hole_details:
-  - diameter_mm: 2.5
-    id: U$20:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad
-    x_mm: -10.16
-    y_mm: 6.35
-  - diameter_mm: 2.5
-    id: U$21:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad
-    x_mm: 10.16
-    y_mm: 6.35
-  - diameter_mm: 2.5
-    id: U$25:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad
-    x_mm: -10.16
-    y_mm: -6.35
-  - diameter_mm: 2.5
-    id: U$27:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad
-    x_mm: 10.16
-    y_mm: -6.35
-  mounting_hole_radius_name: m2
-  mounting_hole_radius_names:
-  - m2
-  - m2
-  - m2
-  - m2
-  mounting_holes:
-  - - -10.16
-    - 6.35
-  - - 10.16
-    - 6.35
-  - - -10.16
-    - -6.35
-  - - 10.16
-    - -6.35
-  mounting_layout: full_wrap
-  mounting_lift: 3
-  oobb_name: mounting_plate_default
-  oomp_description_extra: ''
-  oomp_description_main: mounting_plate_default_
-  overwrite: true
-  part_ids:
-  - electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
-  type: default_mounting_plate_default
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
@@ -486,8 +427,8 @@ oobb_details:
   mounting_lift: 3
   oobb_name: mounting_plate_default
   scad_output: 3dpr_long_side
-oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -917,7 +858,6 @@ part_number: '935'
 part_number_adafruit: '935'
 pinout_status: unverified
 pins: {}
-project_name: C:\gh\oomp_electronic_breakout_version_5
 research_date: '2026-10-23'
 schema_version: 1
 sources:

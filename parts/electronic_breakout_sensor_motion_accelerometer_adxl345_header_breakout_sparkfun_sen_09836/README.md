@@ -97,50 +97,11 @@ id: electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_spar
 id_no_class: electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
 id_no_size: electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
 id_no_type: electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
-id_oobb: electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
 interface_scope: documented_board_interfaces_only
 interfaces:
 - i2c
 - spi
 item_kind: breakout
-kwargs:
-  breakout_pcb_height: 15.24
-  breakout_pcb_width: 20.32
-  modes:
-  - 3dpr
-  mounting_hole_details:
-  - diameter_mm: 3.302
-    id: JP2:hole:1
-    package: STAND-OFF
-    plated: false
-    source_id: mounting_cad
-    x_mm: -7.62
-    y_mm: 5.08
-  - diameter_mm: 3.302
-    id: JP3:hole:1
-    package: STAND-OFF
-    plated: false
-    source_id: mounting_cad
-    x_mm: 7.62
-    y_mm: 5.08
-  mounting_hole_radius_name: m3
-  mounting_hole_radius_names:
-  - m3
-  - m3
-  mounting_holes:
-  - - -7.62
-    - 5.08
-  - - 7.62
-    - 5.08
-  mounting_layout: full_wrap
-  mounting_lift: 3
-  oobb_name: mounting_plate_default
-  oomp_description_extra: ''
-  oomp_description_main: mounting_plate_default_
-  overwrite: true
-  part_ids:
-  - electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
-  type: default_mounting_plate_default
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
@@ -370,8 +331,8 @@ oobb_details:
   mounting_lift: 3
   oobb_name: mounting_plate_default
   scad_output: 3dpr_long_side
-oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -701,7 +662,6 @@ part_number: sen_09836
 part_number_sparkfun: SEN-09836
 pinout_status: unverified
 pins: {}
-project_name: C:\gh\oomp_electronic_breakout_version_5
 research_date: '2026-10-23'
 schema_version: 1
 sources:

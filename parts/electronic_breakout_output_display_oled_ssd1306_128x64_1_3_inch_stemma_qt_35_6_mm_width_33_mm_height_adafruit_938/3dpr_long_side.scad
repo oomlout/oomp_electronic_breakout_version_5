@@ -4,17 +4,17 @@ difference() {
 	union() {
 		translate(v = [0.0, 7.5, 0]) {
 			hull() {
-				translate(v = [-17.0, 24.5, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [-15.0, 22.5, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [17.0, 24.5, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [15.0, 22.5, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [-17.0, -24.5, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [-15.0, -22.5, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [17.0, -24.5, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [15.0, -22.5, 0]) {
+					cylinder(h = 3, r = 7);
 				}
 			}
 		}

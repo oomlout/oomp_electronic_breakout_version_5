@@ -314,11 +314,6 @@ sources:
     nine drill candidates inspected.
   sha256: 4b34fb80307cfd8d4008901a69409346b4d8c301a6afd522ce289ca682187e7c
   url: https://raw.githubusercontent.com/sparkfun/Qwiic_Atmospheric_Sensor_Breakout_BME280/69d2067e2999ea92fe713dfb745f2955c7e2953a/Hardware/Qwiic_Atmospheric_Sensor.brd
-svg_details:
-- export_pdf: true
-  stylesheet: coordinate
-  svg_name: coordinate_diagram
-  svg_output: working_coordinate_diagram
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

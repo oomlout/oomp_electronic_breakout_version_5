@@ -72,6 +72,8 @@ item_kind: breakout
 kwargs:
   breakout_pcb_height: 15.24
   breakout_pcb_width: 20.32
+  export_stl: true
+  filter: ''
   modes:
   - 3dpr
   mounting_hole_details:
@@ -100,14 +102,16 @@ kwargs:
     - 5.08
   mounting_layout: long_side
   mounting_lift: 3
+  navigation: true
   oobb_name: mounting_plate_default
   oomp_description_extra: ''
   oomp_description_main: mounting_plate_default_
+  oomp_mode: project
+  oomp_run: false
   overwrite: true
-  part_ids:
-  - electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
   scad_output: 3dpr_long_side
   type: default_mounting_plate_default
+  wait_for_parts: true
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
@@ -322,6 +326,7 @@ oobb_details:
   scad_output: 3dpr_long_side
 oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -845,6 +850,7 @@ thing:
       - 0.0
       - 0.0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 29.0
@@ -1338,6 +1344,8 @@ thing:
   - breakout_pcb_height: 15.24
     breakout_pcb_width: 20.32
     depth: 3
+    export_stl: true
+    filter: ''
     height: 3.0
     modes:
     - 3dpr
@@ -1367,10 +1375,11 @@ thing:
       - 5.08
     mounting_layout: long_side
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
     pos:
     - 0.0
     - 0.0
@@ -1379,6 +1388,7 @@ thing:
     scad_output: 3dpr_long_side
     shape: oobb_plate
     type: positive
+    wait_for_parts: true
     width: 2.0
   - depth: 5
     pos:
@@ -1407,6 +1417,8 @@ thing:
   - breakout_pcb_height: 15.24
     breakout_pcb_width: 20.32
     depth: 6
+    export_stl: true
+    filter: ''
     height: 3
     modes:
     - 3dpr
@@ -1436,10 +1448,11 @@ thing:
       - 5.08
     mounting_layout: long_side
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
     pos:
     - -7.62
     - 5.08
@@ -1453,10 +1466,13 @@ thing:
     scad_output: 3dpr_long_side
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 15.24
     breakout_pcb_width: 20.32
     depth: 3
+    export_stl: true
+    filter: ''
     height: 3
     modes:
     - 3dpr
@@ -1486,10 +1502,11 @@ thing:
       - 5.08
     mounting_layout: long_side
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
     pos:
     - -7.62
     - 5.08
@@ -1499,10 +1516,13 @@ thing:
     scad_output: 3dpr_long_side
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 15.24
     breakout_pcb_width: 20.32
     depth: 6
+    export_stl: true
+    filter: ''
     height: 3
     modes:
     - 3dpr
@@ -1532,10 +1552,11 @@ thing:
       - 5.08
     mounting_layout: long_side
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
     pos:
     - 7.62
     - 5.08
@@ -1549,10 +1570,13 @@ thing:
     scad_output: 3dpr_long_side
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 15.24
     breakout_pcb_width: 20.32
     depth: 3
+    export_stl: true
+    filter: ''
     height: 3
     modes:
     - 3dpr
@@ -1582,10 +1606,11 @@ thing:
       - 5.08
     mounting_layout: long_side
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
     pos:
     - 7.62
     - 5.08
@@ -1595,16 +1620,17 @@ thing:
     scad_output: 3dpr_long_side
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   components_string:
-  - oobb_plate_shape_positive_type_3_depth_'electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_2.0_width_3.0_height
+  - oobb_plate_shape_positive_type_3_depth_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_2.0_width_3.0_height
   - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-7.5_15.0_-1_pos
   - oobb_hole_shape_negative_type_m6_radius_name_5_depth_7.5_15.0_-1_pos
   - oobb_hole_shape_negative_type_m3_radius_name_5_depth_0.0_15.0_-1_pos
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_-7.62_5.08_0_pos_'electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_4_width_3_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_-7.62_5.08_4.5_pos_'electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_4_width_3_height_2.75_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_7.62_5.08_0_pos_'electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_4_width_3_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_7.62_5.08_4.5_pos_'electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895'_part_ids_'3dpr'_modes_none_save_type_true_overwrite_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_4_width_3_height_2.75_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_-7.62_5.08_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_4_width_3_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_-7.62_5.08_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_4_width_3_height_2.75_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_7.62_5.08_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_4_width_3_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_7.62_5.08_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_15.24_breakout_pcb_height_20.32_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$5:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-7.62_'y_mm':5.08}_{'diameter_mm':2.5_'id':'u$6:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':7.62_'y_mm':5.08}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_mounting_hole_radius_names_-7.62_5.08_7.62_5.08_mounting_holes_long_side_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_3dpr_long_side_scad_output_4_width_3_height_2.75_radius
   data_gaps:
   - Physical connector/pad map and coordinates not imported.
   - Located mounting holes and complete assembly/connector clearances not imported.
@@ -1644,6 +1670,8 @@ thing:
   kwargs:
     breakout_pcb_height: 15.24
     breakout_pcb_width: 20.32
+    export_stl: true
+    filter: ''
     modes:
     - 3dpr
     mounting_hole_details:
@@ -1672,15 +1700,17 @@ thing:
       - 5.08
     mounting_layout: long_side
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
     oomp_description_extra: ''
     oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    part_ids:
-    - electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
     save_type: none
     scad_output: 3dpr_long_side
     type: default_mounting_plate_default
+    wait_for_parts: true
   link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
   link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
   link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
@@ -1901,6 +1931,7 @@ thing:
     scad_output: 3dpr_long_side
   oobb_name: mounting_plate_default
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -2386,6 +2417,7 @@ thing:
   type_3: 256_kbit
   type_4: ''
   url_chat: ''
+  wait_for_parts: true
   webpage: https://www.adafruit.com/product/1895
   webpage_adafruit: https://www.adafruit.com/product/1895
 type_1: memory
@@ -2393,5 +2425,6 @@ type_2: fram
 type_3: 256_kbit
 type_4: ''
 url_chat: ''
+wait_for_parts: true
 webpage: https://www.adafruit.com/product/1895
 webpage_adafruit: https://www.adafruit.com/product/1895

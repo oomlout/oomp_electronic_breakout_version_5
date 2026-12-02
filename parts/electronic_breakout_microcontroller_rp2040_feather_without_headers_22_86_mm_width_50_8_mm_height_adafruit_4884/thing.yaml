@@ -285,11 +285,15 @@ id_no_class: electronic_breakout_microcontroller_rp2040_feather_without_headers_
 id_no_size: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
 id_no_type: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
 id_oobb: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
+id_svg: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
 interface_defaults_version: 1
 item_kind: breakout
 kwargs:
   breakout_pcb_height: 50.8
   breakout_pcb_width: 22.86
+  export_stl: true
+  filter: ''
+  height: 50.8
   modes:
   - 3dpr
   mounting_hole_details:
@@ -336,12 +340,20 @@ kwargs:
     - 22.86
   - - -8.89
     - 22.86
+  mounting_layout: full_wrap
   mounting_lift: 3
+  navigation: false
   oobb_name: mounting_plate_default
   oomp_description_extra: ''
-  oomp_description_main: mounting_plate_default_
+  oomp_description_main: _
+  oomp_mode: project
+  oomp_run: false
   overwrite: true
-  type: default_mounting_plate_default
+  part_styles: {}
+  stylesheet: microcontroller
+  type: C:\gh\oomp_electronic_breakout_version_5_microcontroller
+  wait_for_parts: true
+  width: 22.86
 lab_support:
   automatic_firmware_enable: false
   gpio_matrix_routing: false
@@ -650,10 +662,112 @@ oobb_details:
     - 22.86
   - - -8.89
     - 22.86
+  mounting_layout: full_wrap
   mounting_lift: 3
   oobb_name: mounting_plate_default
-oobb_name: mounting_plate_default
+- breakout_pcb_height: 50.8
+  breakout_pcb_width: 22.86
+  mounting_hole_details:
+  - diameter_mm: 2.54
+    id: plain:1
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: -22.86
+  - diameter_mm: 2.54
+    id: plain:2
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: -22.86
+  - diameter_mm: 2.5
+    id: U$31:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: 22.86
+  - diameter_mm: 2.5
+    id: U$32:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: 22.86
+  mounting_hole_radius_name: m2
+  mounting_hole_radius_names:
+  - m2
+  - m2
+  - m2
+  - m2
+  mounting_holes:
+  - - 8.89
+    - -22.86
+  - - -8.89
+    - -22.86
+  - - 8.89
+    - 22.86
+  - - -8.89
+    - 22.86
+  mounting_layout: short_sides
+  mounting_lift: 3
+  oobb_name: mounting_plate_default
+  scad_output: 3dpr_short_sides
+- breakout_pcb_height: 50.8
+  breakout_pcb_width: 22.86
+  mounting_hole_details:
+  - diameter_mm: 2.54
+    id: plain:1
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: -22.86
+  - diameter_mm: 2.54
+    id: plain:2
+    package: plain
+    plated: false
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: -22.86
+  - diameter_mm: 2.5
+    id: U$31:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 8.89
+    y_mm: 22.86
+  - diameter_mm: 2.5
+    id: U$32:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -8.89
+    y_mm: 22.86
+  mounting_hole_radius_name: m2
+  mounting_hole_radius_names:
+  - m2
+  - m2
+  - m2
+  - m2
+  mounting_holes:
+  - - 8.89
+    - -22.86
+  - - -8.89
+    - -22.86
+  - - 8.89
+    - 22.86
+  - - -8.89
+    - 22.86
+  mounting_layout: long_side
+  mounting_lift: 3
+  oobb_name: mounting_plate_default
+  scad_output: 3dpr_long_side
+oobb_name: microcontroller
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -1203,8 +1317,109 @@ oomlout_ai_roboclick_1:
           - 22.86
         - - -8.89
           - 22.86
+        mounting_layout: full_wrap
         mounting_lift: 3
         oobb_name: mounting_plate_default
+      - breakout_pcb_height: 50.8
+        breakout_pcb_width: 22.86
+        mounting_hole_details:
+        - diameter_mm: 2.54
+          id: plain:1
+          package: plain
+          plated: false
+          source_id: mounting_cad
+          x_mm: 8.89
+          y_mm: -22.86
+        - diameter_mm: 2.54
+          id: plain:2
+          package: plain
+          plated: false
+          source_id: mounting_cad
+          x_mm: -8.89
+          y_mm: -22.86
+        - diameter_mm: 2.5
+          id: U$31:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: 8.89
+          y_mm: 22.86
+        - diameter_mm: 2.5
+          id: U$32:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: -8.89
+          y_mm: 22.86
+        mounting_hole_radius_name: m2
+        mounting_hole_radius_names:
+        - m2
+        - m2
+        - m2
+        - m2
+        mounting_holes:
+        - - 8.89
+          - -22.86
+        - - -8.89
+          - -22.86
+        - - 8.89
+          - 22.86
+        - - -8.89
+          - 22.86
+        mounting_layout: short_sides
+        mounting_lift: 3
+        oobb_name: mounting_plate_default
+        scad_output: 3dpr_short_sides
+      - breakout_pcb_height: 50.8
+        breakout_pcb_width: 22.86
+        mounting_hole_details:
+        - diameter_mm: 2.54
+          id: plain:1
+          package: plain
+          plated: false
+          source_id: mounting_cad
+          x_mm: 8.89
+          y_mm: -22.86
+        - diameter_mm: 2.54
+          id: plain:2
+          package: plain
+          plated: false
+          source_id: mounting_cad
+          x_mm: -8.89
+          y_mm: -22.86
+        - diameter_mm: 2.5
+          id: U$31:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: 8.89
+          y_mm: 22.86
+        - diameter_mm: 2.5
+          id: U$32:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: -8.89
+          y_mm: 22.86
+        mounting_hole_radius_name: m2
+        mounting_hole_radius_names:
+        - m2
+        - m2
+        - m2
+        - m2
+        mounting_holes:
+        - - 8.89
+          - -22.86
+        - - -8.89
+          - -22.86
+        - - 8.89
+          - 22.86
+        - - -8.89
+          - 22.86
+        mounting_layout: long_side
+        mounting_lift: 3
+        oobb_name: mounting_plate_default
+        scad_output: 3dpr_long_side
       part_number: '4884'
       pinout_scope: Listed expansion connectors and debug/test pads. USB socket contacts
         and component pads are excluded.
@@ -5375,6 +5590,11 @@ taxonomy_8_upper_length_4: '22_8'
 taxonomy_8_upper_length_5: '22_86'
 taxonomy_9: ''
 thing:
+  _svg_detail:
+    height: 50.8
+    stylesheet: microcontroller
+    svg_name: microcontroller
+    width: 22.86
   assembly:
     header_pitch_mm: 2.54
     header_scope: main_expansion_headers_only
@@ -5427,2638 +5647,8 @@ thing:
     pwm_channels: 16
     scope: silicon resources; board routing and firmware may reduce availability
     source_id: chip_datasheet
-  classification: oobb
+  classification: svg
   color: ''
-  components:
-  - - depth: 3
-      height: 6.0
-      pos:
-      - 0.0
-      - 0.0
-      - 0
-      shape: rounded_rectangle
-      size:
-      - 59.0
-      - 89.0
-      - 3
-      type: positive
-      width: 4.0
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - -37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - -37.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - -37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - -22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - -7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - -7.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - -7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 7.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 37.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -7.5
-      - -37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -7.5
-      - -37.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -7.5
-      - -37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -7.5
-      - 37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -7.5
-      - 37.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -7.5
-      - 37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 7.5
-      - -37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 7.5
-      - -37.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 7.5
-      - -37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 7.5
-      - 37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 7.5
-      - 37.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 7.5
-      - 37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - -37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - -37.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - -37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - -22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - -22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - -7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - -7.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - -7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 7.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 7.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 22.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 22.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 37.5
-      - -1
-      r: 3.25
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 37.5
-      - -1
-      r: 3.0
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - -30.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - -30.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - -30.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - -15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - -15.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - -15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 0.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 0.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 0.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 15.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -22.5
-      - 30.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -22.5
-      - 30.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -22.5
-      - 30.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -15.0
-      - -37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -15.0
-      - -37.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -15.0
-      - -37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - -15.0
-      - 37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - -15.0
-      - 37.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - -15.0
-      - 37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 0.0
-      - -37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 0.0
-      - -37.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 0.0
-      - -37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 0.0
-      - 37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 0.0
-      - 37.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 0.0
-      - 37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 15.0
-      - -37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 15.0
-      - -37.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 15.0
-      - -37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 15.0
-      - 37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 15.0
-      - 37.5
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 15.0
-      - 37.5
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - -30.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - -30.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - -30.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - -15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - -15.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - -15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 0.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 0.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 0.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 15.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 15.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - depth: 5
-      h: 5
-      inclusion: laser
-      pos:
-      - 22.5
-      - 30.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 3dpr
-      pos:
-      - 22.5
-      - 30.0
-      - -1
-      r: 1.8
-      shape: cylinder
-      type: negative
-    - depth: 5
-      h: 5
-      inclusion: 'true'
-      pos:
-      - 22.5
-      - 30.0
-      - -1
-      r: 1.5
-      shape: cylinder
-      type: negative
-  - - objects:
-      - - depth: 6
-          h: 0.65
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -0.65
-          r1: 1.0
-          r2: 1.8
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 0.85
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -0.85
-          r1: 1.35
-          r2: 3.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          radius: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          radius: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 0.65
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -0.65
-          r1: 1.0
-          r2: 2.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-      pos:
-      - 8.89
-      - -22.86
-      - 0
-      rot:
-      - 0
-      - 180
-      - 0
-      type: rotation
-      typetype: negative
-  - - depth: 3
-      h: 3
-      height: 6
-      inclusion: laser
-      pos: &id001
-      - 8.89
-      - -22.86
-      - 3.0
-      r: 2.75
-      radius: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-    - depth: 3
-      h: 3
-      height: 6
-      inclusion: 3dpr
-      pos: *id001
-      r: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-    - depth: 3
-      h: 3
-      height: 6
-      inclusion: 'true'
-      pos: *id001
-      r: 2.75
-      radius: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-  - - objects:
-      - - depth: 6
-          h: 0.65
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -0.65
-          r1: 1.0
-          r2: 1.8
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 0.85
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -0.85
-          r1: 1.35
-          r2: 3.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          radius: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          radius: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 0.65
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -0.65
-          r1: 1.0
-          r2: 2.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-      pos:
-      - -8.89
-      - -22.86
-      - 0
-      rot:
-      - 0
-      - 180
-      - 0
-      type: rotation
-      typetype: negative
-  - - depth: 3
-      h: 3
-      height: 6
-      inclusion: laser
-      pos: &id002
-      - -8.89
-      - -22.86
-      - 3.0
-      r: 2.75
-      radius: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-    - depth: 3
-      h: 3
-      height: 6
-      inclusion: 3dpr
-      pos: *id002
-      r: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-    - depth: 3
-      h: 3
-      height: 6
-      inclusion: 'true'
-      pos: *id002
-      r: 2.75
-      radius: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-  - - objects:
-      - - depth: 6
-          h: 0.65
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -0.65
-          r1: 1.0
-          r2: 1.8
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 0.85
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -0.85
-          r1: 1.35
-          r2: 3.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          radius: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          radius: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 0.65
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -0.65
-          r1: 1.0
-          r2: 2.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-      pos:
-      - 8.89
-      - 22.86
-      - 0
-      rot:
-      - 0
-      - 180
-      - 0
-      type: rotation
-      typetype: negative
-  - - depth: 3
-      h: 3
-      height: 6
-      inclusion: laser
-      pos: &id003
-      - 8.89
-      - 22.86
-      - 3.0
-      r: 2.75
-      radius: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-    - depth: 3
-      h: 3
-      height: 6
-      inclusion: 3dpr
-      pos: *id003
-      r: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-    - depth: 3
-      h: 3
-      height: 6
-      inclusion: 'true'
-      pos: *id003
-      r: 2.75
-      radius: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-  - - objects:
-      - - depth: 6
-          h: 0.65
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -0.65
-          r1: 1.0
-          r2: 1.8
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 0.85
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -0.85
-          r1: 1.35
-          r2: 3.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          radius: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.35
-          radius: 1.35
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 0.65
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -0.65
-          r1: 1.0
-          r2: 2.0
-          shape: cylinder
-          type: positive
-          width: 4
-      - - depth: 6
-          h: 6
-          height: 6
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-        - depth: 6
-          h: 6
-          height: 6
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - -6.0
-          r: 1.0
-          radius: 1.0
-          shape: cylinder
-          type: positive
-          width: 4
-      pos:
-      - -8.89
-      - 22.86
-      - 0
-      rot:
-      - 0
-      - 180
-      - 0
-      type: rotation
-      typetype: negative
-  - - depth: 3
-      h: 3
-      height: 6
-      inclusion: laser
-      pos: &id004
-      - -8.89
-      - 22.86
-      - 3.0
-      r: 2.75
-      radius: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-    - depth: 3
-      h: 3
-      height: 6
-      inclusion: 3dpr
-      pos: *id004
-      r: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-    - depth: 3
-      h: 3
-      height: 6
-      inclusion: 'true'
-      pos: *id004
-      r: 2.75
-      radius: 2.75
-      shape: cylinder
-      type: positive
-      width: 4
-  components_objects:
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 3
-    height: 6.0
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - 0.0
-    - 0.0
-    - 0
-    save_type: none
-    shape: oobb_plate
-    type: positive
-    width: 4.0
-  - depth: 5
-    pos:
-    - -22.5
-    - -37.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - -22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - -7.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 7.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 37.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -7.5
-    - -37.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -7.5
-    - 37.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 7.5
-    - -37.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 7.5
-    - 37.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - -37.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - -22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - -7.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 7.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 22.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 37.5
-    - -1
-    radius_name: m6
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - -30.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - -15.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 0.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 15.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -22.5
-    - 30.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -15.0
-    - -37.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - -15.0
-    - 37.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 0.0
-    - -37.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 0.0
-    - 37.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 15.0
-    - -37.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 15.0
-    - 37.5
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - -30.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - -15.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 0.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 15.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - depth: 5
-    pos:
-    - 22.5
-    - 30.0
-    - -1
-    radius_name: m3
-    shape: oobb_hole
-    type: negative
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 6
-    height: 6
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - 8.89
-    - -22.86
-    - 0
-    radius_name: m2
-    rot:
-    - 0
-    - 180
-    - 0
-    save_type: none
-    shape: oobb_screw_countersunk
-    type: negative
-    width: 4
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 3
-    height: 6
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - 8.89
-    - -22.86
-    - 4.5
-    radius: 2.75
-    save_type: none
-    shape: oobb_cylinder
-    type: positive
-    width: 4
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 6
-    height: 6
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - -8.89
-    - -22.86
-    - 0
-    radius_name: m2
-    rot:
-    - 0
-    - 180
-    - 0
-    save_type: none
-    shape: oobb_screw_countersunk
-    type: negative
-    width: 4
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 3
-    height: 6
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - -8.89
-    - -22.86
-    - 4.5
-    radius: 2.75
-    save_type: none
-    shape: oobb_cylinder
-    type: positive
-    width: 4
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 6
-    height: 6
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - 8.89
-    - 22.86
-    - 0
-    radius_name: m2
-    rot:
-    - 0
-    - 180
-    - 0
-    save_type: none
-    shape: oobb_screw_countersunk
-    type: negative
-    width: 4
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 3
-    height: 6
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - 8.89
-    - 22.86
-    - 4.5
-    radius: 2.75
-    save_type: none
-    shape: oobb_cylinder
-    type: positive
-    width: 4
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 6
-    height: 6
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - -8.89
-    - 22.86
-    - 0
-    radius_name: m2
-    rot:
-    - 0
-    - 180
-    - 0
-    save_type: none
-    shape: oobb_screw_countersunk
-    type: negative
-    width: 4
-  - breakout_pcb_height: 50.8
-    breakout_pcb_width: 22.86
-    depth: 3
-    height: 6
-    modes:
-    - 3dpr
-    mounting_hole_details:
-    - diameter_mm: 2.54
-      id: plain:1
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: -22.86
-    - diameter_mm: 2.54
-      id: plain:2
-      package: plain
-      plated: false
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: -22.86
-    - diameter_mm: 2.5
-      id: U$31:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: 8.89
-      y_mm: 22.86
-    - diameter_mm: 2.5
-      id: U$32:pad:P$1
-      package: MOUNTINGHOLE_2.5_PLATED
-      plated: true
-      source_id: mounting_cad
-      x_mm: -8.89
-      y_mm: 22.86
-    mounting_hole_radius_name: m2
-    mounting_hole_radius_names:
-    - m2
-    - m2
-    - m2
-    - m2
-    mounting_holes:
-    - - 8.89
-      - -22.86
-    - - -8.89
-      - -22.86
-    - - 8.89
-      - 22.86
-    - - -8.89
-      - 22.86
-    mounting_lift: 3
-    oobb_name: mounting_plate_default
-    overwrite: true
-    pos:
-    - -8.89
-    - 22.86
-    - 4.5
-    radius: 2.75
-    save_type: none
-    shape: oobb_cylinder
-    type: positive
-    width: 4
-  components_string:
-  - oobb_plate_shape_positive_type_3_depth_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4.0_width_6.0_height
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-37.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-7.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_7.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_37.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-7.5_-37.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-7.5_37.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_7.5_-37.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_7.5_37.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_-37.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_-22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_-7.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_7.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_22.5_-1_pos
-  - oobb_hole_shape_negative_type_m6_radius_name_5_depth_22.5_37.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-22.5_-30.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-22.5_-15.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-22.5_0.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-22.5_15.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-22.5_30.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-15.0_-37.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_-15.0_37.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_0.0_-37.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_0.0_37.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_15.0_-37.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_15.0_37.5_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_-30.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_-15.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_0.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_15.0_-1_pos
-  - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_30.0_-1_pos
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_8.89_-22.86_0_pos_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4_width_6_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_8.89_-22.86_4.5_pos_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4_width_6_height_2.75_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_-8.89_-22.86_0_pos_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4_width_6_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_-8.89_-22.86_4.5_pos_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4_width_6_height_2.75_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_8.89_22.86_0_pos_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4_width_6_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_8.89_22.86_4.5_pos_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4_width_6_height_2.75_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_-8.89_22.86_0_pos_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4_width_6_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_-8.89_22.86_4.5_pos_'3dpr'_modes_none_save_type_true_overwrite_50.8_breakout_pcb_height_22.86_breakout_pcb_width_{'diameter_mm':2.54_'id':'plain:1'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':-22.86}_{'diameter_mm':2.54_'id':'plain:2'_'package':'plain'_'plated':false_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':-22.86}_{'diameter_mm':2.5_'id':'u$31:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':8.89_'y_mm':22.86}_{'diameter_mm':2.5_'id':'u$32:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-8.89_'y_mm':22.86}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_8.89_-22.86_-8.89_-22.86_8.89_22.86_-8.89_22.86_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_4_width_6_height_2.75_radius
   connectors:
     CONN1:
       cad_footprint: JST_SH4
@@ -8223,7 +5813,9 @@ thing:
     path: source_file/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/definition.yaml
     project: oobb_electronic_microcontroller_web_based_lab
     sha256: 54e3d57c1ac9e5eb54f5f45be1fdef3fc5a208c07a208bcefe9a6e5df3f925f6
-  description: default mounting plate default 0x0x0
+  depth: 3
+  depth_mm: 3
+  description: ''
   description_extra: ''
   description_main: ''
   dimensions_mm:
@@ -8238,6 +5830,7 @@ thing:
     gpio_5v_tolerant: false
     logic_voltage_v: 3.3
     usb_connector: usb_c
+  extra: ''
   form_factor: feather
   gpio_summary:
     analog_candidates:
@@ -8292,15 +5885,21 @@ thing:
     - 27
     - 28
     - 29
+  height: 50.8
+  height_mm: 761.0
   id: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
   id_no_class: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
   id_no_size: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
   id_no_type: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
+  id_oobb: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
   interface_defaults_version: 1
   item_kind: breakout
   kwargs:
     breakout_pcb_height: 50.8
     breakout_pcb_width: 22.86
+    export_stl: true
+    filter: ''
+    height: 50.8
     modes:
     - 3dpr
     mounting_hole_details:
@@ -8347,13 +5946,21 @@ thing:
       - 22.86
     - - -8.89
       - 22.86
+    mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: false
     oobb_name: mounting_plate_default
     oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_description_main: _
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
-    save_type: none
-    type: default_mounting_plate_default
+    part_styles: {}
+    save_type: all
+    stylesheet: microcontroller
+    type: C:\gh\oomp_electronic_breakout_version_5_microcontroller
+    wait_for_parts: true
+    width: 22.86
   lab_support:
     automatic_firmware_enable: false
     gpio_matrix_routing: false
@@ -8533,10 +6140,8 @@ thing:
   name_proper: Electronic Breakout Microcontroller Rp2040 Feather Without Headers
     22 86 Mm Width 50 8 Mm Height Adafruit 4884
   name_readable: Adafruit Feather RP2040
-  name_short: Default Mounting Plate Default
   name_space: electronic breakout microcontroller rp2040 feather without headers 22
     86 mm width 50 8 mm height adafruit 4884
-  name_text: Oobb Part Default Mounting Plate Default
   name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 FEATHER WITHOUT HEADERS 22
     86 MM WIDTH 50 8 MM HEIGHT ADAFRUIT 4884
   notes:
@@ -8664,10 +6269,112 @@ thing:
       - 22.86
     - - -8.89
       - 22.86
+    mounting_layout: full_wrap
     mounting_lift: 3
     oobb_name: mounting_plate_default
-  oobb_name: mounting_plate_default
+  - breakout_pcb_height: 50.8
+    breakout_pcb_width: 22.86
+    mounting_hole_details:
+    - diameter_mm: 2.54
+      id: plain:1
+      package: plain
+      plated: false
+      source_id: mounting_cad
+      x_mm: 8.89
+      y_mm: -22.86
+    - diameter_mm: 2.54
+      id: plain:2
+      package: plain
+      plated: false
+      source_id: mounting_cad
+      x_mm: -8.89
+      y_mm: -22.86
+    - diameter_mm: 2.5
+      id: U$31:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: 8.89
+      y_mm: 22.86
+    - diameter_mm: 2.5
+      id: U$32:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: -8.89
+      y_mm: 22.86
+    mounting_hole_radius_name: m2
+    mounting_hole_radius_names:
+    - m2
+    - m2
+    - m2
+    - m2
+    mounting_holes:
+    - - 8.89
+      - -22.86
+    - - -8.89
+      - -22.86
+    - - 8.89
+      - 22.86
+    - - -8.89
+      - 22.86
+    mounting_layout: short_sides
+    mounting_lift: 3
+    oobb_name: mounting_plate_default
+    scad_output: 3dpr_short_sides
+  - breakout_pcb_height: 50.8
+    breakout_pcb_width: 22.86
+    mounting_hole_details:
+    - diameter_mm: 2.54
+      id: plain:1
+      package: plain
+      plated: false
+      source_id: mounting_cad
+      x_mm: 8.89
+      y_mm: -22.86
+    - diameter_mm: 2.54
+      id: plain:2
+      package: plain
+      plated: false
+      source_id: mounting_cad
+      x_mm: -8.89
+      y_mm: -22.86
+    - diameter_mm: 2.5
+      id: U$31:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: 8.89
+      y_mm: 22.86
+    - diameter_mm: 2.5
+      id: U$32:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: -8.89
+      y_mm: 22.86
+    mounting_hole_radius_name: m2
+    mounting_hole_radius_names:
+    - m2
+    - m2
+    - m2
+    - m2
+    mounting_holes:
+    - - 8.89
+      - -22.86
+    - - -8.89
+      - -22.86
+    - - 8.89
+      - 22.86
+    - - -8.89
+      - 22.86
+    mounting_layout: long_side
+    mounting_lift: 3
+    oobb_name: mounting_plate_default
+    scad_output: 3dpr_long_side
+  oobb_name: microcontroller
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -9218,8 +6925,109 @@ thing:
             - 22.86
           - - -8.89
             - 22.86
+          mounting_layout: full_wrap
           mounting_lift: 3
           oobb_name: mounting_plate_default
+        - breakout_pcb_height: 50.8
+          breakout_pcb_width: 22.86
+          mounting_hole_details:
+          - diameter_mm: 2.54
+            id: plain:1
+            package: plain
+            plated: false
+            source_id: mounting_cad
+            x_mm: 8.89
+            y_mm: -22.86
+          - diameter_mm: 2.54
+            id: plain:2
+            package: plain
+            plated: false
+            source_id: mounting_cad
+            x_mm: -8.89
+            y_mm: -22.86
+          - diameter_mm: 2.5
+            id: U$31:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: 8.89
+            y_mm: 22.86
+          - diameter_mm: 2.5
+            id: U$32:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: -8.89
+            y_mm: 22.86
+          mounting_hole_radius_name: m2
+          mounting_hole_radius_names:
+          - m2
+          - m2
+          - m2
+          - m2
+          mounting_holes:
+          - - 8.89
+            - -22.86
+          - - -8.89
+            - -22.86
+          - - 8.89
+            - 22.86
+          - - -8.89
+            - 22.86
+          mounting_layout: short_sides
+          mounting_lift: 3
+          oobb_name: mounting_plate_default
+          scad_output: 3dpr_short_sides
+        - breakout_pcb_height: 50.8
+          breakout_pcb_width: 22.86
+          mounting_hole_details:
+          - diameter_mm: 2.54
+            id: plain:1
+            package: plain
+            plated: false
+            source_id: mounting_cad
+            x_mm: 8.89
+            y_mm: -22.86
+          - diameter_mm: 2.54
+            id: plain:2
+            package: plain
+            plated: false
+            source_id: mounting_cad
+            x_mm: -8.89
+            y_mm: -22.86
+          - diameter_mm: 2.5
+            id: U$31:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: 8.89
+            y_mm: 22.86
+          - diameter_mm: 2.5
+            id: U$32:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: -8.89
+            y_mm: 22.86
+          mounting_hole_radius_name: m2
+          mounting_hole_radius_names:
+          - m2
+          - m2
+          - m2
+          - m2
+          mounting_holes:
+          - - 8.89
+            - -22.86
+          - - -8.89
+            - -22.86
+          - - 8.89
+            - 22.86
+          - - -8.89
+            - 22.86
+          mounting_layout: long_side
+          mounting_lift: 3
+          oobb_name: mounting_plate_default
+          scad_output: 3dpr_long_side
         part_number: '4884'
         pinout_scope: Listed expansion connectors and debug/test pads. USB socket
           contacts and component pads are excluded.
@@ -13147,9 +10955,9 @@ thing:
       type: ground
       x_mm: -3.683
       y_mm: 4.3725
+  project_name: C:\gh\oomp_electronic_breakout_version_5
   schema_version: 1
-  short_name: ''
-  size: default_mounting_plate_default
+  size: ''
   sources:
   - accessed: '2026-10-20'
     id: cad
@@ -13245,6 +11053,1402 @@ thing:
     registered_at: '2026-11-06T15:13:34+00:00'
     sha256: d11c270a8086a1596a9d8f10c78ce962fc98513d00abc000227d8bd57d0e753b
     url: https://raw.githubusercontent.com/adafruit/Adafruit-Feather-RP2040-PCB/ea88166891ee0a1697a3899a5d55ab3722a2f125/README.md
+  styles:
+    board:
+      color: '#22685b'
+      stroke: '#17483e'
+      stroke_width: 0.25
+    hole:
+      color: '#ffffff'
+      stroke: '#8c7948'
+      stroke_width: 0.18
+    label:
+      color: '#203b44'
+      font: DejaVu Sans, Arial, sans-serif
+      halign: center
+      size: 1.35
+      stroke: none
+      stroke_width: 0
+      valign: center
+    label.board:
+      color: '#ffffff'
+      size: 1.4
+    label.detail:
+      color: '#52666b'
+      size: 1.2
+    label.title:
+      size: 2.1
+    pad:
+      color: '#e9bd57'
+      stroke: '#805d12'
+      stroke_width: 0.15
+    pad.analog:
+      color: '#ab8fe0'
+    pad.ground:
+      color: '#b9c4c9'
+    pad.power:
+      color: '#eea06c'
+    pad.reserved:
+      color: '#d7d7d7'
+      stroke: '#a84848'
+      stroke_width: 0.3
+  svg_components:
+  - color: '#ffffff'
+    pos:
+    - 0.0
+    - -3.5
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: rect
+    size:
+    - 100
+    - 83.8
+    - 0
+    stroke: none
+    stroke_width: 0
+  - color: '#22685b'
+    pos:
+    - 0
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: rect
+    size:
+    - 22.86
+    - 50.8
+    - 0
+    stroke: '#17483e'
+    stroke_width: 0.25
+    style_name: board
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: center
+    pos:
+    - 0
+    - 33.4
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 2.1
+    stroke: none
+    stroke_width: 0
+    style_name: label.title
+    text: Adafruit Feather RP2040
+    valign: center
+  - color: '#52666b'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: center
+    pos:
+    - 0
+    - 29.4
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.2
+    stroke: none
+    stroke_width: 0
+    style_name: label.detail
+    text: 22.86 x 50.8 mm envelope | top view | +Y towards USB
+    valign: center
+  - color: '#ffffff'
+    css_class: mounting-hole
+    pos:
+    - 8.89
+    - -22.86
+    - 0
+    r: 1.27
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#8c7948'
+    stroke_width: 0.18
+    style_name: hole
+  - color: '#ffffff'
+    css_class: mounting-hole
+    pos:
+    - -8.89
+    - -22.86
+    - 0
+    r: 1.27
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#8c7948'
+    stroke_width: 0.18
+    style_name: hole
+  - color: '#ffffff'
+    css_class: mounting-hole
+    pos:
+    - 8.89
+    - 22.86
+    - 0
+    r: 1.25
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#8c7948'
+    stroke_width: 0.18
+    style_name: hole
+  - color: '#ffffff'
+    css_class: mounting-hole
+    pos:
+    - -8.89
+    - 22.86
+    - 0
+    r: 1.25
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#8c7948'
+    stroke_width: 0.18
+    style_name: hole
+  - color: '#b9c4c9'
+    css_class: pin-target pin-id-CONN1_1
+    pos:
+    - -4.675
+    - -20.346
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.ground
+  - color: '#eea06c'
+    css_class: pin-target pin-id-CONN1_2
+    pos:
+    - -3.675
+    - -20.346
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.power
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-CONN1_3
+    pos:
+    - -2.675
+    - -20.346
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-CONN1_4
+    pos:
+    - -1.675
+    - -20.346
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_1
+    pos:
+    - -10.16
+    - -19.05
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - -19.05
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D4/GP6
+    valign: center
+  - color: '#ab8fe0'
+    css_class: pin-target pin-id-JP1_10
+    pos:
+    - -10.16
+    - 3.81
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.analog
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - 3.81
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: A2/GP28
+    valign: center
+  - color: '#ab8fe0'
+    css_class: pin-target pin-id-JP1_11
+    pos:
+    - -10.16
+    - 6.35
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.analog
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - 6.35
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: A1/GP27
+    valign: center
+  - color: '#ab8fe0'
+    css_class: pin-target pin-id-JP1_12
+    pos:
+    - -10.16
+    - 8.89
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.analog
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - 8.89
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: A0/GP26
+    valign: center
+  - color: '#b9c4c9'
+    css_class: pin-target pin-id-JP1_13
+    pos:
+    - -10.16
+    - 11.43
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.ground
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - 11.43
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: GND
+    valign: center
+  - color: '#eea06c'
+    css_class: pin-target pin-id-JP1_14
+    pos:
+    - -10.16
+    - 13.97
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.power
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - 13.97
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: +3V3
+    valign: center
+  - color: '#eea06c'
+    css_class: pin-target pin-id-JP1_15
+    pos:
+    - -10.16
+    - 16.51
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.power
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - 16.51
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: +3V3
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_16
+    pos:
+    - -10.16
+    - 19.05
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - 19.05
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: '!RESET'
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_2
+    pos:
+    - -10.16
+    - -16.51
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - -16.51
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: TX/GP0
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_3
+    pos:
+    - -10.16
+    - -13.97
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - -13.97
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: RX/GP1
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_4
+    pos:
+    - -10.16
+    - -11.43
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - -11.43
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: MISO/GP20
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_5
+    pos:
+    - -10.16
+    - -8.89
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - -8.89
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: MOSI/GP19
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_6
+    pos:
+    - -10.16
+    - -6.35
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - -6.35
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: SCK/GP18
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_7
+    pos:
+    - -10.16
+    - -3.81
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - -3.81
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D25
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP1_8
+    pos:
+    - -10.16
+    - -1.27
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - -1.27
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D24
+    valign: center
+  - color: '#ab8fe0'
+    css_class: pin-target pin-id-JP1_9
+    pos:
+    - -10.16
+    - 1.27
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.analog
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: right
+    pos:
+    - -13.43
+    - 1.27
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: A3/GP29
+    valign: center
+  - color: '#eea06c'
+    css_class: pin-target pin-id-JP3_1
+    pos:
+    - 10.2235
+    - 8.89
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.power
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - 8.89
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: VBAT
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_10
+    pos:
+    - 10.2235
+    - -13.97
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - -13.97
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D5/GP7
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_11
+    pos:
+    - 10.2235
+    - -16.51
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - -16.51
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: SCL/GP3
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_12
+    pos:
+    - 10.2235
+    - -19.05
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - -19.05
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: SDA/GP2
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_2
+    pos:
+    - 10.2235
+    - 6.35
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - 6.35
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: EN
+    valign: center
+  - color: '#eea06c'
+    css_class: pin-target pin-id-JP3_3
+    pos:
+    - 10.2235
+    - 3.81
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.power
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - 3.81
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: VBUS
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_4
+    pos:
+    - 10.2235
+    - 1.27
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - 1.27
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D13
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_5
+    pos:
+    - 10.2235
+    - -1.27
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - -1.27
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D12
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_6
+    pos:
+    - 10.2235
+    - -3.81
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - -3.81
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D11
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_7
+    pos:
+    - 10.2235
+    - -6.35
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - -6.35
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D10
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_8
+    pos:
+    - 10.2235
+    - -8.89
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - -8.89
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D9
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-JP3_9
+    pos:
+    - 10.2235
+    - -11.43
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#203b44'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: left
+    pos:
+    - 13.43
+    - -11.43
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.35
+    stroke: none
+    stroke_width: 0
+    style_name: label
+    text: D6/GP8
+    valign: center
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-TP1_P_1
+    pos:
+    - -1.778
+    - 0.0
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-TP2_P_1
+    pos:
+    - 0.0
+    - -2.54
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-TP3_P_1
+    pos:
+    - 1.397
+    - -22.352
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#b9c4c9'
+    css_class: pin-target pin-id-X1_1
+    pos:
+    - 4.174
+    - 15.478
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.ground
+  - color: '#eea06c'
+    css_class: pin-target pin-id-X1_2
+    pos:
+    - 4.174
+    - 13.478
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.power
+  - color: '#eea06c'
+    css_class: pin-target pin-id-X2_1
+    pos:
+    - 1.397
+    - 4.3725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.power
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-X2_10
+    pos:
+    - -3.683
+    - 0.0725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-X2_2
+    pos:
+    - 1.397
+    - 0.0725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#b9c4c9'
+    css_class: pin-target pin-id-X2_3
+    pos:
+    - 0.127
+    - 4.3725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.ground
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-X2_4
+    pos:
+    - 0.127
+    - 0.0725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#b9c4c9'
+    css_class: pin-target pin-id-X2_5
+    pos:
+    - -1.143
+    - 4.3725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.ground
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-X2_6
+    pos:
+    - -1.143
+    - 0.0725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#b9c4c9'
+    css_class: pin-target pin-id-X2_7
+    pos:
+    - -2.413
+    - 4.3725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.ground
+  - color: '#e9bd57'
+    css_class: pin-target pin-id-X2_8
+    pos:
+    - -2.413
+    - 0.0725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad
+  - color: '#b9c4c9'
+    css_class: pin-target pin-id-X2_9
+    pos:
+    - -3.683
+    - 4.3725
+    - 0
+    r: 0.65
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: circle
+    stroke: '#805d12'
+    stroke_width: 0.15
+    style_name: pad.ground
+  - color: '#52666b'
+    font: DejaVu Sans, Arial, sans-serif
+    halign: center
+    pos:
+    - 0
+    - -37.4
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: text
+    size: 1.2
+    stroke: none
+    stroke_width: 0
+    style_name: label.detail
+    text: 'Outline: imported manufacturer evidence | holes: verified'
+    valign: center
   svg_details:
     height: 50.8
     stylesheet: microcontroller
@@ -13391,12 +12595,16 @@ thing:
   taxonomy_8_upper_length_4: '22_8'
   taxonomy_8_upper_length_5: '22_86'
   taxonomy_9: ''
-  type: part
+  type: C:\gh\oomp_electronic_breakout_version_5_microcontroller
   type_1: microcontroller
   type_2: rp2040
   type_3: feather
   url_chat: ''
+  wait_for_parts: true
+  width: 22.86
+  width_mm: 341.9
 type_1: microcontroller
 type_2: rp2040
 type_3: feather
 url_chat: ''
+wait_for_parts: true

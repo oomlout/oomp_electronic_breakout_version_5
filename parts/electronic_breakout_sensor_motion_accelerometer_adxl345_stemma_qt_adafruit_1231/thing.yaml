@@ -73,6 +73,8 @@ item_kind: breakout
 kwargs:
   breakout_pcb_height: 17.78
   breakout_pcb_width: 25.4
+  export_stl: true
+  filter: ''
   modes:
   - 3dpr
   mounting_hole_details:
@@ -121,11 +123,15 @@ kwargs:
     - -6.35
   mounting_layout: full_wrap
   mounting_lift: 3
+  navigation: true
   oobb_name: mounting_plate_default
   oomp_description_extra: ''
   oomp_description_main: mounting_plate_default_
+  oomp_mode: project
+  oomp_run: false
   overwrite: true
   type: default_mounting_plate_default
+  wait_for_parts: true
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
@@ -340,10 +346,112 @@ oobb_details:
     - -6.35
   - - 10.16
     - -6.35
+  mounting_layout: full_wrap
   mounting_lift: 3
   oobb_name: mounting_plate_default
+- breakout_pcb_height: 17.78
+  breakout_pcb_width: 25.4
+  mounting_hole_details:
+  - diameter_mm: 2.5
+    id: U$1:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -10.16
+    y_mm: 6.35
+  - diameter_mm: 2.5
+    id: U$17:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 10.16
+    y_mm: 6.35
+  - diameter_mm: 2.5
+    id: U$19:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -10.16
+    y_mm: -6.35
+  - diameter_mm: 2.5
+    id: U$21:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 10.16
+    y_mm: -6.35
+  mounting_hole_radius_name: m2
+  mounting_hole_radius_names:
+  - m2
+  - m2
+  - m2
+  - m2
+  mounting_holes:
+  - - -10.16
+    - 6.35
+  - - 10.16
+    - 6.35
+  - - -10.16
+    - -6.35
+  - - 10.16
+    - -6.35
+  mounting_layout: short_sides
+  mounting_lift: 3
+  oobb_name: mounting_plate_default
+  scad_output: 3dpr_short_sides
+- breakout_pcb_height: 17.78
+  breakout_pcb_width: 25.4
+  mounting_hole_details:
+  - diameter_mm: 2.5
+    id: U$1:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -10.16
+    y_mm: 6.35
+  - diameter_mm: 2.5
+    id: U$17:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 10.16
+    y_mm: 6.35
+  - diameter_mm: 2.5
+    id: U$19:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: -10.16
+    y_mm: -6.35
+  - diameter_mm: 2.5
+    id: U$21:pad:P$1
+    package: MOUNTINGHOLE_2.5_PLATED
+    plated: true
+    source_id: mounting_cad
+    x_mm: 10.16
+    y_mm: -6.35
+  mounting_hole_radius_name: m2
+  mounting_hole_radius_names:
+  - m2
+  - m2
+  - m2
+  - m2
+  mounting_holes:
+  - - -10.16
+    - 6.35
+  - - 10.16
+    - 6.35
+  - - -10.16
+    - -6.35
+  - - 10.16
+    - -6.35
+  mounting_layout: long_side
+  mounting_lift: 3
+  oobb_name: mounting_plate_default
+  scad_output: 3dpr_long_side
 oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -582,8 +690,109 @@ oomlout_ai_roboclick_1:
           - -6.35
         - - 10.16
           - -6.35
+        mounting_layout: full_wrap
         mounting_lift: 3
         oobb_name: mounting_plate_default
+      - breakout_pcb_height: 17.78
+        breakout_pcb_width: 25.4
+        mounting_hole_details:
+        - diameter_mm: 2.5
+          id: U$1:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: -10.16
+          y_mm: 6.35
+        - diameter_mm: 2.5
+          id: U$17:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: 10.16
+          y_mm: 6.35
+        - diameter_mm: 2.5
+          id: U$19:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: -10.16
+          y_mm: -6.35
+        - diameter_mm: 2.5
+          id: U$21:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: 10.16
+          y_mm: -6.35
+        mounting_hole_radius_name: m2
+        mounting_hole_radius_names:
+        - m2
+        - m2
+        - m2
+        - m2
+        mounting_holes:
+        - - -10.16
+          - 6.35
+        - - 10.16
+          - 6.35
+        - - -10.16
+          - -6.35
+        - - 10.16
+          - -6.35
+        mounting_layout: short_sides
+        mounting_lift: 3
+        oobb_name: mounting_plate_default
+        scad_output: 3dpr_short_sides
+      - breakout_pcb_height: 17.78
+        breakout_pcb_width: 25.4
+        mounting_hole_details:
+        - diameter_mm: 2.5
+          id: U$1:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: -10.16
+          y_mm: 6.35
+        - diameter_mm: 2.5
+          id: U$17:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: 10.16
+          y_mm: 6.35
+        - diameter_mm: 2.5
+          id: U$19:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: -10.16
+          y_mm: -6.35
+        - diameter_mm: 2.5
+          id: U$21:pad:P$1
+          package: MOUNTINGHOLE_2.5_PLATED
+          plated: true
+          source_id: mounting_cad
+          x_mm: 10.16
+          y_mm: -6.35
+        mounting_hole_radius_name: m2
+        mounting_hole_radius_names:
+        - m2
+        - m2
+        - m2
+        - m2
+        mounting_holes:
+        - - -10.16
+          - 6.35
+        - - 10.16
+          - 6.35
+        - - -10.16
+          - -6.35
+        - - 10.16
+          - -6.35
+        mounting_layout: long_side
+        mounting_lift: 3
+        oobb_name: mounting_plate_default
+        scad_output: 3dpr_long_side
       part_number: '1231'
       part_number_adafruit: '1231'
       pinout_status: unverified
@@ -873,6 +1082,7 @@ thing:
       - 0.0
       - 0.0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 59.0
@@ -2388,6 +2598,8 @@ thing:
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4.0
     modes:
     - 3dpr
@@ -2437,16 +2649,19 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - 0.0
     - 0.0
     - 0
+    save_type: none
     shape: oobb_plate
     type: positive
+    wait_for_parts: true
     width: 4.0
   - depth: 5
     pos:
@@ -2643,6 +2858,8 @@ thing:
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 6
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -2692,9 +2909,10 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - -10.16
@@ -2705,12 +2923,16 @@ thing:
     - 0
     - 180
     - 0
+    save_type: none
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -2760,21 +2982,26 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - -10.16
     - 6.35
     - 4.5
     radius: 2.75
+    save_type: none
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 6
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -2824,9 +3051,10 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - 10.16
@@ -2837,12 +3065,16 @@ thing:
     - 0
     - 180
     - 0
+    save_type: none
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -2892,21 +3124,26 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - 10.16
     - 6.35
     - 4.5
     radius: 2.75
+    save_type: none
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 6
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -2956,9 +3193,10 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - -10.16
@@ -2969,12 +3207,16 @@ thing:
     - 0
     - 180
     - 0
+    save_type: none
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3024,21 +3266,26 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - -10.16
     - -6.35
     - 4.5
     radius: 2.75
+    save_type: none
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 6
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3088,9 +3335,10 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - 10.16
@@ -3101,12 +3349,16 @@ thing:
     - 0
     - 180
     - 0
+    save_type: none
     shape: oobb_screw_countersunk
     type: negative
+    wait_for_parts: true
     width: 4
   - breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
     depth: 3
+    export_stl: true
+    filter: ''
     height: 4
     modes:
     - 3dpr
@@ -3156,20 +3408,23 @@ thing:
       - -6.35
     mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
-    oomp_description_extra: ''
-    oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     pos:
     - 10.16
     - -6.35
     - 4.5
     radius: 2.75
+    save_type: none
     shape: oobb_cylinder
     type: positive
+    wait_for_parts: true
     width: 4
   components_string:
-  - oobb_plate_shape_positive_type_3_depth_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4.0_width_4.0_height
+  - oobb_plate_shape_positive_type_3_depth_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4.0_width_4.0_height
   - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-22.5_-1_pos
   - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_-7.5_-1_pos
   - oobb_hole_shape_negative_type_m6_radius_name_5_depth_-22.5_7.5_-1_pos
@@ -3194,14 +3449,14 @@ thing:
   - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_-15.0_-1_pos
   - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_0.0_-1_pos
   - oobb_hole_shape_negative_type_m3_radius_name_5_depth_22.5_15.0_-1_pos
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_-10.16_6.35_0_pos_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4_width_4_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_-10.16_6.35_4.5_pos_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4_width_4_height_2.75_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_10.16_6.35_0_pos_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4_width_4_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_10.16_6.35_4.5_pos_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4_width_4_height_2.75_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_-10.16_-6.35_0_pos_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4_width_4_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_-10.16_-6.35_4.5_pos_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4_width_4_height_2.75_radius
-  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_10.16_-6.35_0_pos_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4_width_4_height_0_180_0_rot
-  - oobb_cylinder_shape_positive_type_3_depth_10.16_-6.35_4.5_pos_17.78_breakout_pcb_height_25.4_breakout_pcb_width_'3dpr'_modes_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_3_mounting_lift_mounting_plate_default_oobb_name_mounting_plate_default__oomp_description_main_true_overwrite_full_wrap_mounting_layout_4_width_4_height_2.75_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_-10.16_6.35_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_-10.16_6.35_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_2.75_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_10.16_6.35_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_10.16_6.35_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_2.75_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_-10.16_-6.35_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_-10.16_-6.35_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_2.75_radius
+  - oobb_screw_countersunk_shape_negative_type_m2_radius_name_6_depth_10.16_-6.35_0_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_0_180_0_rot
+  - oobb_cylinder_shape_positive_type_3_depth_10.16_-6.35_4.5_pos_true_wait_for_parts_true_export_stl_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_17.78_breakout_pcb_height_25.4_breakout_pcb_width_{'diameter_mm':2.5_'id':'u$1:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$17:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':6.35}_{'diameter_mm':2.5_'id':'u$19:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':-10.16_'y_mm':-6.35}_{'diameter_mm':2.5_'id':'u$21:pad:p$1'_'package':'mountinghole_2.5_plated'_'plated':true_'source_id':'mounting_cad'_'x_mm':10.16_'y_mm':-6.35}_mounting_hole_details_m2_mounting_hole_radius_name_'m2'_'m2'_'m2'_'m2'_mounting_hole_radius_names_-10.16_6.35_10.16_6.35_-10.16_-6.35_10.16_-6.35_mounting_holes_full_wrap_mounting_layout_3_mounting_lift_mounting_plate_default_oobb_name_4_width_4_height_2.75_radius
   data_gaps:
   - Physical connector/pad map and coordinates not imported.
   - Located mounting holes and complete assembly/connector clearances not imported.
@@ -3242,6 +3497,8 @@ thing:
   kwargs:
     breakout_pcb_height: 17.78
     breakout_pcb_width: 25.4
+    export_stl: true
+    filter: ''
     modes:
     - 3dpr
     mounting_hole_details:
@@ -3288,13 +3545,18 @@ thing:
       - -6.35
     - - 10.16
       - -6.35
+    mounting_layout: full_wrap
     mounting_lift: 3
+    navigation: true
     oobb_name: mounting_plate_default
     oomp_description_extra: ''
     oomp_description_main: mounting_plate_default_
+    oomp_mode: project
+    oomp_run: false
     overwrite: true
     save_type: none
     type: default_mounting_plate_default
+    wait_for_parts: true
   link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
   link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
   link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
@@ -3512,10 +3774,112 @@ thing:
       - -6.35
     - - 10.16
       - -6.35
+    mounting_layout: full_wrap
     mounting_lift: 3
     oobb_name: mounting_plate_default
+  - breakout_pcb_height: 17.78
+    breakout_pcb_width: 25.4
+    mounting_hole_details:
+    - diameter_mm: 2.5
+      id: U$1:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: -10.16
+      y_mm: 6.35
+    - diameter_mm: 2.5
+      id: U$17:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: 10.16
+      y_mm: 6.35
+    - diameter_mm: 2.5
+      id: U$19:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: -10.16
+      y_mm: -6.35
+    - diameter_mm: 2.5
+      id: U$21:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: 10.16
+      y_mm: -6.35
+    mounting_hole_radius_name: m2
+    mounting_hole_radius_names:
+    - m2
+    - m2
+    - m2
+    - m2
+    mounting_holes:
+    - - -10.16
+      - 6.35
+    - - 10.16
+      - 6.35
+    - - -10.16
+      - -6.35
+    - - 10.16
+      - -6.35
+    mounting_layout: short_sides
+    mounting_lift: 3
+    oobb_name: mounting_plate_default
+    scad_output: 3dpr_short_sides
+  - breakout_pcb_height: 17.78
+    breakout_pcb_width: 25.4
+    mounting_hole_details:
+    - diameter_mm: 2.5
+      id: U$1:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: -10.16
+      y_mm: 6.35
+    - diameter_mm: 2.5
+      id: U$17:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: 10.16
+      y_mm: 6.35
+    - diameter_mm: 2.5
+      id: U$19:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: -10.16
+      y_mm: -6.35
+    - diameter_mm: 2.5
+      id: U$21:pad:P$1
+      package: MOUNTINGHOLE_2.5_PLATED
+      plated: true
+      source_id: mounting_cad
+      x_mm: 10.16
+      y_mm: -6.35
+    mounting_hole_radius_name: m2
+    mounting_hole_radius_names:
+    - m2
+    - m2
+    - m2
+    - m2
+    mounting_holes:
+    - - -10.16
+      - 6.35
+    - - 10.16
+      - 6.35
+    - - -10.16
+      - -6.35
+    - - 10.16
+      - -6.35
+    mounting_layout: long_side
+    mounting_lift: 3
+    oobb_name: mounting_plate_default
+    scad_output: 3dpr_long_side
   oobb_name: mounting_plate_default
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -3754,8 +4118,109 @@ thing:
             - -6.35
           - - 10.16
             - -6.35
+          mounting_layout: full_wrap
           mounting_lift: 3
           oobb_name: mounting_plate_default
+        - breakout_pcb_height: 17.78
+          breakout_pcb_width: 25.4
+          mounting_hole_details:
+          - diameter_mm: 2.5
+            id: U$1:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: -10.16
+            y_mm: 6.35
+          - diameter_mm: 2.5
+            id: U$17:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: 10.16
+            y_mm: 6.35
+          - diameter_mm: 2.5
+            id: U$19:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: -10.16
+            y_mm: -6.35
+          - diameter_mm: 2.5
+            id: U$21:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: 10.16
+            y_mm: -6.35
+          mounting_hole_radius_name: m2
+          mounting_hole_radius_names:
+          - m2
+          - m2
+          - m2
+          - m2
+          mounting_holes:
+          - - -10.16
+            - 6.35
+          - - 10.16
+            - 6.35
+          - - -10.16
+            - -6.35
+          - - 10.16
+            - -6.35
+          mounting_layout: short_sides
+          mounting_lift: 3
+          oobb_name: mounting_plate_default
+          scad_output: 3dpr_short_sides
+        - breakout_pcb_height: 17.78
+          breakout_pcb_width: 25.4
+          mounting_hole_details:
+          - diameter_mm: 2.5
+            id: U$1:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: -10.16
+            y_mm: 6.35
+          - diameter_mm: 2.5
+            id: U$17:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: 10.16
+            y_mm: 6.35
+          - diameter_mm: 2.5
+            id: U$19:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: -10.16
+            y_mm: -6.35
+          - diameter_mm: 2.5
+            id: U$21:pad:P$1
+            package: MOUNTINGHOLE_2.5_PLATED
+            plated: true
+            source_id: mounting_cad
+            x_mm: 10.16
+            y_mm: -6.35
+          mounting_hole_radius_name: m2
+          mounting_hole_radius_names:
+          - m2
+          - m2
+          - m2
+          - m2
+          mounting_holes:
+          - - -10.16
+            - 6.35
+          - - 10.16
+            - 6.35
+          - - -10.16
+            - -6.35
+          - - 10.16
+            - -6.35
+          mounting_layout: long_side
+          mounting_lift: 3
+          oobb_name: mounting_plate_default
+          scad_output: 3dpr_long_side
         part_number: '1231'
         part_number_adafruit: '1231'
         pinout_status: unverified
@@ -4007,6 +4472,7 @@ thing:
   type_3: accelerometer
   type_4: adxl345
   url_chat: ''
+  wait_for_parts: true
   webpage: https://www.adafruit.com/product/1231
   webpage_adafruit: https://www.adafruit.com/product/1231
 type_1: sensor
@@ -4014,5 +4480,6 @@ type_2: motion
 type_3: accelerometer
 type_4: adxl345
 url_chat: ''
+wait_for_parts: true
 webpage: https://www.adafruit.com/product/1231
 webpage_adafruit: https://www.adafruit.com/product/1231

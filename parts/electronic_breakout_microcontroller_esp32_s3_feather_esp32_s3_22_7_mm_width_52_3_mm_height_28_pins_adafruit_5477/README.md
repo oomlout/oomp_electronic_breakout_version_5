@@ -270,67 +270,8 @@ id: electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_
 id_no_class: electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
 id_no_size: electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
 id_no_type: electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
-id_oobb: electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
 interface_defaults_version: 1
 item_kind: breakout
-kwargs:
-  breakout_pcb_height: 50.8
-  breakout_pcb_width: 22.86
-  modes:
-  - 3dpr
-  mounting_hole_details:
-  - diameter_mm: 2.2
-    id: plain:1
-    package: plain
-    plated: false
-    source_id: mounting_manufacturer_cad
-    x_mm: -9.5885
-    y_mm: -22.86
-  - diameter_mm: 2.2
-    id: plain:2
-    package: plain
-    plated: false
-    source_id: mounting_manufacturer_cad
-    x_mm: 9.525
-    y_mm: -22.86
-  - diameter_mm: 2.5
-    id: U$31:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_manufacturer_cad
-    x_mm: 8.89
-    y_mm: 22.86
-  - diameter_mm: 2.5
-    id: U$32:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_manufacturer_cad
-    x_mm: -8.89
-    y_mm: 22.86
-  mounting_hole_radius_name: m2
-  mounting_hole_radius_names:
-  - m2
-  - m2
-  - m2
-  - m2
-  mounting_holes:
-  - - -9.5885
-    - -22.86
-  - - 9.525
-    - -22.86
-  - - 8.89
-    - 22.86
-  - - -8.89
-    - 22.86
-  mounting_layout: full_wrap
-  mounting_lift: 3
-  oobb_name: mounting_plate_default
-  oomp_description_extra: ''
-  oomp_description_main: mounting_plate_default_
-  overwrite: true
-  part_ids:
-  - electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
-  type: default_mounting_plate_default
 lab_support:
   automatic_firmware_enable: false
   gpio_matrix_routing: true
@@ -697,8 +638,8 @@ oobb_details:
   mounting_lift: 3
   oobb_name: mounting_plate_default
   scad_output: 3dpr_long_side
-oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -4268,7 +4209,6 @@ pins:
     type: power
     x_mm: null
     y_mm: null
-project_name: C:\gh\oomp_electronic_breakout_version_5
 schema_version: 1
 sources:
 - accessed: '2026-10-22'

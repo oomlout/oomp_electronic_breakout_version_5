@@ -87,7 +87,7 @@ md5_6_alpha: 1c046
 md5_6_alpha_upper: 1C046
 md5_6_upper: 222C96
 mounting_hole_radius_name: m3
-mounting_holes: &id001
+mounting_holes:
 - - 18.0
   - -10.0
 - - -18.0
@@ -113,7 +113,12 @@ oobb_details:
   breakout_pcb_width_extra: 10
   manufacturer: aliexpress
   mounting_hole_radius_name: m3
-  mounting_holes: *id001
+  mounting_holes:
+  - - 18.0
+    - -10.0
+  - - -18.0
+    - 10.0
+  mounting_layout: full_wrap
   oobb_name: mounting_plate_default
   part_number_aliexpress: '1005010001439374'
   shift_wire_hole_x: -5
@@ -142,6 +147,67 @@ oobb_details:
     - -10.0
   - - -18.0
     - 10.0
+  mounting_layout: short_sides
+  oobb_name: mounting_plate_default
+  part_number_aliexpress: '1005010001439374'
+  scad_output: 3dpr_short_sides
+  shift_wire_hole_x: -5
+  shift_wire_hole_y: -5
+  taxonomy_1: electronic
+  taxonomy_14: aliexpress
+  taxonomy_2: breakout
+  taxonomy_3: power
+  taxonomy_4: dc_to_dc
+  taxonomy_5: step_down
+  taxonomy_6: lm2596
+  taxonomy_7: 48_mm_width_25_mm_height_blue_pcb
+  type_1: power
+  type_2: dc_to_dc
+  type_3: step_down
+  type_4: lm2596
+  webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
+- breakout_description: 48_mm_width_25_mm_height_blue_pcb
+  breakout_pcb_height: 25
+  breakout_pcb_width: 48
+  breakout_pcb_width_extra: 10
+  manufacturer: aliexpress
+  mounting_hole_radius_name: m3
+  mounting_holes:
+  - - 18.0
+    - -10.0
+  - - -18.0
+    - 10.0
+  mounting_layout: long_side
+  oobb_name: mounting_plate_default
+  part_number_aliexpress: '1005010001439374'
+  scad_output: 3dpr_long_side
+  shift_wire_hole_x: -5
+  shift_wire_hole_y: -5
+  taxonomy_1: electronic
+  taxonomy_14: aliexpress
+  taxonomy_2: breakout
+  taxonomy_3: power
+  taxonomy_4: dc_to_dc
+  taxonomy_5: step_down
+  taxonomy_6: lm2596
+  taxonomy_7: 48_mm_width_25_mm_height_blue_pcb
+  type_1: power
+  type_2: dc_to_dc
+  type_3: step_down
+  type_4: lm2596
+  webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
+- breakout_description: 48_mm_width_25_mm_height_blue_pcb
+  breakout_pcb_height: 25
+  breakout_pcb_width: 48
+  breakout_pcb_width_extra: 10
+  manufacturer: aliexpress
+  mounting_hole_radius_name: m3
+  mounting_holes:
+  - - 18.0
+    - -10.0
+  - - -18.0
+    - 10.0
+  mounting_layout: full_wrap
   oobb_name: mounting_plate_oobb
   part_number_aliexpress: '1005010001439374'
   scad_output: working_oobb
@@ -160,7 +226,68 @@ oobb_details:
   type_3: step_down
   type_4: lm2596
   webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
+- breakout_description: 48_mm_width_25_mm_height_blue_pcb
+  breakout_pcb_height: 25
+  breakout_pcb_width: 48
+  breakout_pcb_width_extra: 10
+  manufacturer: aliexpress
+  mounting_hole_radius_name: m3
+  mounting_holes:
+  - - 18.0
+    - -10.0
+  - - -18.0
+    - 10.0
+  mounting_layout: short_sides
+  oobb_name: mounting_plate_oobb
+  part_number_aliexpress: '1005010001439374'
+  scad_output: working_oobb_short_sides
+  shift_wire_hole_x: -5
+  shift_wire_hole_y: -5
+  taxonomy_1: electronic
+  taxonomy_14: aliexpress
+  taxonomy_2: breakout
+  taxonomy_3: power
+  taxonomy_4: dc_to_dc
+  taxonomy_5: step_down
+  taxonomy_6: lm2596
+  taxonomy_7: 48_mm_width_25_mm_height_blue_pcb
+  type_1: power
+  type_2: dc_to_dc
+  type_3: step_down
+  type_4: lm2596
+  webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
+- breakout_description: 48_mm_width_25_mm_height_blue_pcb
+  breakout_pcb_height: 25
+  breakout_pcb_width: 48
+  breakout_pcb_width_extra: 10
+  manufacturer: aliexpress
+  mounting_hole_radius_name: m3
+  mounting_holes:
+  - - 18.0
+    - -10.0
+  - - -18.0
+    - 10.0
+  mounting_layout: long_side
+  oobb_name: mounting_plate_oobb
+  part_number_aliexpress: '1005010001439374'
+  scad_output: working_oobb_long_side
+  shift_wire_hole_x: -5
+  shift_wire_hole_y: -5
+  taxonomy_1: electronic
+  taxonomy_14: aliexpress
+  taxonomy_2: breakout
+  taxonomy_3: power
+  taxonomy_4: dc_to_dc
+  taxonomy_5: step_down
+  taxonomy_6: lm2596
+  taxonomy_7: 48_mm_width_25_mm_height_blue_pcb
+  type_1: power
+  type_2: dc_to_dc
+  type_3: step_down
+  type_4: lm2596
+  webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -173,7 +300,7 @@ oomlout_ai_roboclick_1:
       directory: parts\electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
       manufacturer: aliexpress
       mounting_hole_radius_name: m3
-      mounting_holes: &id002
+      mounting_holes:
       - - 18.0
         - -10.0
       - - -18.0
@@ -192,7 +319,12 @@ oomlout_ai_roboclick_1:
         breakout_pcb_width_extra: 10
         manufacturer: aliexpress
         mounting_hole_radius_name: m3
-        mounting_holes: *id002
+        mounting_holes:
+        - - 18.0
+          - -10.0
+        - - -18.0
+          - 10.0
+        mounting_layout: full_wrap
         oobb_name: mounting_plate_default
         part_number_aliexpress: '1005010001439374'
         shift_wire_hole_x: -5
@@ -221,9 +353,130 @@ oomlout_ai_roboclick_1:
           - -10.0
         - - -18.0
           - 10.0
+        mounting_layout: short_sides
+        oobb_name: mounting_plate_default
+        part_number_aliexpress: '1005010001439374'
+        scad_output: 3dpr_short_sides
+        shift_wire_hole_x: -5
+        shift_wire_hole_y: -5
+        taxonomy_1: electronic
+        taxonomy_14: aliexpress
+        taxonomy_2: breakout
+        taxonomy_3: power
+        taxonomy_4: dc_to_dc
+        taxonomy_5: step_down
+        taxonomy_6: lm2596
+        taxonomy_7: 48_mm_width_25_mm_height_blue_pcb
+        type_1: power
+        type_2: dc_to_dc
+        type_3: step_down
+        type_4: lm2596
+        webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
+      - breakout_description: 48_mm_width_25_mm_height_blue_pcb
+        breakout_pcb_height: 25
+        breakout_pcb_width: 48
+        breakout_pcb_width_extra: 10
+        manufacturer: aliexpress
+        mounting_hole_radius_name: m3
+        mounting_holes:
+        - - 18.0
+          - -10.0
+        - - -18.0
+          - 10.0
+        mounting_layout: long_side
+        oobb_name: mounting_plate_default
+        part_number_aliexpress: '1005010001439374'
+        scad_output: 3dpr_long_side
+        shift_wire_hole_x: -5
+        shift_wire_hole_y: -5
+        taxonomy_1: electronic
+        taxonomy_14: aliexpress
+        taxonomy_2: breakout
+        taxonomy_3: power
+        taxonomy_4: dc_to_dc
+        taxonomy_5: step_down
+        taxonomy_6: lm2596
+        taxonomy_7: 48_mm_width_25_mm_height_blue_pcb
+        type_1: power
+        type_2: dc_to_dc
+        type_3: step_down
+        type_4: lm2596
+        webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
+      - breakout_description: 48_mm_width_25_mm_height_blue_pcb
+        breakout_pcb_height: 25
+        breakout_pcb_width: 48
+        breakout_pcb_width_extra: 10
+        manufacturer: aliexpress
+        mounting_hole_radius_name: m3
+        mounting_holes:
+        - - 18.0
+          - -10.0
+        - - -18.0
+          - 10.0
+        mounting_layout: full_wrap
         oobb_name: mounting_plate_oobb
         part_number_aliexpress: '1005010001439374'
         scad_output: working_oobb
+        shift_wire_hole_x: -5
+        shift_wire_hole_y: -5
+        taxonomy_1: electronic
+        taxonomy_14: aliexpress
+        taxonomy_2: breakout
+        taxonomy_3: power
+        taxonomy_4: dc_to_dc
+        taxonomy_5: step_down
+        taxonomy_6: lm2596
+        taxonomy_7: 48_mm_width_25_mm_height_blue_pcb
+        type_1: power
+        type_2: dc_to_dc
+        type_3: step_down
+        type_4: lm2596
+        webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
+      - breakout_description: 48_mm_width_25_mm_height_blue_pcb
+        breakout_pcb_height: 25
+        breakout_pcb_width: 48
+        breakout_pcb_width_extra: 10
+        manufacturer: aliexpress
+        mounting_hole_radius_name: m3
+        mounting_holes:
+        - - 18.0
+          - -10.0
+        - - -18.0
+          - 10.0
+        mounting_layout: short_sides
+        oobb_name: mounting_plate_oobb
+        part_number_aliexpress: '1005010001439374'
+        scad_output: working_oobb_short_sides
+        shift_wire_hole_x: -5
+        shift_wire_hole_y: -5
+        taxonomy_1: electronic
+        taxonomy_14: aliexpress
+        taxonomy_2: breakout
+        taxonomy_3: power
+        taxonomy_4: dc_to_dc
+        taxonomy_5: step_down
+        taxonomy_6: lm2596
+        taxonomy_7: 48_mm_width_25_mm_height_blue_pcb
+        type_1: power
+        type_2: dc_to_dc
+        type_3: step_down
+        type_4: lm2596
+        webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html
+      - breakout_description: 48_mm_width_25_mm_height_blue_pcb
+        breakout_pcb_height: 25
+        breakout_pcb_width: 48
+        breakout_pcb_width_extra: 10
+        manufacturer: aliexpress
+        mounting_hole_radius_name: m3
+        mounting_holes:
+        - - 18.0
+          - -10.0
+        - - -18.0
+          - 10.0
+        mounting_layout: long_side
+        oobb_name: mounting_plate_oobb
+        part_number_aliexpress: '1005010001439374'
+        scad_output: working_oobb_long_side
         shift_wire_hole_x: -5
         shift_wire_hole_y: -5
         taxonomy_1: electronic
@@ -266,7 +519,7 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0

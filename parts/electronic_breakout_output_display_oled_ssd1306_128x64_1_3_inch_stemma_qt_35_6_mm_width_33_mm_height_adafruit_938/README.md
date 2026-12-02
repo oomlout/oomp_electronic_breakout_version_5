@@ -100,70 +100,11 @@ id: electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35
 id_no_class: electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
 id_no_size: electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
 id_no_type: electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
-id_oobb: electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
 interface_scope: documented_board_interfaces_only
 interfaces:
 - i2c
 - spi
 item_kind: breakout
-kwargs:
-  breakout_pcb_height: 33.02
-  breakout_pcb_width: 35.56
-  modes:
-  - 3dpr
-  mounting_hole_details:
-  - diameter_mm: 2.5
-    id: U$1:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad_qt_2020
-    x_mm: -15.24
-    y_mm: 13.97
-  - diameter_mm: 2.5
-    id: U$17:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad_qt_2020
-    x_mm: 15.24
-    y_mm: 13.97
-  - diameter_mm: 2.5
-    id: U$19:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad_qt_2020
-    x_mm: -15.24
-    y_mm: -13.97
-  - diameter_mm: 2.5
-    id: U$21:pad:P$1
-    package: MOUNTINGHOLE_2.5_PLATED
-    plated: true
-    source_id: mounting_cad_qt_2020
-    x_mm: 15.24
-    y_mm: -13.97
-  mounting_hole_radius_name: m2
-  mounting_hole_radius_names:
-  - m2
-  - m2
-  - m2
-  - m2
-  mounting_holes:
-  - - -15.24
-    - 13.97
-  - - 15.24
-    - 13.97
-  - - -15.24
-    - -13.97
-  - - 15.24
-    - -13.97
-  mounting_layout: full_wrap
-  mounting_lift: 3
-  oobb_name: mounting_plate_default
-  oomp_description_extra: ''
-  oomp_description_main: mounting_plate_default_
-  overwrite: true
-  part_ids:
-  - electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
-  type: default_mounting_plate_default
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
@@ -496,8 +437,8 @@ oobb_details:
   mounting_lift: 3
   oobb_name: mounting_plate_default
   scad_output: 3dpr_long_side
-oobb_name: mounting_plate_default
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -937,7 +878,6 @@ part_number: '938'
 part_number_adafruit: '938'
 pinout_status: unverified
 pins: {}
-project_name: C:\gh\oomp_electronic_breakout_version_5
 research_date: '2026-10-23'
 schema_version: 1
 sources:

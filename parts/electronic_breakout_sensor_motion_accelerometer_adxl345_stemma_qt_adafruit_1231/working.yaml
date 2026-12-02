@@ -387,6 +387,7 @@ oobb_details:
     oobb_name: mounting_plate_default
     scad_output: 3dpr_long_side
 oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     -   command: text_jinja_template
         convert_to_pdf: false
@@ -767,11 +768,6 @@ oomlout_ai_roboclick_1:
                 registered_at: '2026-11-06T11:19:17+00:00'
                 sha256: b662713323f687433ee7a65d4d8269d9f73e740923a0d9157d3bfd397d21fd52
                 url: https://www.adafruit.com/product/1231
-            svg_details:
-            -   export_pdf: true
-                stylesheet: coordinate
-                svg_name: coordinate_diagram
-                svg_output: working_coordinate_diagram
             taxonomy_1: electronic
             taxonomy_10: ''
             taxonomy_11: ''
@@ -838,11 +834,6 @@ sources:
     registered_at: '2026-11-06T11:19:17+00:00'
     sha256: b662713323f687433ee7a65d4d8269d9f73e740923a0d9157d3bfd397d21fd52
     url: https://www.adafruit.com/product/1231
-svg_details:
--   export_pdf: true
-    stylesheet: coordinate
-    svg_name: coordinate_diagram
-    svg_output: working_coordinate_diagram
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
