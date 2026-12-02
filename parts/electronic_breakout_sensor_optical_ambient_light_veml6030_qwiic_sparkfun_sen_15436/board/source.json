@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436/source/mounting_evidence/SparkFun_Ambient_Light_Sensor_VEML6030.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/SparkFun_Ambient_Sensor_VEML6030/3bd26752ab454b0edc459a4ec24953aff38f9807/Hardware/SparkFun_Ambient_Light_Sensor_VEML6030.brd",
+  "sha256": "c9f2c8ff7d9feec095f42df2cb8e4889524ef9d242861575bb3457e8407c1c20",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "17ca247293bf5f5eb34a6a7bd9ca46ab9a8dbec3e1fa494cc85b53e52a54f1c1",
+  "graphics_moved_to_comments": 24,
+  "scope": "PCB layout only"
+}

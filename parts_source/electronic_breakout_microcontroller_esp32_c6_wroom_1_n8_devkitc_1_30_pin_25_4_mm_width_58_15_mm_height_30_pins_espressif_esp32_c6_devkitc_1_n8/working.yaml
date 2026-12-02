@@ -267,7 +267,7 @@ mounting_research:
     DXF filenames also identify v1.2.
   mounting_holes: []
   record_sha256: cbca8b317c2ba2dc4da3c4057980412ead96de332b68ddae2fc54226f609ad2f
-  research_file: source_file/electronic_breakout_microcontroller_esp32_c6_wroom_1_n8_devkitc_1_30_pin_25_4_mm_width_58_15_mm_height_30_pins_espressif_esp32_c6_devkitc_1_n8/mounting.yaml
+  research_file: parts/electronic_breakout_microcontroller_esp32_c6_wroom_1_n8_devkitc_1_30_pin_25_4_mm_width_58_15_mm_height_30_pins_espressif_esp32_c6_devkitc_1_n8/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 41772

@@ -455,7 +455,7 @@ mounting_research:
         Product order code is 102010550 per this catalogue record.
     mounting_holes: []
     record_sha256: 30c2e65f494e373fd8db5686ec898560dd1d7987408eb8df25fc18392dcc5cb8
-    research_file: source_file/electronic_breakout_microcontroller_rp2350a_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010550/mounting.yaml
+    research_file: parts/electronic_breakout_microcontroller_rp2350a_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010550/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     -   bytes: 79336
@@ -1039,7 +1039,7 @@ oomlout_ai_roboclick_1:
                     is 102010550 per this catalogue record.
                 mounting_holes: []
                 record_sha256: 30c2e65f494e373fd8db5686ec898560dd1d7987408eb8df25fc18392dcc5cb8
-                research_file: source_file/electronic_breakout_microcontroller_rp2350a_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010550/mounting.yaml
+                research_file: parts/electronic_breakout_microcontroller_rp2350a_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010550/source/mounting.yaml
                 reviewed_by: gpt-6-luna
                 sources:
                 -   bytes: 79336

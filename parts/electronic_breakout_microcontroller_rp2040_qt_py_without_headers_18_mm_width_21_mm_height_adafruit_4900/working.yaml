@@ -355,7 +355,7 @@ mounting_research:
         bytes at the pinned board-file URL.
     mounting_holes: []
     record_sha256: 1a3a399c0d553a7f2ec0f3406feac6e6d5618d4220183c38aa8ec2f8662264a0
-    research_file: source_file/electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_adafruit_4900/mounting.yaml
+    research_file: parts/electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_adafruit_4900/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     -   bytes: 586259
@@ -781,7 +781,7 @@ oomlout_ai_roboclick_1:
                     URL.
                 mounting_holes: []
                 record_sha256: 1a3a399c0d553a7f2ec0f3406feac6e6d5618d4220183c38aa8ec2f8662264a0
-                research_file: source_file/electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_adafruit_4900/mounting.yaml
+                research_file: parts/electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_adafruit_4900/source/mounting.yaml
                 reviewed_by: gpt-6-luna
                 sources:
                 -   bytes: 586259

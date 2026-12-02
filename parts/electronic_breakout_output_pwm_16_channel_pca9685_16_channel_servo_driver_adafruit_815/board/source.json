@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/source/mounting_evidence/Adafruit_PCA9685_rev_C.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-16-Channel-PWM-Servo-Driver-PCB/32578c83a5ba2946249b80b1aa1fb18ae4e61e7d/Adafruit%20PCA9685%20rev%20C.brd",
+  "sha256": "803e6388dd025d2ef9312a7fbe731b7fd5edbd495ca3e93b6ade830a58212da0",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "fef3dd030d7eadf3b1de0971e8b948cab5065fcc89b506a6f1720a9f18cd51cf",
+  "graphics_moved_to_comments": 34,
+  "scope": "PCB layout only"
+}

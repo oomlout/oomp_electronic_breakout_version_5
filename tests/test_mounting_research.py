@@ -147,7 +147,7 @@ class ResearchTests(unittest.TestCase):
 
     def test_superseded_holders_are_preserved_but_not_left_as_current(self):
         part = self.root / "parts" / self.part_id
-        part.mkdir(parents=True)
+        part.mkdir(parents=True, exist_ok=True)
         for name in ("3dpr.stl", "working_oobb.stl", "working.yaml", "image.jpg"):
             (part/name).write_text(name)
         moved = research.archive_superseded(self.part_id, no_holes=True, root=self.root)
@@ -162,7 +162,7 @@ class ResearchTests(unittest.TestCase):
         status = lambda: next(r["status"] for r in research.queue(self.root) if r["part_id"] == self.part_id)
         self.assertEqual(status(), "awaiting_generation")
         output = self.root / "parts" / self.part_id / "3dpr.scad"
-        output.parent.mkdir(parents=True)
+        output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text("cube(1);")
         content = output.read_bytes()
         receipt = dict(record_sha256=value["record_sha256"], artifacts=[dict(

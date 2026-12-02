@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/source/mounting_evidence/Adafruit_DS3231_STEMMA_QT.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-DS3231-Precision-RTC-Breakout-PCB/1d60495b54bd6ff8fa4d5acca7a6e1c1a317cfe1/Adafruit%20DS3231%20STEMMA%20QT.brd",
+  "sha256": "01c08bf96b77df0f2d026300c720540c41a7fdcb7ada94f49740bf9476c94a7d",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "e409eab6b3f5dafdc4b463c2787a7f950a329f079009056967f7b5c503c2a35f",
+  "graphics_moved_to_comments": 26,
+  "scope": "PCB layout only"
+}

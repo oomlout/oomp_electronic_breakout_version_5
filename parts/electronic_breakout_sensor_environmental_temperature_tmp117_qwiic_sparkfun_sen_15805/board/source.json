@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/source/mounting_evidence/Sparkfun_TMP117_Qwiic.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/SparkFun_High_Precision_Temperature_Sensor_TMP117_Qwiic/aa763eaee71d9245e5c31daa6883f6f5c6186f16/Hardware/Sparkfun_TMP117_Qwiic.brd",
+  "sha256": "9196c5492020bb2594d0c5d9a7b672514d58f515563dcc4f2a4b9c7ab03ebce3",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "3cba7073e5e857b1b93a7d08fa3e029b322df1d6337d8d65b8eb8203be5c15e6",
+  "graphics_moved_to_comments": 42,
+  "scope": "PCB layout only"
+}

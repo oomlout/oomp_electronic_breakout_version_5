@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/source/mounting_evidence/Adafruit MPR121Q QT.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MPR121-PCB/d1e18d5ea07d596006c414746e8c1ac4c8230e1f/Adafruit%20MPR121Q%20QT.brd",
+  "sha256": "e75b285fefa6d5598eafa155771f5674764fb269482d9f3071dd61d4bbf072cd",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "9ad2522367445f986f4ca6425a82f70347a4a38a8cbb1b9133fa7657361dc924",
+  "graphics_moved_to_comments": 8,
+  "scope": "PCB layout only"
+}

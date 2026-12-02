@@ -262,7 +262,7 @@ mounting_research:
     this carrier and agree on the board outline.
   mounting_holes: []
   record_sha256: 72f01893fbd10c15207f9389f433d33fce11ac7e922d2f6f50d2943556da0d77
-  research_file: source_file/electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/mounting.yaml
+  research_file: parts/electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 116838

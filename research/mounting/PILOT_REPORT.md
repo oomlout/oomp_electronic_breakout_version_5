@@ -27,7 +27,7 @@ Luna inspected nine drilled candidates: three stand-offs and six header contacts
 It preserved the asymmetric missing fourth mount rather than inventing symmetry.
 
 Both raw CAD hashes matched the archives. Source URLs, exact locators and hashes
-are recorded in each board's `source_file/<ID>/mounting.yaml` and the explicit
+are recorded in each board's `parts/<ID>/source/mounting.yaml` and the explicit
 `working_oomp_populate_mounting_data.py` entries. Existing full research records
 and catalogue IDs were retained.
 
@@ -50,7 +50,7 @@ and catalogue IDs were retained.
 
 ## Outputs
 
-Each board has `source_file/<ID>/mounting.yaml`, `mounting_candidates.json`,
+Each board has `parts/<ID>/source/mounting.yaml`, `mounting_candidates.json`,
 `mounting_preview.png` and `mounting_build.json`. Generated `parts_source/<ID>/`
 and `parts/<ID>/` metadata contain the promoted geometry. Printable files:
 

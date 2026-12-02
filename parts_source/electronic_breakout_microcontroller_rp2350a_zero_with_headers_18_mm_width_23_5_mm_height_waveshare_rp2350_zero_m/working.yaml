@@ -355,7 +355,7 @@ mounting_research:
     revision is stated.
   mounting_holes: []
   record_sha256: 75bb9d98c83a8cf4a54fd02fd4632aabc6c6a6e08353e6a1bc8d37432bd714df
-  research_file: source_file/electronic_breakout_microcontroller_rp2350a_zero_with_headers_18_mm_width_23_5_mm_height_waveshare_rp2350_zero_m/mounting.yaml
+  research_file: parts/electronic_breakout_microcontroller_rp2350a_zero_with_headers_18_mm_width_23_5_mm_height_waveshare_rp2350_zero_m/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 3361569

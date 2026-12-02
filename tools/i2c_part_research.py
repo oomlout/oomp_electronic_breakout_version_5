@@ -42,10 +42,10 @@ def boards():
 def part_folder(part_id, root=ROOT):
     if part_id not in boards():
         raise ValueError("Not a catalogue I2C peripheral ID: " + part_id)
-    base = (Path(root) / "source_file").resolve()
-    folder = (base / part_id).resolve()
+    base = (Path(root) / "parts").resolve()
+    folder = (base / part_id / "source").resolve()
     if not folder.is_relative_to(base):
-        raise ValueError("Part directory escapes source_file")
+        raise ValueError("Part directory escapes parts")
     return folder
 
 
@@ -404,7 +404,7 @@ def queue(root=ROOT):
         if path.is_file():
             status = yaml.safe_load(path.read_text(encoding="utf-8")).get("research", {}).get("status", "in_progress")
         items.append({"part_id": part_id, "name": board["name_readable"], "status": status,
-                      "default_website": board["webpage"], "research_file": f"source_file/{part_id}/working.yaml"})
+                      "default_website": board["webpage"], "research_file": f"parts/{part_id}/source/working.yaml"})
     return {"schema_version": 1, "scope": "28 catalogue I2C peripherals; excludes analog ADXL335 and AliExpress", "parts": items}
 
 

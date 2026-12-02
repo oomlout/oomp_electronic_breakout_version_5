@@ -17,6 +17,11 @@ import yaml
 
 from extract_board_cad import eagle, kicad
 
+if __package__:
+    from .board_research_paths import capture_path
+else:
+    from board_research_paths import capture_path
+
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / "research" / "microcontrollers"
 LAB = Path(r"C:\od\OneDrive\docs\oobb_electronic_microcontroller_web_based_lab")
@@ -206,13 +211,13 @@ def add_rows(option, rows, source_id="board_guide"):
 
 
 def add_manufacturer_references(option, key):
-    page = json.loads((RESEARCH / (key + ".json")).read_text(encoding="utf-8"))
-    folder = ROOT / "source_file" / identifier(option)
+    page = json.loads((capture_path(root=ROOT, relative=key + ".json")).read_text(encoding="utf-8"))
+    folder = ROOT / "parts" / identifier(option) / "source"
     option["sources"].append(source(id="board_guide", url=page["url"], title=key + " manufacturer guide", scope="Board identity, connector pinout and documented functions"))
     for label, tokens in (("mechanical", ("dimension",)), ("schematic", ("schematic",))):
         for link in page["links"]:
             if any(token in link["title"].lower() for token in tokens) and link["url"].endswith(".pdf"):
-                path = RESEARCH / key / link["url"].split("/")[-1].replace("%20", " ").replace("&", "_")
+                path = capture_path(root=ROOT, relative=key) / link["url"].split("/")[-1].replace("%20", " ").replace("&", "_")
                 if path.exists():
                     option["sources"].append(source(id=label, url=link["url"], title=link["title"], scope="Manufacturer " + label + " for the stated revision", path=path, folder=folder))
                     break
@@ -288,13 +293,13 @@ def build_espressif(option, key):
 
 def build_adafruit(option, key):
     add_manufacturer_references(option, key)
-    path = next((RESEARCH / key).glob("*.brd"))
+    path = next((capture_path(root=ROOT, relative=key)).glob("*.brd"))
     extracted = eagle(path=path)
-    folder = ROOT / "source_file" / identifier(option)
+    folder = ROOT / "parts" / identifier(option) / "source"
     downloads = json.loads((RESEARCH / "downloads.json").read_text())
     for extension, source_id in ((".brd", "cad"), (".sch", "cad_schematic")):
         asset = path.with_suffix(extension)
-        url = next(item["url"] for item in downloads if item["local_file"] == asset.relative_to(RESEARCH).as_posix())
+        url = next(item["url"] for item in downloads if item["local_file"] == asset.relative_to(ROOT).as_posix())
         option["sources"].append(source(id=source_id, url=url, scope="Manufacturer CAD; see revision and product applicability notes", path=asset, folder=folder))
     option["dimensions_mm"].update(width=extracted["width"], height=extracted["height"], source_id="cad", status="manufacturer_cad", scope="pcb_outline_excludes_usb_overhang")
     mapping = extracted["gpio_by_net"]
@@ -365,14 +370,14 @@ def build_xiao(option, key):
         option["memory"]["psram_bytes"] = 8388608
         option["data_gaps"].append("Manufacturer base-S3 archive currently contains a Sense v1.5 PCB. It is not used as the base board's exact geometry.")
     else:
-        archive = next(path for path in (RESEARCH / key).glob("*.zip") if "KiCad" in path.name or "SCH_PCB" in path.name)
+        archive = next(path for path in (capture_path(root=ROOT, relative=key)).glob("*.zip") if "KiCad" in path.name or "SCH_PCB" in path.name)
         with zipfile.ZipFile(archive) as bundle:
             filename = next(name for name in bundle.namelist() if name.endswith(".kicad_pcb"))
-            cad_path = RESEARCH / key / "board.kicad_pcb"
+            cad_path = capture_path(root=ROOT, relative=key) / "board.kicad_pcb"
             cad_path.write_bytes(bundle.read(filename))
         geometry = kicad(path=cad_path)
-        folder = ROOT / "source_file" / identifier(option)
-        archive_record = next(item for item in json.loads((RESEARCH / "downloads.json").read_text()) if item["local_file"] == archive.relative_to(RESEARCH).as_posix())
+        folder = ROOT / "parts" / identifier(option) / "source"
+        archive_record = next(item for item in json.loads((RESEARCH / "downloads.json").read_text()) if item["local_file"] == archive.relative_to(ROOT).as_posix())
         option["sources"].append(source(id="cad", url=archive_record["url"], scope="Board KiCad extracted from manufacturer archive", path=cad_path, folder=folder))
         # Match CAD nets to manufacturer D labels; preserve each physical pad.
         by_gpio = {item["gpio"]: item for item in option["pins"].values() if item["gpio"] is not None}
@@ -445,7 +450,7 @@ def build_wemos(option, key):
 
 def build_extra(option):
     part = option["part_number"]
-    folder = ROOT / "source_file" / identifier(option)
+    folder = ROOT / "parts" / identifier(option) / "source"
     if part == "esp32_c3_supermini":
         option["sources"].append(source(id="board_guide", url="https://nuttx.apache.org/docs/latest/platforms/risc-v/esp32c3/boards/esp32c3-supermini/index.html", scope="Primary NuttX SuperMini support documentation; header GPIO inventory, USB, boot and LED; vendor revisions vary"))
         for name in ["GPIO" + str(number) for number in list(range(11)) + [20, 21]] + ["3V3", "GND", "5V"]:
@@ -458,19 +463,19 @@ def build_extra(option):
         option["data_gaps"].append("Generic SuperMini revision and FN4 silicon suffix not verified. Pin numbers are silkscreen names, not an invented physical order; pad coordinates remain null.")
     elif part == "esp32_devkit_v1_30_pin":
         url = "https://embedded-systems-design.github.io/overview-of-the-esp32-devkit-doit-v1/SchematicsforESP32.pdf"
-        option["sources"].append(source(id="board_guide", url=url, title="DOIT V0 schematic, manufacturer drawing mirrored by Zephyr reference", scope="DOIT schematic 2x15 signal inventory; not carrier dimensions", path=RESEARCH / "doit_schematic.pdf", folder=folder))
+        option["sources"].append(source(id="board_guide", url=url, title="DOIT V0 schematic, manufacturer drawing mirrored by Zephyr reference", scope="DOIT schematic 2x15 signal inventory; not carrier dimensions", path=capture_path(root=ROOT, relative="doit_schematic.pdf"), folder=folder))
         add_rows(option, {"left_reference": ["EN", "GPIO36", "GPIO39", "GPIO34", "GPIO35", "GPIO32", "GPIO33", "GPIO25", "GPIO26", "GPIO27", "GPIO14", "GPIO12", "GPIO13", "GND", "VIN"], "right_reference": ["GPIO23", "GPIO22", "GPIO1", "GPIO3", "GPIO21", "GPIO19", "GPIO18", "GPIO5", "GPIO17", "GPIO16", "GPIO4", "GPIO2", "GPIO15", "GND", "3V3"]})
         option["electrical"]["usb_connector"] = "micro_usb_b_uart_bridge"
         option["data_gaps"].append("2x15 header inventory is documented; clone PCB dimensions, row spacing, numbering/orientation and mounting holes require confirmation.")
     elif part == "nodemcu_32s":
-        option["sources"].append(source(id="board_guide", url="https://en.ai-thinker.com/Uploads/file/20190715/20190715150654_18687.pdf", scope="Ai-Thinker NodeMCU-32S V1 pinout; generic carrier revision not established", path=RESEARCH / "nodemcu32s.pdf", folder=folder))
+        option["sources"].append(source(id="board_guide", url="https://en.ai-thinker.com/Uploads/file/20190715/20190715150654_18687.pdf", scope="Ai-Thinker NodeMCU-32S V1 pinout; generic carrier revision not established", path=capture_path(root=ROOT, relative="nodemcu32s.pdf"), folder=folder))
         names = ["3V3", "EN", "GPIO36", "GPIO39", "GPIO34", "GPIO35", "GPIO32", "GPIO33", "GPIO25", "GPIO26", "GPIO27", "GPIO14", "GPIO12", "GND", "GPIO13", "GPIO9", "GPIO10", "GPIO11", "5V", "GPIO6", "GPIO7", "GPIO8", "GPIO15", "GPIO2", "GPIO0", "GPIO4", "GPIO16", "GPIO17", "GPIO5", "GPIO18", "GPIO19", "GND", "GPIO21", "GPIO3", "GPIO1", "GPIO22", "GPIO23", "GND"]
         add_rows(option, {"expansion": names})
         option["data_gaps"].append("Manufacturer V1 reference has different nominal dimensions from the generic entry. Its pinout is a reference requiring carrier match; dimensions and coordinates remain unverified.")
         option["electrical"]["usb_connector"] = "micro_usb_b_uart_bridge"
     elif part == "esp32_d1_r32":
-        option["sources"].append(source(id="board_guide", url="https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/d1_uno32/pins_arduino.h", scope="Primary Espressif Arduino D1 UNO32 software aliases; not a mechanical header drawing", path=RESEARCH / "d1_uno32.h", folder=folder))
-        text = (RESEARCH / "d1_uno32.h").read_text()
+        option["sources"].append(source(id="board_guide", url="https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/d1_uno32/pins_arduino.h", scope="Primary Espressif Arduino D1 UNO32 software aliases; not a mechanical header drawing", path=capture_path(root=ROOT, relative="d1_uno32.h"), folder=folder))
+        text = (capture_path(root=ROOT, relative="d1_uno32.h")).read_text()
         for name, number in re.findall(r"static const uint8_t ([A-Z][A-Z0-9_]*) = (\d+);", text):
             if name == "LED_BUILTIN":
                 continue
@@ -479,13 +484,13 @@ def build_extra(option):
             option["pins"][name] = item
         option["data_gaps"].append("UNO outline does not establish electrical shield compatibility. Power/ICSP headers, mounting holes and physical contact order are not verified; pins are SDK aliases only.")
     elif part == "esp32_cam":
-        option["sources"].append(source(id="board_guide", url="https://raw.githubusercontent.com/espressif/arduino-esp32/master/libraries/ESP32/examples/Camera/CameraWebServer/camera_pins.h", scope="Primary Espressif AI_THINKER camera assignments, not expansion-header geometry", path=RESEARCH / "camera_pins.h", folder=folder))
-        text = (RESEARCH / "camera_pins.h").read_text().split("CAMERA_MODEL_AI_THINKER")[1].split("#elif")[0]
+        option["sources"].append(source(id="board_guide", url="https://raw.githubusercontent.com/espressif/arduino-esp32/master/libraries/ESP32/examples/Camera/CameraWebServer/camera_pins.h", scope="Primary Espressif AI_THINKER camera assignments, not expansion-header geometry", path=capture_path(root=ROOT, relative="camera_pins.h"), folder=folder))
+        text = (capture_path(root=ROOT, relative="camera_pins.h")).read_text().split("CAMERA_MODEL_AI_THINKER")[1].split("#elif")[0]
         for name, number in re.findall(r"#define ([A-Z0-9_]+)_GPIO_NUM\s+(-?\d+)", text):
             if int(number) < 0:
                 continue
             option["onboard_gpio_connections"].append({"gpio": int(number), "function": "camera_" + name.lower(), "source_id": "board_guide"})
-        option["sources"].append(source(id="schematic", url="https://raw.githubusercontent.com/SeeedDocument/forum_doc/master/reg/ESP32_CAM_V1.6.pdf", scope="Original ESP32_CAM V1.6 schematic archived by Seeed; 2x8 headers, SD and PSRAM wiring", path=RESEARCH / "esp32_cam_schematic.pdf", folder=folder))
+        option["sources"].append(source(id="schematic", url="https://raw.githubusercontent.com/SeeedDocument/forum_doc/master/reg/ESP32_CAM_V1.6.pdf", scope="Original ESP32_CAM V1.6 schematic archived by Seeed; 2x8 headers, SD and PSRAM wiring", path=capture_path(root=ROOT, relative="esp32_cam_schematic.pdf"), folder=folder))
         add_rows(option, {"P1": ["GND", "GPIO1", "GPIO3", "GND", "GPIO0", "GPIO16", "VCC_SELECTED", "3V3"], "P2": ["GPIO4", "GPIO2", "GPIO14", "GPIO15", "GND", "GPIO13", "GPIO12", "5V"]}, "schematic")
         for gpio in (2, 4, 12, 13, 14, 15):
             option["onboard_gpio_connections"].append({"gpio": gpio, "function": "micro_sd_slot", "source_id": "schematic"})
@@ -495,7 +500,7 @@ def build_extra(option):
     elif part == "stamp_c3u":
         add_manufacturer_references(option, "stamp_c3u")
         for source_id, name, url in (("pinmap", "pinmap.jpg", "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/525/C122-B_PinMap_01.jpg"), ("mechanical", "dimensions.webp", "https://static-cdn.m5stack.com/resource/docs/products/core/stamp_c3u/stamp_c3%26c3u_size_01.webp"), ("schematic", "schematic.webp", "https://static-cdn.m5stack.com/resource/docs/products/core/stamp_c3u/stamp_c3u_sch_01.webp")):
-            option["sources"].append(source(id=source_id, url=url, scope="Manufacturer Stamp-C3U " + source_id, path=RESEARCH / "stamp_c3u" / name, folder=folder))
+            option["sources"].append(source(id=source_id, url=url, scope="Manufacturer Stamp-C3U " + source_id, path=capture_path(root=ROOT, relative="stamp_c3u") / name, folder=folder))
         add_rows(option, {"left_in_vendor_drawing": ["GPIO3", "GPIO4", "GPIO5", "GPIO6", "GPIO7", "GPIO8", "GPIO10", "5V", "GND", "5V", "GPIO1", "GPIO0"], "right_in_vendor_drawing": ["3V3", "GPIO21", "GPIO20", "EN", "GPIO9", "GND", "GPIO18", "GPIO19", "5V", "GND"]}, "pinmap")
         option["dimensions_mm"].update(width=20, height=34, pcb_thickness=1, assembled_height=4.6, source_id="mechanical", scope="dimensioned_board_and_assembled_thickness", status="manufacturer_drawing")
         option["mounting_hole_details"].append({"x_mm": 0, "y_mm": -2, "diameter_mm": 2.1, "source_id": "mechanical", "derivation": "Centred X; hole 19 mm from USB-end edge, 34 mm board; rotate drawing to USB-up."})
@@ -717,7 +722,7 @@ def main(**kwargs):
         option = yaml.safe_load(path.read_text(encoding="utf-8"))
         if option["item_kind"] != "breakout":
             continue
-        destination = ROOT / "source_file" / path.parent.name
+        destination = ROOT / "parts" / path.parent.name / "source"
         destination.mkdir(parents=True, exist_ok=True)
         for item in path.parent.iterdir():
             if item.is_dir() and item.name == "reference":
@@ -784,7 +789,7 @@ def main(**kwargs):
             chip_family = "esp32_c3" if chip["part_number"].startswith("esp32_c3") else "rp2040" if chip["part_number"] == "rp2040" else "rp2350"
             if chip_family != name:
                 continue
-            destination = ROOT / "source_file" / path.parent.name
+            destination = ROOT / "parts" / path.parent.name / "source"
             destination.mkdir(parents=True, exist_ok=True)
             if (path.parent / "reference").exists():
                 shutil.copytree(path.parent / "reference", destination / "reference", dirs_exist_ok=True)

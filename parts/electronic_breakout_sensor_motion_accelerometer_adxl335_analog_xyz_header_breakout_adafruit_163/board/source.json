@@ -1,0 +1,11 @@
+{
+  "source": "parts/electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163/source/mounting_evidence/Adafruit_ADXL335_5d56975.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-Analog-Accelerometers-PCBs/5d5697510945702e7e5c9790b8da2b4c3df1f864/Adafruit%20ADXL335.brd",
+  "sha256": "13342499697a0c343ba42317518516692e4da54080ea1e5118999048ab599675",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "413eabd7b7bb6cdfd0293fa2b9151974dcf71dc8e1965c2c2006ea674254807b",
+  "graphics_moved_to_comments": 0,
+  "restored_restrict_rectangles": 3,
+  "scope": "PCB layout only"
+}

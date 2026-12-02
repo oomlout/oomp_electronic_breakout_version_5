@@ -20,7 +20,7 @@ After selecting the intended lower-power model, use this prompt:
 > browser for discovery and review, archive each official default website and
 > available chip datasheet, and collect dimensions, physical pin counts/names,
 > electrical/I2C details, software and extra resources into
-> `source_file/<exact_part_id>/working.yaml`. Use the existing helper commands,
+> `parts/<exact_part_id>/source/working.yaml`. Use the existing helper commands,
 > preserve IDs and source evidence, validate and update the queue after each
 > board, and continue until the assigned queue is processed. Keep useful partial
 > results for unavailable sources and report precise gaps. Do not modify the

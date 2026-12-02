@@ -231,7 +231,7 @@ mounting_research:
     x_mm: 10.16
     y_mm: -10.16
   record_sha256: 56a0cc9e868014081342a6b57c2e550f057dd9fb013bb32c1e8f04bbffefe8ba
-  research_file: source_file/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/mounting.yaml
+  research_file: parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 574671
@@ -537,7 +537,7 @@ oomlout_ai_roboclick_1:
           x_mm: 10.16
           y_mm: -10.16
         record_sha256: 56a0cc9e868014081342a6b57c2e550f057dd9fb013bb32c1e8f04bbffefe8ba
-        research_file: source_file/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/mounting.yaml
+        research_file: parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 574671
@@ -2337,7 +2337,7 @@ thing:
       x_mm: 10.16
       y_mm: -10.16
     record_sha256: 56a0cc9e868014081342a6b57c2e550f057dd9fb013bb32c1e8f04bbffefe8ba
-    research_file: source_file/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/mounting.yaml
+    research_file: parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 574671
@@ -2645,7 +2645,7 @@ thing:
             x_mm: 10.16
             y_mm: -10.16
           record_sha256: 56a0cc9e868014081342a6b57c2e550f057dd9fb013bb32c1e8f04bbffefe8ba
-          research_file: source_file/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/mounting.yaml
+          research_file: parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 574671

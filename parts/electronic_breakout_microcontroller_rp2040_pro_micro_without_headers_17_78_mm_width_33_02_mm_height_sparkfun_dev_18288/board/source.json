@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/source/reference/board.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/SparkFun_Pro_Micro-RP2040/main/Hardware/SparkFun_ProMicro-RP2040.brd",
+  "sha256": "e33679100b1a6a64c3360ce01fe8a3daa806951bc8a5e32529c87b9d51daee7c",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "4458a6c6ea9af52f5b06ae7f92be49cbc953d7f94aa67c1c23c91a80ab2c1168",
+  "graphics_moved_to_comments": 17,
+  "scope": "PCB layout only"
+}

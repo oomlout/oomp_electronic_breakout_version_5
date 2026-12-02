@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/source/reference/adxl345_stemma_qt.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit_ADXL345_PCB/1e0b3eb6c53d8b8ff424b9be11058d701cb31156/ADXL345%20STEMMA%20QT.brd",
+  "sha256": "1dda7529faac26f3a075fa7c4ec9e705adc9aa0ae46119f785a8f67781a3fe7e",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "d5ceafc4b7469898bbde76451e894fea609d80103f087eb8c91c377052cf5cdf",
+  "graphics_moved_to_comments": 18,
+  "scope": "PCB layout only"
+}

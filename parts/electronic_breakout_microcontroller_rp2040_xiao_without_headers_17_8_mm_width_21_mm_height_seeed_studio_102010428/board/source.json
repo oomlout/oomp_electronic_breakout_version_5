@@ -1,0 +1,11 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/mounting_evidence/cad-v1.22/Seeed Studio XIAO RP2040 v1.22.brd",
+  "url": "https://files.seeedstudio.com/wiki/XIAO-RP2040/res/XIAO_RP2040_v1.22_SCH%26PCB.zip",
+  "sha256": "b1334a00decebf82da78533b43b182102fafd587054b8cd3fada968be1cb801e",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "6822b3f7c7c00d3fcbd0c7fb431b67c48bd73ef5475899918a2a8c48101e9ebf",
+  "graphics_moved_to_comments": 19,
+  "restored_restrict_rectangles": 1,
+  "scope": "PCB layout only"
+}

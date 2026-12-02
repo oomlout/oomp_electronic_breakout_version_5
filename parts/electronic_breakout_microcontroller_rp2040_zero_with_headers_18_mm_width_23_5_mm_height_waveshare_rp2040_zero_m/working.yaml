@@ -398,7 +398,7 @@ mounting_research:
         model. The exact product option changes header assembly only.
     mounting_holes: []
     record_sha256: 5551fd1ec505156ec869485d586159f4f534bce9ceafc8913837ba9cfb6ba1b6
-    research_file: source_file/electronic_breakout_microcontroller_rp2040_zero_with_headers_18_mm_width_23_5_mm_height_waveshare_rp2040_zero_m/mounting.yaml
+    research_file: parts/electronic_breakout_microcontroller_rp2040_zero_with_headers_18_mm_width_23_5_mm_height_waveshare_rp2040_zero_m/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     -   bytes: 713
@@ -844,7 +844,7 @@ oomlout_ai_roboclick_1:
                     option changes header assembly only.
                 mounting_holes: []
                 record_sha256: 5551fd1ec505156ec869485d586159f4f534bce9ceafc8913837ba9cfb6ba1b6
-                research_file: source_file/electronic_breakout_microcontroller_rp2040_zero_with_headers_18_mm_width_23_5_mm_height_waveshare_rp2040_zero_m/mounting.yaml
+                research_file: parts/electronic_breakout_microcontroller_rp2040_zero_with_headers_18_mm_width_23_5_mm_height_waveshare_rp2040_zero_m/source/mounting.yaml
                 reviewed_by: gpt-6-luna
                 sources:
                 -   bytes: 713

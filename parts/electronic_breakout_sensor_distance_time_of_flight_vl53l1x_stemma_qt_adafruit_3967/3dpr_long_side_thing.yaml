@@ -261,7 +261,7 @@ mounting_research:
     x_mm: 10.16
     y_mm: -6.35
   record_sha256: ebc8942c7bb3413a8cb050eea14fde9712e404a9dd892a114f645e8788786bcf
-  research_file: source_file/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/mounting.yaml
+  research_file: parts/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 3162
@@ -622,7 +622,7 @@ oomlout_ai_roboclick_1:
           x_mm: 10.16
           y_mm: -6.35
         record_sha256: ebc8942c7bb3413a8cb050eea14fde9712e404a9dd892a114f645e8788786bcf
-        research_file: source_file/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/mounting.yaml
+        research_file: parts/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 3162
@@ -2923,7 +2923,7 @@ thing:
       x_mm: 10.16
       y_mm: -6.35
     record_sha256: ebc8942c7bb3413a8cb050eea14fde9712e404a9dd892a114f645e8788786bcf
-    research_file: source_file/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/mounting.yaml
+    research_file: parts/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 3162
@@ -3286,7 +3286,7 @@ thing:
             x_mm: 10.16
             y_mm: -6.35
           record_sha256: ebc8942c7bb3413a8cb050eea14fde9712e404a9dd892a114f645e8788786bcf
-          research_file: source_file/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/mounting.yaml
+          research_file: parts/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 3162

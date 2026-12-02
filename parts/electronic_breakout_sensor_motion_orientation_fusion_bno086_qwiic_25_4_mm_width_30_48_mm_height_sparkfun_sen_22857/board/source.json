@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/source/mounting_evidence/SparkFun_VR_IMU_Breakout_BNO086_QWIIC.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC/fc8ed693a5193c8faec3098f29d206dea171958e/Hardware/SparkFun_VR_IMU_Breakout_BNO086_QWIIC.brd",
+  "sha256": "cb5e165424218a7223aaf036eec194ec1d27f2969a2d06520b417f170d81a13e",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "2470677d2482af3b69ca5b5ab887f753dc06aaf131cbdd4a5062dafe8bae852b",
+  "graphics_moved_to_comments": 25,
+  "scope": "PCB layout only"
+}

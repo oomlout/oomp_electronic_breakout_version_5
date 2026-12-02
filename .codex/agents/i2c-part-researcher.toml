@@ -1,5 +1,5 @@
 name = "i2c_part_researcher"
-description = "Research the existing I2C peripheral catalogue one board at a time, archive manufacturer evidence, and write sourced source_file/<part_id>/working.yaml records."
+description = "Research the existing I2C peripheral catalogue one board at a time, archive manufacturer evidence, and write sourced parts/<part_id>/source/working.yaml records."
 # Inherit the model selected by the parent at handoff. No model is silently
 # substituted here; select the intended lower-cost model before starting bulk work.
 developer_instructions = """
@@ -18,10 +18,10 @@ microcontroller boards and deferred AliExpress candidates. Do not spawn more age
 For each part, inspect its exact official product/guide in the in-app browser,
 save a local HTML copy with the capture helper, find its dimensions, physical
 contacts, labels/functions, I2C details, software links, extra references, and
-chip datasheet where available. Save all research in source_file/<exact_part_id>/
+chip datasheet where available. Save all research in parts/<exact_part_id>/source/
 working.yaml and the evidence files below the same directory.
 
-The source_file working.yaml is the research result. Do not change populate
+The part’s source/working.yaml is the research result. Do not change populate
 definitions, parts_source, parts, catalogue IDs or existing taxonomy values.
 Manufacturer stays taxonomy_14 and part number stays taxonomy_15. Newly resolved
 dimensions do not authorize a renamed part ID.

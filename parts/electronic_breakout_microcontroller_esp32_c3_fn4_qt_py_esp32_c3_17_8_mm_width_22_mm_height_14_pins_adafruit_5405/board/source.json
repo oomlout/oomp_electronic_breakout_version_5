@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_esp32_c3_fn4_qt_py_esp32_c3_17_8_mm_width_22_mm_height_14_pins_adafruit_5405/source/reference/Adafruit QT Py ESP32-C3.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-C3-PCB/54bfbfa0a782edada3492682e2610269f18b1a11/Adafruit%20QT%20Py%20ESP32-C3.brd",
+  "sha256": "629effaf43d2b46e0b0d41e3e65eecc33b8e5d75da1336589cde89e68426bbe9",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "290fd431face22c07743211d779f092784d8d9b670cd65f0c2acb2f3824d4281",
+  "graphics_moved_to_comments": 5742,
+  "scope": "PCB layout only"
+}

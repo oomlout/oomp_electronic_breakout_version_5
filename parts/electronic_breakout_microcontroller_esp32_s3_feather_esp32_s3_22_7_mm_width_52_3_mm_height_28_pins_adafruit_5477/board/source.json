@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/source/reference/Adafruit ESP32-S3 8MB No PSRAM.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/2c95ed51a500d929fd6d8f519b895f0c4daeb982/Adafruit%20ESP32-S3%208MB%20No%20PSRAM.brd",
+  "sha256": "5b06b9c6291545a2c9da0993a642e513a75c5901e26836a2ee559077147abcca",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "7521a877ba2ddeb30621145435242a54ce671e0297e6b25a858a9b06ab22ffc7",
+  "graphics_moved_to_comments": 52,
+  "scope": "PCB layout only"
+}

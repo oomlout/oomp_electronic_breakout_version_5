@@ -57,7 +57,7 @@ Per-board evidence collection has a separate project agent,
 [workflow](research/i2c_breakouts/AGENT_WORKFLOW.md),
 [research schema](research/i2c_breakouts/RESEARCH_SCHEMA.md) and
 [handoff prompt](research/i2c_breakouts/HANDOFF.md). It inherits the model selected
-when launched. Research is stored in `source_file/<exact_part_id>/working.yaml`
+when launched. Research is stored in `parts/<exact_part_id>/source/working.yaml`
 beside archived website HTML/text/links, datasheets and other evidence.
 
 Two primary-agent pilots are complete with documented gaps: Adafruit ADXL345

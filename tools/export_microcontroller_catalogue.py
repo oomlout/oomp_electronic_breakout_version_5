@@ -42,8 +42,8 @@ def export(**kwargs):
     }
     for option in boards + chips:
         identifier = microcontroller_catalogue.get_identifier(option=option)
-        source_folder = ROOT / "source_file" / identifier
-        target_folder = destination / "source_file" / identifier
+        source_folder = ROOT / "parts" / identifier / "source"
+        target_folder = destination / "parts" / identifier / "source"
         target_folder.mkdir(parents=True, exist_ok=True)
         for evidence in option["sources"]:
             local_file = evidence.get("local_file")
@@ -69,8 +69,8 @@ def export(**kwargs):
             "id": identifier,
             "name": option["name_readable"],
             "family": option["chip"]["family"],
-            "definition": "source_file/" + identifier + "/definition.yaml",
-            "svg": "source_file/" + identifier + "/working_svg.svg",
+            "definition": "parts/" + identifier + "/source/definition.yaml",
+            "svg": "parts/" + identifier + "/source/working_svg.svg",
             "contact_records": len(option["pins"]),
             "located_contact_records": sum(pin["x_mm"] is not None for pin in option["pins"].values()),
             "exposed_gpio_count": len(option["gpio_summary"]["exposed"]),
@@ -134,7 +134,7 @@ def export(**kwargs):
         context = defaults["uart"]
         framework = (context["framework"] + " / " + context["variant"]) if context["framework"] else "unverified"
         extra = ", ".join(name + " (" + (interface["api"] or "aliases") + ")" for name, interface in defaults.items() if name not in ("uart", "i2c", "spi")) or "none recorded"
-        link = "../../source_file/" + identifier + "/definition.yaml"
+        link = "../../parts/" + identifier + "/source/definition.yaml"
         lines.append(f"| [{board['name_readable']}]({link}) | {framework} | " + " | ".join(cells) + " | " + extra + " |")
     (folder / "interfaces.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Exported {len(boards)} boards and {len(chips)} chip references to {destination}")

@@ -1,337 +1,58 @@
 <!-- oomp-documentation:start -->
-# Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21 Mm Height 14 Pin Seeed Studio 102010428
+# Seeed Studio XIAO RP2040
 
-## Summary
+![Seeed Studio XIAO RP2040](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/board/board.webp)
 
-OOMP catalogue record for Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21 Mm Height 14 Pin Seeed Studio 102010428. Use the metadata to identify this variant and the part folder to inspect its available assets.
+Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours are illustrative.
 
-![Catalogue preview of Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21 Mm Height 14 Pin Seeed Studio 102010428](3dpr_presentation.png)
+This catalogue ID shares a manufacturer order code with the [researched board record](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/).
 
-Catalogue illustration; consult the source dimensions and datasheet for specification.
-
-## Details
-
-**OOMP folder ID:** `electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428`
-
-[Catalogue](../../README.md) · [Part metadata](working.yaml)
-
-| Field | Value |
+| Board detail | Value |
 | --- | --- |
-| id | electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428 |
-| md5_6 | b37cbf |
-| md5_6_alpha | 704an |
-| oomp_key | oomp_electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428 |
-| taxonomy_1 | electronic |
-| taxonomy_2 | breakout |
-| taxonomy_3 | microcontroller |
-| taxonomy_4 | rp2040 |
-| taxonomy_5 | xiao |
-| taxonomy_6 | 17_8_mm_width_21_mm_height_14_pin |
-| taxonomy_14 | seeed_studio |
-| taxonomy_15 | 102010428 |
+| Manufacturer | seeed studio |
+| Order code | 102010428 |
+| PCB envelope | 17.78 × 21.1016 mm |
+| Mounting evidence | no holes |
 
-<details>
-<summary>Full part metadata</summary>
+## Hardware sources
 
-```yaml
-bip_39_2_word_array:
-- recall
-- tourist
-bip_39_2_word_no_space: recalltourist
-bip_39_2_word_space: recall tourist
-bip_39_2_word_underscore: recall_tourist
-bip_39_3_word_array:
-- recall
-- tourist
-- various
-bip_39_3_word_no_space: recalltouristvarious
-bip_39_3_word_space: recall tourist various
-bip_39_3_word_underscore: recall_tourist_various
-bip_39_full_array:
-- recall
-- tourist
-- various
-- fat
-- forest
-- matrix
-- arrest
-- catalog
-- bone
-- turn
-- layer
-- over
-bip_39_full_no_space: recalltouristvariousfatforestmatrixarrestcatalogboneturnlayerover
-bip_39_full_space: recall tourist various fat forest matrix arrest catalog bone turn
-  layer over
-bip_39_full_underscore: recall_tourist_various_fat_forest_matrix_arrest_catalog_bone_turn_layer_over
-breakout_description: 17_8_mm_width_21_mm_height_14_pin
-breakout_pcb_height: 21
-breakout_pcb_width: 17.8
-directory: parts/electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-id: electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-id_no_class: electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-id_no_size: electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-id_no_type: electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-manufacturer: seeed_studio
-md5: b37cbfc629b5b31243191f195d59f94e
-md5_10: b37cbfc629
-md5_10_upper: B37CBFC629
-md5_5: b37cb
-md5_5_upper: B37CB
-md5_6: b37cbf
-md5_6_alpha: 704an
-md5_6_alpha_upper: 704AN
-md5_6_upper: B37CBF
-name: Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21 Mm Height 14
-  Pin Seeed Studio 102010428
-name_no_class: Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21 Mm
-  Height 14 Pin Seeed Studio 102010428
-name_no_size: Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21 Mm
-  Height 14 Pin Seeed Studio 102010428
-name_no_type: Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21 Mm
-  Height 14 Pin Seeed Studio 102010428
-name_proper: Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21 Mm Height
-  14 Pin Seeed Studio 102010428
-name_space: electronic breakout microcontroller rp2040 xiao 17 8 mm width 21 mm height
-  14 pin seeed studio 102010428
-name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 XIAO 17 8 MM WIDTH 21 MM HEIGHT
-  14 PIN SEEED STUDIO 102010428
-oobb_details: []
-oomlout_ai_roboclick_1:
-  action_name: step_0_jinja_template_label_oomp.svg
-  actions:
-  - command: text_jinja_template
-    convert_to_pdf: false
-    convert_to_png: false
-    dict_data:
-      breakout_description: 17_8_mm_width_21_mm_height_14_pin
-      breakout_pcb_height: 21
-      breakout_pcb_width: 17.8
-      directory: parts\electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-      manufacturer: seeed_studio
-      name: electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-      name_proper: Electronic Breakout Microcontroller Rp2040 Xiao 17 8 Mm Width 21
-        Mm Height 14 Pin Seeed Studio 102010428
-      name_space: electronic breakout microcontroller rp2040 xiao 17 8 mm width 21
-        mm height 14 pin seeed studio 102010428
-      name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 XIAO 17 8 MM WIDTH 21
-        MM HEIGHT 14 PIN SEEED STUDIO 102010428
-      oobb_details: []
-      part_number: '102010428'
-      taxonomy_1: electronic
-      taxonomy_10: ''
-      taxonomy_11: ''
-      taxonomy_12: ''
-      taxonomy_13: ''
-      taxonomy_14: seeed_studio
-      taxonomy_15: '102010428'
-      taxonomy_2: breakout
-      taxonomy_3: microcontroller
-      taxonomy_4: rp2040
-      taxonomy_5: xiao
-      taxonomy_6: 17_8_mm_width_21_mm_height_14_pin
-      taxonomy_7: ''
-      taxonomy_8: ''
-      taxonomy_9: ''
-      type_1: microcontroller
-      type_2: rp2040
-      type_3: xiao
-      url_chat: ''
-    dict_data_files: {}
-    dict_data_files_exists: {}
-    file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
-    search_and_replace: []
-  file_test: label_oomp.pdf
-  retries_until_complete: 0
-oomp_key: oomp_electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428
-part_number: '102010428'
-taxonomy_1: electronic
-taxonomy_10: ''
-taxonomy_11: ''
-taxonomy_12: ''
-taxonomy_13: ''
-taxonomy_14: seeed_studio
-taxonomy_14_capital: Seeed Studio
-taxonomy_14_first_letter: s
-taxonomy_14_first_letter_upper: S
-taxonomy_14_length_1: s
-taxonomy_14_length_2: se
-taxonomy_14_length_3: see
-taxonomy_14_length_4: seee
-taxonomy_14_length_5: seeed
-taxonomy_14_upper: SEEED_STUDIO
-taxonomy_14_upper_length_1: S
-taxonomy_14_upper_length_2: SE
-taxonomy_14_upper_length_3: SEE
-taxonomy_14_upper_length_4: SEEE
-taxonomy_14_upper_length_5: SEEED
-taxonomy_15: '102010428'
-taxonomy_15_capital: '102010428'
-taxonomy_15_first_letter: '1'
-taxonomy_15_first_letter_upper: '1'
-taxonomy_15_length_1: '1'
-taxonomy_15_length_2: '10'
-taxonomy_15_length_3: '102'
-taxonomy_15_length_4: '1020'
-taxonomy_15_length_5: '10201'
-taxonomy_15_upper: '102010428'
-taxonomy_15_upper_length_1: '1'
-taxonomy_15_upper_length_2: '10'
-taxonomy_15_upper_length_3: '102'
-taxonomy_15_upper_length_4: '1020'
-taxonomy_15_upper_length_5: '10201'
-taxonomy_1_capital: Electronic
-taxonomy_1_first_letter: e
-taxonomy_1_first_letter_upper: E
-taxonomy_1_length_1: e
-taxonomy_1_length_2: el
-taxonomy_1_length_3: ele
-taxonomy_1_length_4: elec
-taxonomy_1_length_5: elect
-taxonomy_1_upper: ELECTRONIC
-taxonomy_1_upper_length_1: E
-taxonomy_1_upper_length_2: EL
-taxonomy_1_upper_length_3: ELE
-taxonomy_1_upper_length_4: ELEC
-taxonomy_1_upper_length_5: ELECT
-taxonomy_2: breakout
-taxonomy_2_capital: Breakout
-taxonomy_2_first_letter: b
-taxonomy_2_first_letter_upper: B
-taxonomy_2_length_1: b
-taxonomy_2_length_2: br
-taxonomy_2_length_3: bre
-taxonomy_2_length_4: brea
-taxonomy_2_length_5: break
-taxonomy_2_upper: BREAKOUT
-taxonomy_2_upper_length_1: B
-taxonomy_2_upper_length_2: BR
-taxonomy_2_upper_length_3: BRE
-taxonomy_2_upper_length_4: BREA
-taxonomy_2_upper_length_5: BREAK
-taxonomy_3: microcontroller
-taxonomy_3_capital: Microcontroller
-taxonomy_3_first_letter: m
-taxonomy_3_first_letter_upper: M
-taxonomy_3_length_1: m
-taxonomy_3_length_2: mi
-taxonomy_3_length_3: mic
-taxonomy_3_length_4: micr
-taxonomy_3_length_5: micro
-taxonomy_3_upper: MICROCONTROLLER
-taxonomy_3_upper_length_1: M
-taxonomy_3_upper_length_2: MI
-taxonomy_3_upper_length_3: MIC
-taxonomy_3_upper_length_4: MICR
-taxonomy_3_upper_length_5: MICRO
-taxonomy_4: rp2040
-taxonomy_4_capital: Rp2040
-taxonomy_4_first_letter: r
-taxonomy_4_first_letter_upper: R
-taxonomy_4_length_1: r
-taxonomy_4_length_2: rp
-taxonomy_4_length_3: rp2
-taxonomy_4_length_4: rp20
-taxonomy_4_length_5: rp204
-taxonomy_4_upper: RP2040
-taxonomy_4_upper_length_1: R
-taxonomy_4_upper_length_2: RP
-taxonomy_4_upper_length_3: RP2
-taxonomy_4_upper_length_4: RP20
-taxonomy_4_upper_length_5: RP204
-taxonomy_5: xiao
-taxonomy_5_capital: Xiao
-taxonomy_5_first_letter: x
-taxonomy_5_first_letter_upper: X
-taxonomy_5_length_1: x
-taxonomy_5_length_2: xi
-taxonomy_5_length_3: xia
-taxonomy_5_length_4: xiao
-taxonomy_5_length_5: xiao
-taxonomy_5_upper: XIAO
-taxonomy_5_upper_length_1: X
-taxonomy_5_upper_length_2: XI
-taxonomy_5_upper_length_3: XIA
-taxonomy_5_upper_length_4: XIAO
-taxonomy_5_upper_length_5: XIAO
-taxonomy_6: 17_8_mm_width_21_mm_height_14_pin
-taxonomy_6_capital: 17.8 mm Width 21 mm Height 14 Pin
-taxonomy_6_first_letter: '1'
-taxonomy_6_first_letter_upper: '1'
-taxonomy_6_length_1: '1'
-taxonomy_6_length_2: '17'
-taxonomy_6_length_3: '17_'
-taxonomy_6_length_4: '17_8'
-taxonomy_6_length_5: '17_8_'
-taxonomy_6_upper: 17_8_MM_WIDTH_21_MM_HEIGHT_14_PIN
-taxonomy_6_upper_length_1: '1'
-taxonomy_6_upper_length_2: '17'
-taxonomy_6_upper_length_3: '17_'
-taxonomy_6_upper_length_4: '17_8'
-taxonomy_6_upper_length_5: '17_8_'
-taxonomy_7: ''
-taxonomy_8: ''
-taxonomy_9: ''
-type_1: microcontroller
-type_2: rp2040
-type_3: xiao
-url_chat: ''
-```
+[Open the native KiCad PCB](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/board/board.kicad_pcb) · [Source checksum and import record](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/board/source.json)
+
+The import record lists the layer repairs applied to this layout.
+
+| Source | Files |
+| --- | --- |
+| PCB layout · Seeed Studio XIAO RP2040 v1.22.brd | [Upstream](https://files.seeedstudio.com/wiki/XIAO-RP2040/res/XIAO_RP2040_v1.22_SCH%26PCB.zip) · [Archived file](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/mounting_evidence/cad-v1.22/Seeed%20Studio%20XIAO%20RP2040%20v1.22.brd) |
+| Hardware source · cad | [Upstream](https://files.seeedstudio.com/wiki/XIAO-RP2040/res/XIAO_RP2040_v1.3_SCH&PCB_20260304.zip) · [Archived file](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/reference/board.kicad_pcb) |
+| Product | [Upstream](https://wiki.seeedstudio.com/XIAO-RP2040/) |
+| Drawing | [Upstream](https://www.seeedstudio.com/blog/wp-content/uploads/2022/08/Seeed-Studio-XIAO-Series-Package-and-PCB-Design.pdf) · [Archived file](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/mounting_evidence/seeed_xiao_series.pdf) |
+| Hardware source · dxf | [Upstream](https://files.seeedstudio.com/wiki/XIAO-RP2040/res/XIAO-RP2040-DXF.zip) · [Archived file](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/mounting_evidence/xiao-rp2040-dxf.zip) |
+| Hardware source · cad archive v1 3 | [Upstream](https://files.seeedstudio.com/wiki/XIAO-RP2040/res/XIAO_RP2040_v1.3_SCH%26PCB_20260304.zip) · [Archived file](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/reference/design.zip) |
+
+[Revision evidence and research notes](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/mounting.yaml)
+
+## Local asset files
+
+<details><summary>31 files in this part</summary>
+
+Shared hardware files are indexed on the [researched board page](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/README.md#local-asset-files).
+
+- [legacy_navigation/](legacy_navigation/) · 1 files · Distinct files preserved from the former navigation copies
+- [presentation/](presentation/) · 10 files · Images and descriptions of this part
+
+Files at the top of this part folder
+
+[3dpr.png](3dpr.png) · [3dpr.scad](3dpr.scad) · [3dpr_long_side.scad](3dpr_long_side.scad) · [3dpr_long_side_presentation.png](3dpr_long_side_presentation.png) · [3dpr_presentation.png](3dpr_presentation.png) · [3dpr_short_sides.scad](3dpr_short_sides.scad) · [3dpr_short_sides_presentation.png](3dpr_short_sides_presentation.png) · [label_oomp.svg](label_oomp.svg) · [mounting_variants.json](mounting_variants.json) · [thing.yaml](thing.yaml) · [working.yaml](working.yaml) · [working_oobb.png](working_oobb.png) · [working_oobb.scad](working_oobb.scad) · [working_oobb.yaml](working_oobb.yaml) · [working_oobb_long_side.scad](working_oobb_long_side.scad) · [working_oobb_long_side_presentation.png](working_oobb_long_side_presentation.png) · [working_oobb_presentation.png](working_oobb_presentation.png) · [working_oobb_short_sides.scad](working_oobb_short_sides.scad) · [working_oobb_short_sides_presentation.png](working_oobb_short_sides_presentation.png) · [working_oobb_thing.yaml](working_oobb_thing.yaml)
 
 </details>
 
-## Parts
-
-[Open the canonical part folder](./) for the files available for this variant. Alternative model formats describe the same record; they are not extra components.
-
-## Assembly
-
-No assembly procedure is inferred from this catalogue record. Use any retained technical notes and the original manufacturer documentation for installation details.
+[Board catalogue](../../README.md) · [Part record](working.yaml) · [Hardware archive](../electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/source/)
 <!-- oomp-documentation:end -->
 
-<details>
-<summary>Existing technical notes</summary>
 
-<!-- oobb-presentation:start -->
-# Seeed Studio RP2040 XIAO
 
-AI-generated images and instructions. Errors possible.
+<!-- oobb-breakout-holder:start -->
+## OOBB holder
 
-![AI-generated CAD renders of Seeed Studio RP2040 XIAO mounting plates](presentation/images/standard-layouts.png)
-
-Mounting plates for the listed board. Board not shown.
-
-M6: Ø6.5 mm holes, Ø13 mm head/nut clearance, 15 mm pitch.
-
-## Parts
-
-One board and one plate. Choose a plate variant.
-
-| Part | Type | Specification | Qty | MD5 alpha |
-| --- | --- | --- | ---: | --- |
-| [Standard — Full wrap](3dpr.stl) | Printed | 59 × 58.98 × 3 mm | 1 | — |
-| [Standard — Two short sides](3dpr_short_sides.stl) | Printed | 29 × 58.98 × 3 mm | 1 | — |
-| [Standard — One long side](3dpr_long_side.stl) | Printed | 44 × 28.98 × 3 mm | 1 | — |
-| [Wire-holder — Full wrap](working_oobb.stl) | Printed | 59 × 58.98 × 3 mm | 1 | — |
-| [Wire-holder — Two short sides](working_oobb_short_sides.stl) | Printed | 44 × 58.98 × 3 mm | 1 | — |
-| [Wire-holder — One long side](working_oobb_long_side.stl) | Printed | 44 × 43.98 × 3 mm | 1 | — |
-| [Seeed Studio RP2040 XIAO](working.yaml) | Hardware | 17.8 × 21 mm | 1 | [704an](working.yaml) |
-
-## Wire-holder plates
-
-![AI-generated CAD renders of wire-holder plate layouts](presentation/images/wire-holder-layouts.png)
-
-## Installation
-
-Select a plate and download its STL. Board fixing hardware is not specified in this record.
-
-## Files
-
-[Catalogue record](working.yaml) · [Render sources](presentation/manifest.json)
-<!-- oobb-presentation:end -->
-
-</details>
+[OOBB holder status](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_xiao_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428) · The source has no usable mounting-hole pattern.
+<!-- oobb-breakout-holder:end -->

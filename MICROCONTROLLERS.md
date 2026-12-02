@@ -23,9 +23,9 @@ The exporter requires the existing shared `opsvg`/`svg_styles` environment and P
 - [Coverage and remaining evidence gaps](catalogue/microcontrollers/coverage.md): a row for every board, with links to its YAML and SVG.
 - [Manifest](catalogue/microcontrollers/manifest.json): canonical IDs, legacy ID aliases, relative artifact paths, contact/GPIO counts and geometry coverage.
 - [Complete JSON catalogue](catalogue/microcontrollers/catalogue.json): boards plus chip definitions for a web build to ingest directly.
-- `source_file/<id>/definition.yaml`: generated definition, retaining the human-editable Python as its authority here.
-- `source_file/<id>/reference/`: manufacturer CAD, drawings and schematics used by that definition, with source URLs and checksums.
-- `source_file/<id>/working_svg.svg`: a generated, accessible drawing with machine-readable physical-pad attributes.
+- `parts/<id>/source/definition.yaml`: generated definition, retaining the human-editable Python as its authority here.
+- `parts/<id>/source/reference/`: manufacturer CAD, drawings and schematics used by that definition, with source URLs and checksums.
+- `parts/<id>/source/working_svg.svg`: a generated, accessible drawing with machine-readable physical-pad attributes.
 
 Do not rerun `tools/materialize_board_research.py` after making manual family-file edits. It is the one-time import/research audit trail, not the normal build. The collector and CAD extraction tools are also research tools, not catalogue runtime dependencies. Additional research-only packages are `requests`, `beautifulsoup4`, `html5lib`, `sexpdata`, and `ezdxf` if DXFs are examined.
 
@@ -45,7 +45,7 @@ GPIO signal types, ADC capability and output capability are separate. Classic ES
 
 ## Default interface data
 
-Interface research updated **23 October 2026**. All **48** boards contain `interface_defaults_version: 1` and explicit `default_interfaces.uart`, `.i2c` and `.spi` entries. **45** boards have documented assignments; the three unresolved Tenstar S3/C6/H2 SuperMini carriers have `status: unverified` and null GPIOs. The [interface coverage table](catalogue/microcontrollers/interfaces.md) lists every board. The same fields are exported in each `source_file/<id>/definition.yaml` and in `catalogue/microcontrollers/catalogue.json`.
+Interface research updated **23 October 2026**. All **48** boards contain `interface_defaults_version: 1` and explicit `default_interfaces.uart`, `.i2c` and `.spi` entries. **45** boards have documented assignments; the three unresolved Tenstar S3/C6/H2 SuperMini carriers have `status: unverified` and null GPIOs. The [interface coverage table](catalogue/microcontrollers/interfaces.md) lists every board. The same fields are exported in each `parts/<id>/source/definition.yaml` and in `catalogue/microcontrollers/catalogue.json`.
 
 Defaults are scoped to pinned [Arduino-Pico source](https://github.com/earlephilhower/arduino-pico/tree/d087696645b98dce8a3df92c0afff40a3745d295/variants) or [Arduino-ESP32 source](https://github.com/espressif/arduino-esp32/tree/6b41cf6f6f272538ee91746f26c5068e2ca692e4/variants). They are not universal MicroPython, CircuitPython, ESP-IDF or Pico SDK defaults. No network access or Arduino installation is needed to load the catalogue. Each documented entry links through `source_ids` to commit-pinned URLs, local reference copies, SHA-256 hashes and a retrieval date. Board-selection evidence contains explicitly labelled excerpts; full snapshots and the one-time enrichment script are retained in `research/microcontrollers/interface_defaults/` and `tools/research_interface_defaults.py`. Do not rerun the research script over later edits; normal regeneration uses the exporter.
 

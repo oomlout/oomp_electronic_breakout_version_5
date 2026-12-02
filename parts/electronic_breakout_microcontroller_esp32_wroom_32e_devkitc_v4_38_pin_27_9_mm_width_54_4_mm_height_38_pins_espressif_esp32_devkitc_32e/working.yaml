@@ -334,7 +334,7 @@ mounting_research:
         \ by that manufacturer guide."
     mounting_holes: []
     record_sha256: ae890e7d91d187fa81bb9c7e745d0e648a82fe054f610a4fa0a3883b70b1e058
-    research_file: source_file/electronic_breakout_microcontroller_esp32_wroom_32e_devkitc_v4_38_pin_27_9_mm_width_54_4_mm_height_38_pins_espressif_esp32_devkitc_32e/mounting.yaml
+    research_file: parts/electronic_breakout_microcontroller_esp32_wroom_32e_devkitc_v4_38_pin_27_9_mm_width_54_4_mm_height_38_pins_espressif_esp32_devkitc_32e/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     -   bytes: 901070
@@ -689,7 +689,7 @@ oomlout_ai_roboclick_1:
                     \ V4 PCB layout are both linked by that manufacturer guide."
                 mounting_holes: []
                 record_sha256: ae890e7d91d187fa81bb9c7e745d0e648a82fe054f610a4fa0a3883b70b1e058
-                research_file: source_file/electronic_breakout_microcontroller_esp32_wroom_32e_devkitc_v4_38_pin_27_9_mm_width_54_4_mm_height_38_pins_espressif_esp32_devkitc_32e/mounting.yaml
+                research_file: parts/electronic_breakout_microcontroller_esp32_wroom_32e_devkitc_v4_38_pin_27_9_mm_width_54_4_mm_height_38_pins_espressif_esp32_devkitc_32e/source/mounting.yaml
                 reviewed_by: gpt-6-luna
                 sources:
                 -   bytes: 901070

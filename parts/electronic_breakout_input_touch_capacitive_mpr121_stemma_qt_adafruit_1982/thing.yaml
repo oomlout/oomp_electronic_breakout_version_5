@@ -204,7 +204,7 @@ mounting_research:
     x_mm: 13.97
     y_mm: -6.9215
   record_sha256: da025d9d7b0a2eba184e84bc3d66c93af02220d735999e91420ca2b2e9ac8c63
-  research_file: source_file/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/mounting.yaml
+  research_file: parts/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 103343
@@ -465,7 +465,7 @@ oomlout_ai_roboclick_1:
           x_mm: 13.97
           y_mm: -6.9215
         record_sha256: da025d9d7b0a2eba184e84bc3d66c93af02220d735999e91420ca2b2e9ac8c63
-        research_file: source_file/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/mounting.yaml
+        research_file: parts/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 103343
@@ -2824,7 +2824,7 @@ thing:
       x_mm: 13.97
       y_mm: -6.9215
     record_sha256: da025d9d7b0a2eba184e84bc3d66c93af02220d735999e91420ca2b2e9ac8c63
-    research_file: source_file/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/mounting.yaml
+    research_file: parts/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 103343
@@ -3090,7 +3090,7 @@ thing:
             x_mm: 13.97
             y_mm: -6.9215
           record_sha256: da025d9d7b0a2eba184e84bc3d66c93af02220d735999e91420ca2b2e9ac8c63
-          research_file: source_file/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/mounting.yaml
+          research_file: parts/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 103343

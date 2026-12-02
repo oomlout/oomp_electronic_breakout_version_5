@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_esp32_c6_xiao_esp32c6_17_8_mm_width_21_mm_height_14_pins_seeed_studio_xiao_esp32c6/source/reference/board.kicad_pcb",
+  "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/XIAO_ESP32_C6_v1.0_SCH&PCB_260114.zip",
+  "sha256": "44da2bb3ffb76ae0443ef384af0c338d7ac616c4bdfb2c58258ee7ad47c95027",
+  "format": "KiCad",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "44da2bb3ffb76ae0443ef384af0c338d7ac616c4bdfb2c58258ee7ad47c95027",
+  "graphics_moved_to_comments": 0,
+  "scope": "PCB layout only"
+}

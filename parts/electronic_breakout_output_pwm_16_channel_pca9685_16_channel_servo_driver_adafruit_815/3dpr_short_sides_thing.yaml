@@ -267,7 +267,7 @@ mounting_research:
     x_mm: 27.94
     y_mm: -9.525
   record_sha256: b43df1afc883fc42facef5c375afc98869916c30b3a865824e9945075cd998c6
-  research_file: source_file/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/mounting.yaml
+  research_file: parts/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 185629
@@ -649,7 +649,7 @@ oomlout_ai_roboclick_1:
           x_mm: 27.94
           y_mm: -9.525
         record_sha256: b43df1afc883fc42facef5c375afc98869916c30b3a865824e9945075cd998c6
-        research_file: source_file/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/mounting.yaml
+        research_file: parts/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 185629
@@ -3095,7 +3095,7 @@ thing:
       x_mm: 27.94
       y_mm: -9.525
     record_sha256: b43df1afc883fc42facef5c375afc98869916c30b3a865824e9945075cd998c6
-    research_file: source_file/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/mounting.yaml
+    research_file: parts/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 185629
@@ -3480,7 +3480,7 @@ thing:
             x_mm: 27.94
             y_mm: -9.525
           record_sha256: b43df1afc883fc42facef5c375afc98869916c30b3a865824e9945075cd998c6
-          research_file: source_file/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/mounting.yaml
+          research_file: parts/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 185629

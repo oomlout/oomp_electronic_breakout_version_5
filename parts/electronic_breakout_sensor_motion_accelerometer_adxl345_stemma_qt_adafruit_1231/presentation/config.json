@@ -3,7 +3,7 @@
   "sources": [
     {
       "label": "Mounting evidence",
-      "url": "../../source_file/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/mounting.yaml"
+      "url": "../../parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/source/mounting.yaml"
     },
     {
       "label": "SCAD",

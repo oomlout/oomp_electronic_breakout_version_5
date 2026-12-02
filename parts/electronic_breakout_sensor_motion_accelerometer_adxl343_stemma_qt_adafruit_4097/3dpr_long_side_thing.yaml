@@ -262,7 +262,7 @@ mounting_research:
     x_mm: 10.16
     y_mm: -6.35
   record_sha256: fcb1df9c9165971f67cef4edcd5fb6de4b8b7715e756aa516563d037ad7fe8fa
-  research_file: source_file/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/mounting.yaml
+  research_file: parts/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 269129
@@ -623,7 +623,7 @@ oomlout_ai_roboclick_1:
           x_mm: 10.16
           y_mm: -6.35
         record_sha256: fcb1df9c9165971f67cef4edcd5fb6de4b8b7715e756aa516563d037ad7fe8fa
-        research_file: source_file/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/mounting.yaml
+        research_file: parts/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 269129
@@ -2914,7 +2914,7 @@ thing:
       x_mm: 10.16
       y_mm: -6.35
     record_sha256: fcb1df9c9165971f67cef4edcd5fb6de4b8b7715e756aa516563d037ad7fe8fa
-    research_file: source_file/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/mounting.yaml
+    research_file: parts/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 269129
@@ -3279,7 +3279,7 @@ thing:
             x_mm: 10.16
             y_mm: -6.35
           record_sha256: fcb1df9c9165971f67cef4edcd5fb6de4b8b7715e756aa516563d037ad7fe8fa
-          research_file: source_file/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/mounting.yaml
+          research_file: parts/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 269129

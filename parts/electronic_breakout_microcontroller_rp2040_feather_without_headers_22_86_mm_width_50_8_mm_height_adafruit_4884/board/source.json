@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/source/mounting_evidence/pinned.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-Feather-RP2040-PCB/ea88166891ee0a1697a3899a5d55ab3722a2f125/Adafruit%20Feather%20RP2040.brd",
+  "sha256": "8ed4623de172bab6f33e27ac1675b28ac32fe68f8a6caf89c444167db343dda2",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "cc1ae9186c426329860627099dfec467eec623c3bf384720b08b88b4df3715d7",
+  "graphics_moved_to_comments": 24620,
+  "scope": "PCB layout only"
+}

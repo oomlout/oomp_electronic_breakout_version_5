@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/source/mounting_evidence/Adafruit_I2C_FRAM.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-FRAM-Breakout-PCB/f7d4afa22ddd562f52c557e2e8f003611515b4f4/Adafruit%20I2C%20FRAM.brd",
+  "sha256": "5b1f3d761b525adf69dad0457708bbc4a2f44c9484cddc3eb237a37bafeb067b",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "de57196f79583a4d5a54352f7d1ce25f024c75e66f3fbfb4965966b27a82d433",
+  "graphics_moved_to_comments": 8,
+  "scope": "PCB layout only"
+}

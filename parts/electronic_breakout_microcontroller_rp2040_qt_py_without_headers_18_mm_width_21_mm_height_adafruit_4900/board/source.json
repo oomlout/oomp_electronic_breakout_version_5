@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_adafruit_4900/source/reference/board.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-RP2040-PCB/619b543b7f2c7f0dbd7fd5cbe14f768b8b75cced/Adafruit%20QT%20Py%20RP2040.brd",
+  "sha256": "37043a6cc669c9ba29413a4c00e33724d1de67b6b3cc9f2759a8b3d5101437e2",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "7cad6024657fd08738caeb73e126bcdb3bb9aa0252acaded7f3739d05f202d8b",
+  "graphics_moved_to_comments": 5238,
+  "scope": "PCB layout only"
+}

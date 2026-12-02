@@ -6,7 +6,7 @@ facts may be transferred to another board.
 ## Adafruit ADXL345, product 1231, current STEMMA QT carrier
 
 Research record:
-`source_file/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/working.yaml`
+`parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/source/working.yaml`
 
 - Exact current CAD filename is `ADXL345 STEMMA QT.brd`. The hardware repository
   also includes old boards with similar filenames. Its README still describes
@@ -34,7 +34,7 @@ Research record:
 ## SparkFun BME280, SEN-15440, Qwiic carrier
 
 Research record:
-`source_file/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/working.yaml`
+`parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/source/working.yaml`
 
 - This is the Qwiic SEN-15440 carrier, not the earlier SEN-13676 board and not
   an Adafruit BME280. Exact CAD outline is **25.4 x 25.4 mm**.

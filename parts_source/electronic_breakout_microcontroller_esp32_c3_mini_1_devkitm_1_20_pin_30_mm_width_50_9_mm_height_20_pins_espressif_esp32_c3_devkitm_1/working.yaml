@@ -253,7 +253,7 @@ mounting_research:
     at the drawing's lower end.
   mounting_holes: []
   record_sha256: 523d2ce4f233648901666ebf87324766e13aa01e4cc6360ed4d6e7c9ec857a2c
-  research_file: source_file/electronic_breakout_microcontroller_esp32_c3_mini_1_devkitm_1_20_pin_30_mm_width_50_9_mm_height_20_pins_espressif_esp32_c3_devkitm_1/mounting.yaml
+  research_file: parts/electronic_breakout_microcontroller_esp32_c3_mini_1_devkitm_1_20_pin_30_mm_width_50_9_mm_height_20_pins_espressif_esp32_c3_devkitm_1/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 35855

@@ -262,7 +262,7 @@ mounting_research:
     x_mm: 10.16
     y_mm: -10.16
   record_sha256: 4a99e9a53aa4e312407537945be07d8c32f508cada187f166d399d5e42323815
-  research_file: source_file/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/mounting.yaml
+  research_file: parts/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 575824
@@ -634,7 +634,7 @@ oomlout_ai_roboclick_1:
           x_mm: 10.16
           y_mm: -10.16
         record_sha256: 4a99e9a53aa4e312407537945be07d8c32f508cada187f166d399d5e42323815
-        research_file: source_file/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/mounting.yaml
+        research_file: parts/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 575824
@@ -2953,7 +2953,7 @@ thing:
       x_mm: 10.16
       y_mm: -10.16
     record_sha256: 4a99e9a53aa4e312407537945be07d8c32f508cada187f166d399d5e42323815
-    research_file: source_file/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/mounting.yaml
+    research_file: parts/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 575824
@@ -3329,7 +3329,7 @@ thing:
             x_mm: 10.16
             y_mm: -10.16
           record_sha256: 4a99e9a53aa4e312407537945be07d8c32f508cada187f166d399d5e42323815
-          research_file: source_file/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/mounting.yaml
+          research_file: parts/electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 575824

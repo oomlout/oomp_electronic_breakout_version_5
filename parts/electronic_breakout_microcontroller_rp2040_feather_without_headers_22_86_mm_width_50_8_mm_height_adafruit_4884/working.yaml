@@ -421,7 +421,7 @@ mounting_research:
         x_mm: -8.89
         y_mm: 22.86
     record_sha256: 682a20915710a1f9d8ddd9fc83944ee25ddd222575f146fd2b8d31c6e4dd6b86
-    research_file: source_file/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/mounting.yaml
+    research_file: parts/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     -   bytes: 2402611
@@ -1086,7 +1086,7 @@ oomlout_ai_roboclick_1:
                     x_mm: -8.89
                     y_mm: 22.86
                 record_sha256: 682a20915710a1f9d8ddd9fc83944ee25ddd222575f146fd2b8d31c6e4dd6b86
-                research_file: source_file/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/mounting.yaml
+                research_file: parts/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/source/mounting.yaml
                 reviewed_by: gpt-6-luna
                 sources:
                 -   bytes: 2402611

@@ -1,0 +1,208 @@
+{
+  "electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/board_explorer.html",
+    "pcb_sha256": "e75b285fefa6d5598eafa155771f5674764fb269482d9f3071dd61d4bbf072cd",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_mpr121_pcb_adafruit_mpr121_q_qt_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085": {
+    "comparison": "Eagle XML, normalised line endings",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_adc_stemma_qt_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_adc_stemma_qt_current/board_explorer.html",
+    "pcb_sha256": "bdbfce2bca2b78ef24887f2fa0efb9d6b124c98c7596133bd8e6dd1a309705f2",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_adc_stemma_qt_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_adc_stemma_qt_current/data/kicad_file.kicad_sch"
+  },
+  "electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_tca9548_a_i2_c_multiplexer_pcb_adafruit_tca9548_a_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_tca9548_a_i2_c_multiplexer_pcb_adafruit_tca9548_a_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tca9548_a_i2_c_multiplexer_pcb_adafruit_tca9548_a_current/board_explorer.html",
+    "pcb_sha256": "30daff5274a01c51231acf7d136e7b2792a78b3eded8966ac974686c0959cb44",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_tca9548_a_i2_c_multiplexer_pcb_adafruit_tca9548_a_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_tca9548_a_i2_c_multiplexer_pcb_adafruit_tca9548_a_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_tca9548_a_i2_c_multiplexer_pcb_adafruit_tca9548_a_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_microcontroller_esp32_c3_fn4_qt_py_esp32_c3_17_8_mm_width_22_mm_height_14_pins_adafruit_5405": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/board_explorer.html",
+    "pcb_sha256": "629effaf43d2b46e0b0d41e3e65eecc33b8e5d75da1336589cde89e68426bbe9",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/board_explorer.html",
+    "pcb_sha256": "5b06b9c6291545a2c9da0993a642e513a75c5901e26836a2ee559077147abcca",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_esp32_s3_pcb_adafruit_esp32_s3_8_mb_no_psram_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_huzzah32_esp32_feather_pcb_adafruit_huzzah32_esp32_feather_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_huzzah32_esp32_feather_pcb_adafruit_huzzah32_esp32_feather_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_huzzah32_esp32_feather_pcb_adafruit_huzzah32_esp32_feather_current/board_explorer.html",
+    "pcb_sha256": "992bffd6f20cd5fb8087a5008e6154a038db17f7a3e3fe9dad4bcff48adc0200",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_huzzah32_esp32_feather_pcb_adafruit_huzzah32_esp32_feather_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_huzzah32_esp32_feather_pcb_adafruit_huzzah32_esp32_feather_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_huzzah32_esp32_feather_pcb_adafruit_huzzah32_esp32_feather_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_current/board_explorer.html",
+    "pcb_sha256": "8ed4623de172bab6f33e27ac1675b28ac32fe68f8a6caf89c444167db343dda2",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288": {
+    "comparison": "Eagle XML, normalised line endings",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/board_explorer.html",
+    "pcb_sha256": "e33679100b1a6a64c3360ce01fe8a3daa806951bc8a5e32529c87b9d51daee7c",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/data/kicad_file.kicad_sch"
+  },
+  "electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_adafruit_4900": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/board_explorer.html",
+    "pcb_sha256": "37043a6cc669c9ba29413a4c00e33724d1de67b6b3cc9f2759a8b3d5101437e2",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/board_explorer.html",
+    "pcb_sha256": "5e25817a1add376be8b04192b4367b8cf9d7516f3e32f964120ed369d9a16ec4",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_sensor_distance_time_of_flight_vl53l0x_stemma_qt_adafruit_3317": {
+    "comparison": "Eagle XML, normalised line endings",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_vl53_l0_x_to_f_distance_sensor_pcb_adafruit_vl530_x_stemma_qt_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_vl53_l0_x_to_f_distance_sensor_pcb_adafruit_vl530_x_stemma_qt_current/board_explorer.html",
+    "pcb_sha256": "5953c86428a7e8e0c8e5cadc6cf0de3d312d2fe9cfa3c05005c4e0170cdc69b9",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_vl53_l0_x_to_f_distance_sensor_pcb_adafruit_vl530_x_stemma_qt_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_vl53_l0_x_to_f_distance_sensor_pcb_adafruit_vl530_x_stemma_qt_current/data/kicad_file.kicad_sch"
+  },
+  "electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967": {
+    "comparison": "Eagle XML, normalised line endings",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_vl53_l1_x_pcb_adafruit_vl53_l1_x_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_vl53_l1_x_pcb_adafruit_vl53_l1_x_current/board_explorer.html",
+    "pcb_sha256": "592e231f3c91e05bf92ff5940062d8f59d4b8f6984e1db51e58a6d60c5faf6d4",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_vl53_l1_x_pcb_adafruit_vl53_l1_x_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_vl53_l1_x_pcb_adafruit_vl53_l1_x_current/data/kicad_file.kicad_sch"
+  },
+  "electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_stemma_qt_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_stemma_qt_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_stemma_qt_current/board_explorer.html",
+    "pcb_sha256": "2a114d101bf924a550649b8eadee45d16584debab93e88410f6f2ab86a05fb45",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_stemma_qt_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_stemma_qt_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_stemma_qt_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/board_explorer.html",
+    "pcb_sha256": "ff2209c94618f266f03a1f8fcde63c90703752aaea600e6d5fa7c5a4af365881",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_sensor_environmental_gas_temperature_humidity_pressure_bme688_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_19096": {
+    "comparison": "Eagle XML, normalised line endings",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/board_explorer.html",
+    "pcb_sha256": "8f5196a243ad6c590f0e4d54f57291dffc17bdd6212f98bc0b4fa26d7394da42",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/data/kicad_file.kicad_sch"
+  },
+  "electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht45_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht45_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht45_current/board_explorer.html",
+    "pcb_sha256": "eef8b6e16c1a6af780e679e4c011232093fe37cfa4250502ed3527b02008122c",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht45_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht45_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht45_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/board_explorer.html",
+    "pcb_sha256": "13342499697a0c343ba42317518516692e4da54080ea1e5118999048ab599675",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/board_explorer.html",
+    "pcb_sha256": "1dda7529faac26f3a075fa7c4ec9e705adc9aa0ae46119f785a8f67781a3fe7e",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_sensor_motion_accelerometer_lis3dh_stemma_qt_adafruit_2809": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_lis3_dh_breakout_pcb_lis3dh_breakout_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_lis3_dh_breakout_pcb_lis3dh_breakout_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lis3_dh_breakout_pcb_lis3dh_breakout_current/board_explorer.html",
+    "pcb_sha256": "03ae0f643a10cde2a20468fbc716cbca3c4fd3d74e87913ea638f4fb324686e3",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_lis3_dh_breakout_pcb_lis3dh_breakout_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_lis3_dh_breakout_pcb_lis3dh_breakout_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_lis3_dh_breakout_pcb_lis3dh_breakout_current/data/oomp_design/validation.json"
+  },
+  "electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397": {
+    "comparison": "Eagle XML, normalised line endings",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_spark_fun_qwiic_6_do_f_bmi270_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_spark_fun_qwiic_6_do_f_bmi270_current/board_explorer.html",
+    "pcb_sha256": "4d7569ad9558a76de209c9a853295248b66b5ec590fc141a0fe9db1bcd612912",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_spark_fun_qwiic_6_do_f_bmi270_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_bmi270_spark_fun_qwiic_6_do_f_bmi270_current/data/kicad_file.kicad_sch"
+  },
+  "electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857": {
+    "comparison": "Eagle XML, normalised line endings",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/board_explorer.html",
+    "pcb_sha256": "cb5e165424218a7223aaf036eec194ec1d27f2969a2d06520b417f170d81a13e",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/data/kicad_file.kicad_sch"
+  },
+  "electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188": {
+    "comparison": "Eagle XML, normalised line endings",
+    "conversion_report": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/data/oomp_design/conversion_report.json",
+    "explorer": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/board_explorer.html",
+    "hosted_explorer": "https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/board_explorer.html",
+    "pcb_sha256": "01c08bf96b77df0f2d026300c720540c41a7fdcb7ada94f49740bf9476c94a7d",
+    "project": "https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current",
+    "schematic": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/data/kicad_file.kicad_sch",
+    "validation": "https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_breakout_pcb_adafruit_ds3231_stemma_qt_current/data/oomp_design/validation.json"
+  }
+}

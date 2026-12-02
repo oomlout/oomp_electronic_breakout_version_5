@@ -17,6 +17,7 @@ def main(**kwargs):
     manifest = json.loads((ROOT / "catalogue/microcontrollers/manifest.json").read_text(encoding="utf-8"))
     folder = ROOT / "catalogue/microcontrollers/review"
     folder.mkdir(parents=True, exist_ok=True)
+    sheets = []
     sheet = None
     for index, board in enumerate(manifest["boards"]):
         if index % 6 == 0:
@@ -33,9 +34,13 @@ def main(**kwargs):
         sheet.paste(tile, (x, y))
         ImageDraw.Draw(sheet).text((x + 5, y - 20), str(index + 1) + ". " + board["name"], fill="#203b44")
         if index % 6 == 5 or index == len(manifest["boards"]) - 1:
-            path = folder / ("sheet_" + str(index // 6 + 1) + ".png")
+            group = manifest["boards"][index//6*6:index+1]
+            path = ROOT / "parts" / group[0]["id"] / "review" / f"sheet_{index//6+1}.png"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            sheets.append({"image": path.relative_to(ROOT).as_posix(), "boards": [b["id"] for b in group]})
             sheet.save(path)
             print(path.relative_to(ROOT))
+    (folder / "index.json").write_text(json.dumps(sheets, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

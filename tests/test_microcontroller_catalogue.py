@@ -131,7 +131,7 @@ class MicrocontrollerCatalogueTests(unittest.TestCase):
 
     def test_reference_files_are_local_and_match_checksums(self):
         for option in self.boards + get_chips():
-            folder = ROOT / "source_file" / catalogue.get_identifier(option=option)
+            folder = ROOT / "parts" / catalogue.get_identifier(option=option) / "source"
             for source in option["sources"]:
                 if source.get("local_file"):
                     path = (folder / source["local_file"]).resolve()
@@ -270,7 +270,7 @@ class MicrocontrollerCatalogueTests(unittest.TestCase):
             for legacy, target in manifest["legacy_id_aliases"].items():
                 self.assertTrue(legacy not in ids or legacy == target)
             for board in self.boards:
-                folder = Path(directory) / "source_file" / catalogue.get_identifier(option=board)
+                folder = Path(directory) / "parts" / catalogue.get_identifier(option=board) / "source"
                 self.assertEqual(yaml.safe_load((folder / "definition.yaml").read_text(encoding="utf-8")), board)
                 self.assertTrue((folder / "working_svg.svg").is_file())
 

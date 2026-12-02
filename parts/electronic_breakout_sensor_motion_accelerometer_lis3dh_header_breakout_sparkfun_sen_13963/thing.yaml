@@ -201,7 +201,7 @@ mounting_research:
     x_mm: 8.89
     y_mm: 0.0
   record_sha256: f5cf9a944fb8c31b9837666ad54639b696135292650e2cbf71c18c70391479fa
-  research_file: source_file/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/mounting.yaml
+  research_file: parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 68374
@@ -462,7 +462,7 @@ oomlout_ai_roboclick_1:
           x_mm: 8.89
           y_mm: 0.0
         record_sha256: f5cf9a944fb8c31b9837666ad54639b696135292650e2cbf71c18c70391479fa
-        research_file: source_file/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/mounting.yaml
+        research_file: parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 68374
@@ -2499,7 +2499,7 @@ thing:
       x_mm: 8.89
       y_mm: 0.0
     record_sha256: f5cf9a944fb8c31b9837666ad54639b696135292650e2cbf71c18c70391479fa
-    research_file: source_file/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/mounting.yaml
+    research_file: parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 68374
@@ -2763,7 +2763,7 @@ thing:
             x_mm: 8.89
             y_mm: 0.0
           record_sha256: f5cf9a944fb8c31b9837666ad54639b696135292650e2cbf71c18c70391479fa
-          research_file: source_file/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/mounting.yaml
+          research_file: parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 68374

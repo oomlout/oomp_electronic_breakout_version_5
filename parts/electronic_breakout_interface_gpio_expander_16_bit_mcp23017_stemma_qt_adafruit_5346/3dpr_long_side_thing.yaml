@@ -258,7 +258,7 @@ mounting_research:
     x_mm: 19.05
     y_mm: -6.35
   record_sha256: 37e602465a4f057b774032bc6dd62a11d1b1a560b8312e388078d566b77ab70d
-  research_file: source_file/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/mounting.yaml
+  research_file: parts/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 282694
@@ -615,7 +615,7 @@ oomlout_ai_roboclick_1:
           x_mm: 19.05
           y_mm: -6.35
         record_sha256: 37e602465a4f057b774032bc6dd62a11d1b1a560b8312e388078d566b77ab70d
-        research_file: source_file/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/mounting.yaml
+        research_file: parts/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 282694
@@ -2986,7 +2986,7 @@ thing:
       x_mm: 19.05
       y_mm: -6.35
     record_sha256: 37e602465a4f057b774032bc6dd62a11d1b1a560b8312e388078d566b77ab70d
-    research_file: source_file/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/mounting.yaml
+    research_file: parts/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 282694
@@ -3346,7 +3346,7 @@ thing:
             x_mm: 19.05
             y_mm: -6.35
           record_sha256: 37e602465a4f057b774032bc6dd62a11d1b1a560b8312e388078d566b77ab70d
-          research_file: source_file/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/mounting.yaml
+          research_file: parts/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 282694

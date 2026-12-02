@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/source/mounting_evidence/Adafruit VL53L1X.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-VL53L1X-PCB/e2a85759d3b85907b3c2422f3c140d6bb45390d7/Adafruit%20VL53L1X.brd",
+  "sha256": "592e231f3c91e05bf92ff5940062d8f59d4b8f6984e1db51e58a6d60c5faf6d4",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "5b129d210532987f3504b7a970c25b56525d5b1401e98f5d2513baedd48033ea",
+  "graphics_moved_to_comments": 16,
+  "scope": "PCB layout only"
+}

@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_stemma_qt_adafruit_2809/source/mounting_evidence/Adafruit LIS3DH.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-LIS3DH-Breakout-PCB/f5f3e1b33fec19a56b2c14c69bb1b97c1c4f2861/Adafruit%20LIS3DH.brd",
+  "sha256": "03ae0f643a10cde2a20468fbc716cbca3c4fd3d74e87913ea638f4fb324686e3",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "514ca855be920835a7b2291d6723b1f02a8e07437077c023f013ca8901e35779",
+  "graphics_moved_to_comments": 10,
+  "scope": "PCB layout only"
+}

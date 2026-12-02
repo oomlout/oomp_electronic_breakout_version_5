@@ -3,7 +3,7 @@ import oobb
 import yaml
 import os
 import scad_help
-from mounting_variants import FAMILIES, details_for, write_manifests, export_stls
+from mounting_variants import FAMILIES, details_for, write_manifests
 
 def main(**kwargs):
     make_scad(**kwargs)
@@ -20,19 +20,16 @@ def make_scad(**kwargs):
         kwargs["oomp_mode"] = oomp_mode
         kwargs["oomp_run"] = build_variables["oomp_run"]
     parts = get_parts(kwargs, oomp_mode)
-    if kwargs.get('export_stl'):
-        kwargs['save_type'] = 'none'
-        for part in parts:
-            part['kwargs']['save_type'] = 'none'
-    
+    kwargs["save_type"] = "none"
+    for part in parts:
+        part["kwargs"]["save_type"] = "none"
+
     kwargs["parts"] = parts
 
     scad_help.make_parts(**kwargs)
     built = [p for p in parts if kwargs['filter'] in p['oobb_name'] or
              kwargs['filter'] in p['kwargs'].get('extra', '')]
     directory = kwargs.get('parts_directory', 'parts')
-    if kwargs.get('export_stl'):
-        export_stls(built, directory, kwargs.get('openscad_exe'))
     write_manifests(built, directory)
 
     if kwargs["navigation"]:

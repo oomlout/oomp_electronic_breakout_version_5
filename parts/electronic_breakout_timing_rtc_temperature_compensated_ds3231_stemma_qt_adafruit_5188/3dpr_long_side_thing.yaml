@@ -204,7 +204,7 @@ mounting_research:
     x_mm: 10.16
     y_mm: 6.35
   record_sha256: 451f68b691e1e90381071680a6cb4554877ea5507f6b1662bb8cab2777aa9f80
-  research_file: source_file/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/mounting.yaml
+  research_file: parts/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 260613
@@ -479,7 +479,7 @@ oomlout_ai_roboclick_1:
           x_mm: 10.16
           y_mm: 6.35
         record_sha256: 451f68b691e1e90381071680a6cb4554877ea5507f6b1662bb8cab2777aa9f80
-        research_file: source_file/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/mounting.yaml
+        research_file: parts/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 260613
@@ -1909,7 +1909,7 @@ thing:
       x_mm: 10.16
       y_mm: 6.35
     record_sha256: 451f68b691e1e90381071680a6cb4554877ea5507f6b1662bb8cab2777aa9f80
-    research_file: source_file/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/mounting.yaml
+    research_file: parts/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 260613
@@ -2187,7 +2187,7 @@ thing:
             x_mm: 10.16
             y_mm: 6.35
           record_sha256: 451f68b691e1e90381071680a6cb4554877ea5507f6b1662bb8cab2777aa9f80
-          research_file: source_file/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/mounting.yaml
+          research_file: parts/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 260613

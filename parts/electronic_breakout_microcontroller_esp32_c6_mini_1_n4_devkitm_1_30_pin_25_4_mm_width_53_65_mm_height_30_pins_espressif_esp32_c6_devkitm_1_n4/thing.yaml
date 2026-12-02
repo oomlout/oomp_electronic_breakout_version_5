@@ -320,7 +320,7 @@ mounting_research:
     dimensions drawing is the matching DevKitM-1 carrier outline.
   mounting_holes: []
   record_sha256: a97c987a7d11788363392887d56e9d7afc8ebf7c9381e88a2cc4a6e9fbf9d9e1
-  research_file: source_file/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/mounting.yaml
+  research_file: parts/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 1082002
@@ -655,7 +655,7 @@ oomlout_ai_roboclick_1:
           the archived dimensions drawing is the matching DevKitM-1 carrier outline.
         mounting_holes: []
         record_sha256: a97c987a7d11788363392887d56e9d7afc8ebf7c9381e88a2cc4a6e9fbf9d9e1
-        research_file: source_file/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/mounting.yaml
+        research_file: parts/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 1082002
@@ -3778,7 +3778,7 @@ thing:
       dimensions drawing is the matching DevKitM-1 carrier outline.
     mounting_holes: []
     record_sha256: a97c987a7d11788363392887d56e9d7afc8ebf7c9381e88a2cc4a6e9fbf9d9e1
-    research_file: source_file/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/mounting.yaml
+    research_file: parts/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 1082002
@@ -4115,7 +4115,7 @@ thing:
             carrier outline.
           mounting_holes: []
           record_sha256: a97c987a7d11788363392887d56e9d7afc8ebf7c9381e88a2cc4a6e9fbf9d9e1
-          research_file: source_file/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/mounting.yaml
+          research_file: parts/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 1082002

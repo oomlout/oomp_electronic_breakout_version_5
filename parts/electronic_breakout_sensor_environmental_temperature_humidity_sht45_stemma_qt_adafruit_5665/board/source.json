@@ -1,0 +1,11 @@
+{
+  "source": "parts/electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665/source/mounting_evidence/Adafruit_SHT45.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-SHT40-PCB/40fe2b3aca1aaa3b2185d3d138e77d5b043a56e1/Adafruit%20SHT45.brd",
+  "sha256": "eef8b6e16c1a6af780e679e4c011232093fe37cfa4250502ed3527b02008122c",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "daa3048864784e4c5694e19cc87eda396077686e630ff4e67fdfd5ce1ee189ce",
+  "graphics_moved_to_comments": 16,
+  "restored_restrict_rectangles": 2,
+  "scope": "PCB layout only"
+}

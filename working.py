@@ -9,7 +9,7 @@ def main(**kwargs):
     #run_oomp = False
     kwargs["run_oomp"] = run_oomp
 
-    run_scad = kwargs.get("run_scad", True)
+    run_scad = kwargs.get("run_scad", kwargs.get("mounting_only", False))
     #run_scad = False
     kwargs["run_scad"] = run_scad
 
@@ -31,7 +31,7 @@ def run(**kwargs):
     pop_values = ["run_oomp_populate", "run_oomp", "run_scad", "run_action", "generate_stl", "run_svg"]
     for key in pop_values:
         kwargs_2.pop(key, None)
-    if kwargs.get('run_scad'):
+    if kwargs.get('run_scad') or kwargs.get('run_documentation', True):
         kwargs_2['wait_for_parts'] = True
 
 
@@ -45,8 +45,6 @@ def run(**kwargs):
 
     if kwargs.get("run_scad", False):        
         kwargs2 = copy.deepcopy(kwargs_2)
-        if kwargs.get("generate_stl", False):
-            kwargs2['export_stl'] = True
         import working_scad
         working_scad.main(**kwargs2)
 
@@ -73,9 +71,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Populate records, build parts and generate CAD.')
     parser.add_argument('--part', action='append', dest='part_ids', help='Exact part ID; repeat for several boards')
     parser.add_argument('--mounting-only', action='store_true', help='Build defined mounting patterns; skip other CAD and actions')
-    parser.add_argument('--stl', action='store_true', help='Export and validate STLs synchronously')
+    parser.add_argument('--holders', action='store_true', help='Also generate parametric holder SCAD')
     parser.add_argument('--no-actions', action='store_true')
     args = parser.parse_args()
     main(part_ids=args.part_ids, mounting_only=args.mounting_only,
-         generate_stl=args.stl, run_action=not (args.no_actions or args.mounting_only),
+         run_scad=args.holders or args.mounting_only, run_action=not (args.no_actions or args.mounting_only),
          navigation=not (args.part_ids or args.mounting_only))

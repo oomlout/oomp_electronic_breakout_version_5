@@ -14,6 +14,11 @@ import re
 import shutil
 import sys
 
+if __package__:
+    from .board_research_paths import capture_path
+else:
+    from board_research_paths import capture_path
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 RESEARCH = ROOT / "research/microcontrollers/interface_defaults"
@@ -89,10 +94,10 @@ def enrich(board):
     sources = []
 
     def evidence(filename, upstream, source_id, scope):
-        path = RESEARCH / filename
+        path = capture_path(root=ROOT, relative="interface_defaults/" + filename)
         relative = "reference/interface_defaults/" + filename
         identifier = "_".join(board["taxonomy_" + str(n)] for n in range(1, 16) if board["taxonomy_" + str(n)])
-        target = ROOT / "source_file" / identifier / relative
+        target = ROOT / "parts" / identifier / "source" / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         content = path.read_text()
         extra = {}
@@ -103,7 +108,7 @@ def enrich(board):
             content = "\n".join(line for line in lines if any(line.startswith(p + ".name=") or line.startswith(p + ".build.variant=") for p in prefixes)) + "\n"
             target.write_text(content, encoding="utf-8")
             extra = {"content_scope": "excerpt_of_board_names_and_variant_selections", "source_document_sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
-        else:
+        elif path.resolve() != target.resolve():
             shutil.copy2(path, target)
         board["sources"].append({
             "id": source_id, "url": f"https://raw.githubusercontent.com/{index['repo']}/{index['revision']}/{upstream}",

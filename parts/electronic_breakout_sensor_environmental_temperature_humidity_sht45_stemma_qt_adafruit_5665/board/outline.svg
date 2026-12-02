@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" role="img"><title>Adafruit SHT45, STEMMA QT nominal envelope</title>
+<rect width="520" height="320" fill="#f3f4f0"/>
+<rect x="102.857" y="40" width="314.286" height="220" fill="#24584d"/>
+<path d="M 130.286 71.4286 h 8 M 134.286 67.4286 v 8" stroke="#f4e9bc" stroke-width="1.4"/>
+<path d="M 381.714 71.4286 h 8 M 385.714 67.4286 v 8" stroke="#f4e9bc" stroke-width="1.4"/>
+<path d="M 130.286 228.571 h 8 M 134.286 224.571 v 8" stroke="#f4e9bc" stroke-width="1.4"/>
+<path d="M 381.714 228.571 h 8 M 385.714 224.571 v 8" stroke="#f4e9bc" stroke-width="1.4"/>
+<text x="260" y="300" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#243f36">25.4 × 17.78 mm · top view</text></svg>

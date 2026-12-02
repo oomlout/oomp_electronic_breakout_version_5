@@ -204,7 +204,7 @@ mounting_research:
     x_mm: -10.16
     y_mm: 12.7
   record_sha256: 2a1e9e4c6d120ed61f0435f95de63cc88f13a6700c6f1b84b64b195ce31a5b79
-  research_file: source_file/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/mounting.yaml
+  research_file: parts/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 424298
@@ -480,7 +480,7 @@ oomlout_ai_roboclick_1:
           x_mm: -10.16
           y_mm: 12.7
         record_sha256: 2a1e9e4c6d120ed61f0435f95de63cc88f13a6700c6f1b84b64b195ce31a5b79
-        research_file: source_file/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/mounting.yaml
+        research_file: parts/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 424298
@@ -2031,7 +2031,7 @@ thing:
       x_mm: -10.16
       y_mm: 12.7
     record_sha256: 2a1e9e4c6d120ed61f0435f95de63cc88f13a6700c6f1b84b64b195ce31a5b79
-    research_file: source_file/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/mounting.yaml
+    research_file: parts/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 424298
@@ -2309,7 +2309,7 @@ thing:
             x_mm: -10.16
             y_mm: 12.7
           record_sha256: 2a1e9e4c6d120ed61f0435f95de63cc88f13a6700c6f1b84b64b195ce31a5b79
-          research_file: source_file/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/mounting.yaml
+          research_file: parts/electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 424298

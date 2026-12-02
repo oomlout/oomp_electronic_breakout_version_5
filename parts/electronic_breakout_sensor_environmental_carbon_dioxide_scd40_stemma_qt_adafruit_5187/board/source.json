@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187/source/mounting_evidence/Adafruit_SCD-41.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-SCD-4x-PCB/c83995482b4c830a835caef158e6196a507025b3/Adafruit%20SCD-41.brd",
+  "sha256": "ff2209c94618f266f03a1f8fcde63c90703752aaea600e6d5fa7c5a4af365881",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "58d9bd4375c7656d2d7851dd705f6f47b7fd1494d6c090ed6897e2462147a4da",
+  "graphics_moved_to_comments": 16,
+  "scope": "PCB layout only"
+}

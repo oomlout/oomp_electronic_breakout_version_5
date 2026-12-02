@@ -255,7 +255,7 @@ mounting_research:
     x_mm: 10.16
     y_mm: 15.24
   record_sha256: 37200e8f9047d4caaa882195cdc964d1c9cdb5b651e5a7bf1ac4921013365d37
-  research_file: source_file/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/mounting.yaml
+  research_file: parts/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 366046
@@ -610,7 +610,7 @@ oomlout_ai_roboclick_1:
           x_mm: 10.16
           y_mm: 15.24
         record_sha256: 37200e8f9047d4caaa882195cdc964d1c9cdb5b651e5a7bf1ac4921013365d37
-        research_file: source_file/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/mounting.yaml
+        research_file: parts/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 366046
@@ -3859,7 +3859,7 @@ thing:
       x_mm: 10.16
       y_mm: 15.24
     record_sha256: 37200e8f9047d4caaa882195cdc964d1c9cdb5b651e5a7bf1ac4921013365d37
-    research_file: source_file/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/mounting.yaml
+    research_file: parts/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 366046
@@ -4219,7 +4219,7 @@ thing:
             x_mm: 10.16
             y_mm: 15.24
           record_sha256: 37200e8f9047d4caaa882195cdc964d1c9cdb5b651e5a7bf1ac4921013365d37
-          research_file: source_file/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/mounting.yaml
+          research_file: parts/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 366046

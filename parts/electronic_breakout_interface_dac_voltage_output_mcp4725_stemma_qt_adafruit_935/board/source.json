@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935/source/mounting_evidence/Adafruit_MCP4725_QT.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MCP4725-PCB/0c89d205fcd7d0a1269a4f57c5cdfa0ce09e54dd/Adafruit%20MCP4725%20QT.brd",
+  "sha256": "01a40afc7aa2036c314f13f97608803270cc6a1aa06d7f1975aa6fd632bf4205",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "e5da7f98640641f8a24e3b8071fc30cf6d00611f10161ef3469dcf6257de0b86",
+  "graphics_moved_to_comments": 18,
+  "scope": "PCB layout only"
+}

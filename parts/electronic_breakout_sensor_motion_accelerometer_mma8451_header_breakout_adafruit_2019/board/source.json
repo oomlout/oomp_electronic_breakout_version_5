@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019/source/mounting_evidence/Adafruit MMA8451.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MMA8451-Breakout-PCB/f9fa425744bf6c85d7ff0a4c80fd36311a0da974/Adafruit%20MMA8451.brd",
+  "sha256": "83e363f22dca040fac9b27b0c7bdf0a6fbe297e233fe1c068ba72afb56cbe703",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "b3c723d98889e3e9b362039c7aa361f7e905d98f6056a84718500bf293166971",
+  "graphics_moved_to_comments": 18,
+  "scope": "PCB layout only"
+}

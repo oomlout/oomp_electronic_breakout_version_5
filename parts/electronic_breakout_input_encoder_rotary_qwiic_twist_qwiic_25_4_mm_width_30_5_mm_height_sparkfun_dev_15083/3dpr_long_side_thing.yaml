@@ -259,7 +259,7 @@ mounting_research:
     x_mm: 10.16
     y_mm: 12.7
   record_sha256: dc195b9d1e0425625ae5b45c4b34383c3c5d22ef2c47459dfabbe2c820147505
-  research_file: source_file/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/mounting.yaml
+  research_file: parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 333290
@@ -623,7 +623,7 @@ oomlout_ai_roboclick_1:
           x_mm: 10.16
           y_mm: 12.7
         record_sha256: dc195b9d1e0425625ae5b45c4b34383c3c5d22ef2c47459dfabbe2c820147505
-        research_file: source_file/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/mounting.yaml
+        research_file: parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 333290
@@ -3004,7 +3004,7 @@ thing:
       x_mm: 10.16
       y_mm: 12.7
     record_sha256: dc195b9d1e0425625ae5b45c4b34383c3c5d22ef2c47459dfabbe2c820147505
-    research_file: source_file/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/mounting.yaml
+    research_file: parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 333290
@@ -3372,7 +3372,7 @@ thing:
             x_mm: 10.16
             y_mm: 12.7
           record_sha256: dc195b9d1e0425625ae5b45c4b34383c3c5d22ef2c47459dfabbe2c820147505
-          research_file: source_file/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/mounting.yaml
+          research_file: parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 333290

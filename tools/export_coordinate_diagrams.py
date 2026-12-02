@@ -9,7 +9,7 @@ import argparse
 import contextlib
 import json
 from pathlib import Path
-import shutil
+import os
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,17 +43,17 @@ def export(part_ids=None, *, stylesheet="coordinate", pdf=True, output=None):
     output.mkdir(parents=True, exist_ok=True)
     by_id = {drawing["id"]: drawing for drawing in drawings}
     manifest = []
-    for index, part_id in enumerate(selected, 1):
+    for part_id in selected:
         drawing = by_id[part_id]
-        slug = f"{index:02d}_" + drawing.get("manufacturer", "board") + "_" + drawing.get("part_number", "reference")
         files = {}
         for kind, source in drawing["drawing_files"].items():
-            destination = output / (slug + "." + kind)
-            shutil.copyfile(ROOT / source, destination)
-            files[kind] = destination.name
+            path = (ROOT / source).resolve()
+            if not path.is_relative_to(ROOT / "parts" / part_id):
+                raise ValueError(f"Drawing outside owning part: {path}")
+            files[kind] = os.path.relpath(path, output).replace(os.sep, "/")
         manifest.append(dict(id=part_id, name=drawing.get("name_readable"), files=files,
                              scale=drawing["coordinate_drawing"]["scale"], stylesheet=stylesheet))
-    if pdf:
+    if pdf and len(manifest) > 1:
         from pypdf import PdfReader, PdfWriter
         writer = PdfWriter()
         for entry in manifest:
@@ -65,7 +65,11 @@ def export(part_ids=None, *, stylesheet="coordinate", pdf=True, output=None):
                 raise ValueError("PDF export is not A4")
             writer.append(reader)
         writer.add_metadata({"/Title": "OOMLOUT - coordinate drawing demos", "/Author": "OOMLOUT"})
-        with (output / "coordinate_demos.pdf").open("wb") as stream:
+        bundle = ROOT / "parts" / manifest[0]["id"] / "review/coordinate_demos.pdf"
+        bundle.parent.mkdir(parents=True, exist_ok=True)
+        for entry in manifest:
+            entry["combined_pdf"] = os.path.relpath(bundle, output).replace(os.sep, "/")
+        with bundle.open("wb") as stream:
             writer.write(stream)
     (output / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     return manifest

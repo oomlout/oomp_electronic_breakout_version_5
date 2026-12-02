@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085/source/mounting_evidence/Adafruit ADS1115 ADC STEMMA QT.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/ADS1X15-Breakout-Board-PCBs/ceecefb983878a3df33a4dc5e04968b0f2cd6f03/Adafruit%20ADS1115%20ADC%20STEMMA%20QT.brd",
+  "sha256": "bdbfce2bca2b78ef24887f2fa0efb9d6b124c98c7596133bd8e6dd1a309705f2",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "2e69217462ecbceabd47313b41f6cc3e696f48486e8017118aa5830c96903408",
+  "graphics_moved_to_comments": 16,
+  "scope": "PCB layout only"
+}

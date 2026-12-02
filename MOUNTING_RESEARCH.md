@@ -36,20 +36,20 @@ an existing conversation is not in that conversation's initial role list.
    stale_promotion/awaiting_generation work before pending boards. `queue --status all --limit 200`
    shows all states. needs_review and blocked require deliberate reassignment.
 2. Run `python tools/mounting_research.py seed ID`. Read that board's
-   `mounting_context.json` and existing `source_file/ID/working.yaml` if present.
+   `mounting_context.json` and existing `parts/ID/source/working.yaml` if present.
    Do not overwrite the existing research. New work goes in `mounting.yaml`.
 3. Establish the exact carrier/product/revision using official product pages,
    manufacturer-linked hardware repositories and CAD filenames. Browse those
    sources; do not trust a search snippet or another board's name. Prefer a
    commit-pinned CAD URL. Reuse archived raw files after checking their identity.
-   Save new evidence below `source_file/ID/mounting_evidence/` with its URL and
+   Save new evidence below `parts/ID/source/mounting_evidence/` with its URL and
    actual acquisition date in notes. Use requests with a timeout for permitted
    public downloads; never bypass a browser denial. A successful HTTP response
    alone is not evidence: verify actual XML/PDF/page content and exact revision.
 4. Register each existing/downloaded file, including identity evidence:
 
-   **`--file` is relative to `source_file/ID/`, not to the repository.** For
-   `source_file/ID/reference/board.brd`, pass `reference/board.brd`.
+   **`--file` is relative to `parts/ID/source/`, not to the repository.** For
+   `parts/ID/source/reference/board.brd`, pass `reference/board.brd`.
 
    ```powershell
    python tools/mounting_research.py register ID --file reference/board.brd --url 'https://raw.githubusercontent.com/MAKER/REPO/COMMIT/board.brd' --source-id cad --kind manufacturer_cad --locator 'Exact filename, revision, layer 20 and named mounting features'
@@ -61,8 +61,8 @@ an existing conversation is not in that conversation's initial role list.
 5. For XML EAGLE, run:
 
    ```powershell
-   python tools/mounting_research.py inspect-eagle source_file/ID/reference/board.brd
-   python tools/mounting_research.py inspect-eagle source_file/ID/reference/board.brd --all-drills
+   python tools/mounting_research.py inspect-eagle parts/ID/source/reference/board.brd
+   python tools/mounting_research.py inspect-eagle parts/ID/source/reference/board.brd --all-drills
    python tools/mounting_research.py eagle ID --source-id cad --holes 'H1:hole:1,H2:hole:1' --quarter-turn 0
    ```
 

@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_esp32_c3_xiao_esp32c3_17_8_mm_width_21_mm_height_14_pins_seeed_studio_xiao_esp32c3/source/reference/board.kicad_pcb",
+  "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip",
+  "sha256": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db",
+  "format": "KiCad",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db",
+  "graphics_moved_to_comments": 0,
+  "scope": "PCB layout only"
+}

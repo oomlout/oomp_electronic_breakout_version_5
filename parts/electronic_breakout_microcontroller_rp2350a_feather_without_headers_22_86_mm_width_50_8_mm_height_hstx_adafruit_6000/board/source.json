@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/source/mounting_evidence/Adafruit_Feather_RP2350.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-Feather-RP2350-PCB/d7bc5cb6c16f071e01ae1cf790ee2142d376ee41/Adafruit%20Feather%20RP2350.brd",
+  "sha256": "5e25817a1add376be8b04192b4367b8cf9d7516f3e32f964120ed369d9a16ec4",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "57099f57ebd6e7a25c9f756a1eb46c9a0c9ee6d44e0721faa8f6943065ee6546",
+  "graphics_moved_to_comments": 58,
+  "scope": "PCB layout only"
+}

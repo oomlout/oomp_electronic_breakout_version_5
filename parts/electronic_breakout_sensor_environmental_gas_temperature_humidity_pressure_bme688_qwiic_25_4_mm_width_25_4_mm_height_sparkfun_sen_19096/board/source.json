@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_environmental_gas_temperature_humidity_pressure_bme688_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_19096/source/mounting_evidence/Qwiic_BME688.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/Qwiic_Environmental_Sensor_BME688/5edfc65e8dcb8d7a70e3810bbef42226bbbdb9cc/Hardware/Qwiic_BME688.brd",
+  "sha256": "8f5196a243ad6c590f0e4d54f57291dffc17bdd6212f98bc0b4fa26d7394da42",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "6a94271ebefc0875127e69b9db5d9c1af5a21e490d59950067ee2a232ec6e17e",
+  "graphics_moved_to_comments": 29,
+  "scope": "PCB layout only"
+}

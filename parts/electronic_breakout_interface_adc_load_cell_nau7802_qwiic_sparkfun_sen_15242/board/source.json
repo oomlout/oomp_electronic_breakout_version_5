@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/source/mounting_evidence/Qwiic_Scale.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/Qwiic_Scale/ab136d756a781f9ff104c225318d1604af385aac/Hardware/Qwiic_Scale.brd",
+  "sha256": "5d42c75b75fe770cdee436ae9db418a850a37b304bc65e12195ecabf3f494533",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "fe5afaf43fc61b494efed9338124b634606bade005ae478e3583ea021c3aacea",
+  "graphics_moved_to_comments": 25,
+  "scope": "PCB layout only"
+}

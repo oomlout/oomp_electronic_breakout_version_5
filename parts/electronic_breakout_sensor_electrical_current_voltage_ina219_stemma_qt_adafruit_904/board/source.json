@@ -1,0 +1,11 @@
+{
+  "source": "parts/electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904/source/mounting_evidence/Adafruit INA219 STEMMA QT.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-INA219-Current-Sensor-PCB/79101aee6a906cb73e03a1a171339960f7350576/Adafruit%20INA219%20STEMMA%20QT.brd",
+  "sha256": "2a114d101bf924a550649b8eadee45d16584debab93e88410f6f2ab86a05fb45",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "e0cb9504a73fcd7111f6009a763d879727bcf6ed80b8fe2881510778c35db113",
+  "graphics_moved_to_comments": 16,
+  "restored_restrict_rectangles": 1,
+  "scope": "PCB layout only"
+}

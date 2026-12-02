@@ -10,7 +10,7 @@ conversation context. Use it with [RESEARCH_SCHEMA.md](RESEARCH_SCHEMA.md) and
 Create a useful, auditable research folder for every **existing I2C peripheral**:
 
 ```text
-source_file/<EXACT_PART_ID>/
+parts/<EXACT_PART_ID>/source/
   working.yaml                      collected facts and evidence manifest
   website.html                      exact HTTP copy of the default website
   website.txt                       searchable extracted text
@@ -34,7 +34,7 @@ Two reviewed pilots are already finished. Do not redo completed pilots just to
 make them resemble a new board. All remaining work is one board per iteration.
 
 The authoritative catalogue remains the populate Python. This research pass
-writes `source_file/<id>/working.yaml`, not `definition.yaml`, `parts_source` or
+writes `parts/<id>/source/working.yaml`, not `definition.yaml`, `parts_source` or
 `parts`. It does not regenerate the catalogue or change IDs. Keep the existing
 taxonomy values even when the new research resolves previously unknown size.
 The user requires manufacturer at slot 14 and part number at slot 15.
@@ -197,7 +197,7 @@ Inspect element/package names and choose **actual external connector
 references**. Then use the generic extractor:
 
 ```powershell
-python tools/i2c_eagle.py source_file/EXACT_PART_ID/reference/carrier.brd --connectors JP1,JP2,CONN3,CONN4 --connector-kinds JP1=header,JP2=header,CONN3=cable_connector,CONN4=cable_connector --exclude-pads CONN3:MT1,CONN3:MT2,CONN4:MT1,CONN4:MT2 --output source_file/EXACT_PART_ID/reference/cad_summary.yaml
+python tools/i2c_eagle.py parts/EXACT_PART_ID/source/reference/carrier.brd --connectors JP1,JP2,CONN3,CONN4 --connector-kinds JP1=header,JP2=header,CONN3=cable_connector,CONN4=cable_connector --exclude-pads CONN3:MT1,CONN3:MT2,CONN4:MT1,CONN4:MT2 --output parts/EXACT_PART_ID/source/reference/cad_summary.yaml
 ```
 
 The example connector names and excluded pad names belong to one pilot and must

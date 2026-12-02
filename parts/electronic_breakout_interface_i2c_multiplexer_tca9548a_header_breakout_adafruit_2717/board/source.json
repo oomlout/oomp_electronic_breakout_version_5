@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717/source/mounting_evidence/Adafruit_TCA9548A.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-TCA9548A-I2C-Multiplexer-PCB/c5bdfe4c8e860cee7400539d6e45a235da7afcd2/Adafruit%20TCA9548A.brd",
+  "sha256": "30daff5274a01c51231acf7d136e7b2792a78b3eded8966ac974686c0959cb44",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "180627ab3a6c6bcd74c9ffcee775ab48b10f66c200d9349c65ed82f1bf068044",
+  "graphics_moved_to_comments": 8,
+  "scope": "PCB layout only"
+}

@@ -1,0 +1,11 @@
+{
+  "source": "parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/source/mounting_evidence/Hardware_ADXL345_Breakout.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/ADXL345_Breakout/8e83a624bcaea0a3071885c58634b56fbefa346d/Hardware/ADXL345_Breakout.brd",
+  "sha256": "c24922728d0d5e47a2ae2fc88ac5c1f9433176839e0dfac97392f58ebb3ae5ba",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "c1ffbb252bec1aa6a12707f7c43730c7fea8dd3626887bb94a870fceb47e063f",
+  "graphics_moved_to_comments": 710,
+  "restored_restrict_rectangles": 2,
+  "scope": "PCB layout only"
+}

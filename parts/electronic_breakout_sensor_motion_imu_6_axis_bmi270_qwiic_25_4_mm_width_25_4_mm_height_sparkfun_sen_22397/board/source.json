@@ -1,0 +1,11 @@
+{
+  "source": "parts/electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397/source/mounting_evidence/SparkFun_Qwiic_6DoF_BMI270.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_6DoF_BMI270/c8bb01b27e91e4985eb9d526cc59eb7421a08bbb/Hardware/Qwiic%201x1/SparkFun_Qwiic_6DoF_BMI270.brd",
+  "sha256": "4d7569ad9558a76de209c9a853295248b66b5ec590fc141a0fe9db1bcd612912",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "a45fc0fc8eb9482c0753c4c36ed20d170d59ebfe7731c0f70dffb52eb8fe4743",
+  "graphics_moved_to_comments": 41,
+  "restored_restrict_rectangles": 2,
+  "scope": "PCB layout only"
+}

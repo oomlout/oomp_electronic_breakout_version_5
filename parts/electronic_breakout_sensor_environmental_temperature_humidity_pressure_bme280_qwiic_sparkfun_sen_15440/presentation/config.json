@@ -3,7 +3,7 @@
   "sources": [
     {
       "label": "Mounting evidence",
-      "url": "../../source_file/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/mounting.yaml"
+      "url": "../../parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/source/mounting.yaml"
     },
     {
       "label": "SCAD",

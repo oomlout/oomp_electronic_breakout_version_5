@@ -200,7 +200,7 @@ mounting_research:
     x_mm: 7.62
     y_mm: 5.08
   record_sha256: 299ebba2e6dc5cce29256f391933395db3a85a4eaf5efdfcb4f1260ba0368981
-  research_file: source_file/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/mounting.yaml
+  research_file: parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 563391
@@ -462,7 +462,7 @@ oomlout_ai_roboclick_1:
           x_mm: 7.62
           y_mm: 5.08
         record_sha256: 299ebba2e6dc5cce29256f391933395db3a85a4eaf5efdfcb4f1260ba0368981
-        research_file: source_file/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/mounting.yaml
+        research_file: parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 563391
@@ -1967,7 +1967,7 @@ thing:
       x_mm: 7.62
       y_mm: 5.08
     record_sha256: 299ebba2e6dc5cce29256f391933395db3a85a4eaf5efdfcb4f1260ba0368981
-    research_file: source_file/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/mounting.yaml
+    research_file: parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 563391
@@ -2231,7 +2231,7 @@ thing:
             x_mm: 7.62
             y_mm: 5.08
           record_sha256: 299ebba2e6dc5cce29256f391933395db3a85a4eaf5efdfcb4f1260ba0368981
-          research_file: source_file/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/mounting.yaml
+          research_file: parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 563391

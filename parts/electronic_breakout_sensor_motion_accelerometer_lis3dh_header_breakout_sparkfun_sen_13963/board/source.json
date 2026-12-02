@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/source/mounting_evidence/SparkFun_LIS3DH-Breakout.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/LIS3DH_Breakout/a57ba3b3d98e85724a43635a34a181869db26e82/Hardware/SparkFun_LIS3DH-Breakout.brd",
+  "sha256": "dbb8693c545a98e21b53b401b2a105d8f26fa58efb095179618de399185d22a5",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "a095ed20a91a35cac28f060804408bca9397181606261005bd5f7b433a6a9415",
+  "graphics_moved_to_comments": 18,
+  "scope": "PCB layout only"
+}

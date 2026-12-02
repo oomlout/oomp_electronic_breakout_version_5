@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/source/mounting_evidence/Qwiic_Twist.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/Qwiic_Twist/f9bbde3fad9b549a7cbdb31b192a003f8ffae182/Hardware/Qwiic%20Twist.brd",
+  "sha256": "dfed45e9931decad58f1f23342074318c8881930a878545e39d298638c7c0551",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "727fc9e745447dab55bf96f72a7d5092b96d1e8cdb83c5c1cc25915d07b256ea",
+  "graphics_moved_to_comments": 31,
+  "scope": "PCB layout only"
+}

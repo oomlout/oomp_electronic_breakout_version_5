@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/source/reference/Adafruit HUZZAH32 ESP32 Feather.brd",
+  "url": "https://raw.githubusercontent.com/adafruit/Adafruit-HUZZAH32-ESP32-Feather-PCB/master/Adafruit%20HUZZAH32%20ESP32%20Feather.brd",
+  "sha256": "992bffd6f20cd5fb8087a5008e6154a038db17f7a3e3fe9dad4bcff48adc0200",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "f6d0ffc9207bd8f960530ee057aac8a251530a64eb0f10903e0ae85d9bc0cbd3",
+  "graphics_moved_to_comments": 28,
+  "scope": "PCB layout only"
+}

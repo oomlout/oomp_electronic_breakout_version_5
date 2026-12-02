@@ -455,7 +455,7 @@ mounting_research:
     x_mm: -8.89
     y_mm: 22.86
   record_sha256: 8973b1192d95b7d589cf5b22f95d0e733df3493a49a531561da1a72cddd80262
-  research_file: source_file/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/mounting.yaml
+  research_file: parts/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 444799
@@ -1024,7 +1024,7 @@ oomlout_ai_roboclick_1:
           x_mm: -8.89
           y_mm: 22.86
         record_sha256: 8973b1192d95b7d589cf5b22f95d0e733df3493a49a531561da1a72cddd80262
-        research_file: source_file/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/mounting.yaml
+        research_file: parts/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 444799
@@ -6670,7 +6670,7 @@ thing:
       x_mm: -8.89
       y_mm: 22.86
     record_sha256: 8973b1192d95b7d589cf5b22f95d0e733df3493a49a531561da1a72cddd80262
-    research_file: source_file/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/mounting.yaml
+    research_file: parts/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 444799
@@ -7242,7 +7242,7 @@ thing:
             x_mm: -8.89
             y_mm: 22.86
           record_sha256: 8973b1192d95b7d589cf5b22f95d0e733df3493a49a531561da1a72cddd80262
-          research_file: source_file/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/mounting.yaml
+          research_file: parts/electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 444799

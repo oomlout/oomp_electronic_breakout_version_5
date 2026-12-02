@@ -1,0 +1,10 @@
+{
+  "source": "parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/source/reference/qwiic_bme280.brd",
+  "url": "https://raw.githubusercontent.com/sparkfun/Qwiic_Atmospheric_Sensor_Breakout_BME280/69d2067e2999ea92fe713dfb745f2955c7e2953a/Hardware/Qwiic_Atmospheric_Sensor.brd",
+  "sha256": "4b34fb80307cfd8d4008901a69409346b4d8c301a6afd522ce289ca682187e7c",
+  "format": "Eagle XML",
+  "kicad_version": "10.0.6",
+  "pcb_sha256": "df9a381449a77d67dea9bd6cecda43c64041caf053476192d41f0822fd8e4da1",
+  "graphics_moved_to_comments": 26,
+  "scope": "PCB layout only"
+}

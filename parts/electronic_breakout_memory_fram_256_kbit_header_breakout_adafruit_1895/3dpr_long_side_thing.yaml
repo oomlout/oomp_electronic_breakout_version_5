@@ -201,7 +201,7 @@ mounting_research:
     x_mm: 7.62
     y_mm: 5.08
   record_sha256: d41c228a5e1cee31ad40e40b3b25615960b13793e564a117dcb083119c2bb00d
-  research_file: source_file/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/mounting.yaml
+  research_file: parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 85213
@@ -446,7 +446,7 @@ oomlout_ai_roboclick_1:
           x_mm: 7.62
           y_mm: 5.08
         record_sha256: d41c228a5e1cee31ad40e40b3b25615960b13793e564a117dcb083119c2bb00d
-        research_file: source_file/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/mounting.yaml
+        research_file: parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 85213
@@ -1801,7 +1801,7 @@ thing:
       x_mm: 7.62
       y_mm: 5.08
     record_sha256: d41c228a5e1cee31ad40e40b3b25615960b13793e564a117dcb083119c2bb00d
-    research_file: source_file/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/mounting.yaml
+    research_file: parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 85213
@@ -2051,7 +2051,7 @@ thing:
             x_mm: 7.62
             y_mm: 5.08
           record_sha256: d41c228a5e1cee31ad40e40b3b25615960b13793e564a117dcb083119c2bb00d
-          research_file: source_file/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/mounting.yaml
+          research_file: parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 85213

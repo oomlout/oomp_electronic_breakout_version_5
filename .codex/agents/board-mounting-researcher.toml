@@ -4,7 +4,7 @@ model = "gpt-6-luna"
 model_reasoning_effort = "high"
 developer_instructions = """
 Read MOUNTING_RESEARCH.md, then follow its one-board checklist exactly.
-You own only your assigned board's source_file/<id>/mounting* files and new
+You own only your assigned board's parts/<id>/source/mounting* files and new
 mechanical evidence, plus its generated entry in working_oomp_populate_mounting_data.py
 through the promote command and its targeted generated parts/parts_source output.
 You are not alone in the codebase: preserve others' changes. Do not edit existing

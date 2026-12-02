@@ -481,7 +481,7 @@ mounting_research:
     x_mm: -8.89
     y_mm: 22.86
   record_sha256: cbdff2697ecf5171347bb0cd29c2c61868bc1dd2ff27c1c4ac22cc6aceb16236
-  research_file: source_file/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/mounting.yaml
+  research_file: parts/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/source/mounting.yaml
   reviewed_by: gpt-6-luna
   sources:
   - bytes: 2149359
@@ -1161,7 +1161,7 @@ oomlout_ai_roboclick_1:
           x_mm: -8.89
           y_mm: 22.86
         record_sha256: cbdff2697ecf5171347bb0cd29c2c61868bc1dd2ff27c1c4ac22cc6aceb16236
-        research_file: source_file/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/mounting.yaml
+        research_file: parts/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/source/mounting.yaml
         reviewed_by: gpt-6-luna
         sources:
         - bytes: 2149359
@@ -9100,7 +9100,7 @@ thing:
       x_mm: -8.89
       y_mm: 22.86
     record_sha256: cbdff2697ecf5171347bb0cd29c2c61868bc1dd2ff27c1c4ac22cc6aceb16236
-    research_file: source_file/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/mounting.yaml
+    research_file: parts/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/source/mounting.yaml
     reviewed_by: gpt-6-luna
     sources:
     - bytes: 2149359
@@ -9782,7 +9782,7 @@ thing:
             x_mm: -8.89
             y_mm: 22.86
           record_sha256: cbdff2697ecf5171347bb0cd29c2c61868bc1dd2ff27c1c4ac22cc6aceb16236
-          research_file: source_file/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/mounting.yaml
+          research_file: parts/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/source/mounting.yaml
           reviewed_by: gpt-6-luna
           sources:
           - bytes: 2149359

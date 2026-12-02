@@ -11,6 +11,11 @@ from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
+if __package__:
+    from .board_research_paths import capture_path
+else:
+    from board_research_paths import capture_path
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -41,9 +46,9 @@ def collect(**kwargs):
         "tables": tables,
         "links": links,
     }
-    folder = ROOT / "research" / "microcontrollers"
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / (key + ".json")).write_text(json.dumps(item, indent=4) + "\n", encoding="utf-8")
+    page = capture_path(root=ROOT, relative=key + ".json")
+    page.parent.mkdir(parents=True, exist_ok=True)
+    page.write_text(json.dumps(item, indent=4) + "\n", encoding="utf-8")
     return key, len(tables), len(links)
 
 

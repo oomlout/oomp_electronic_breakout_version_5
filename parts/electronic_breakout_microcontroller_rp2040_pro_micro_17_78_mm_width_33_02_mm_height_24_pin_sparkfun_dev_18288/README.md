@@ -1,337 +1,65 @@
 <!-- oomp-documentation:start -->
-# Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width 33 02 Mm Height 24 Pin Sparkfun Dev 18288
+# SparkFun Pro Micro RP2040
 
-## Summary
+![SparkFun Pro Micro RP2040](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/board/board.webp)
 
-OOMP catalogue record for Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width 33 02 Mm Height 24 Pin Sparkfun Dev 18288. Use the metadata to identify this variant and the part folder to inspect its available assets.
+Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours are illustrative.
 
-![Catalogue preview of Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width 33 02 Mm Height 24 Pin Sparkfun Dev 18288](3dpr_presentation.png)
+This catalogue ID shares a manufacturer order code with the [researched board record](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/).
 
-Catalogue illustration; consult the source dimensions and datasheet for specification.
-
-## Details
-
-**OOMP folder ID:** `electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288`
-
-[Catalogue](../../README.md) · [Part metadata](working.yaml)
-
-| Field | Value |
+| Board detail | Value |
 | --- | --- |
-| id | electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288 |
-| md5_6 | e9321d |
-| md5_6_alpha | 93k7x |
-| oomp_key | oomp_electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288 |
-| taxonomy_1 | electronic |
-| taxonomy_2 | breakout |
-| taxonomy_3 | microcontroller |
-| taxonomy_4 | rp2040 |
-| taxonomy_5 | pro_micro |
-| taxonomy_6 | 17_78_mm_width_33_02_mm_height_24_pin |
-| taxonomy_14 | sparkfun_dev |
-| taxonomy_15 | 18288 |
+| Manufacturer | sparkfun |
+| Order code | dev_18288 |
+| PCB envelope | 17.78 × 33.02 mm |
+| Mounting evidence | none shown in captured manufacturer sources |
 
-<details>
-<summary>Full part metadata</summary>
+## Hardware sources
 
-```yaml
-bip_39_2_word_array:
-- truck
-- movie
-bip_39_2_word_no_space: truckmovie
-bip_39_2_word_space: truck movie
-bip_39_2_word_underscore: truck_movie
-bip_39_3_word_array:
-- truck
-- movie
-- grief
-bip_39_3_word_no_space: truckmoviegrief
-bip_39_3_word_space: truck movie grief
-bip_39_3_word_underscore: truck_movie_grief
-bip_39_full_array:
-- truck
-- movie
-- grief
-- exotic
-- improve
-- kidney
-- photo
-- spread
-- cream
-- patch
-- cradle
-- essay
-bip_39_full_no_space: truckmoviegriefexoticimprovekidneyphotospreadcreampatchcradleessay
-bip_39_full_space: truck movie grief exotic improve kidney photo spread cream patch
-  cradle essay
-bip_39_full_underscore: truck_movie_grief_exotic_improve_kidney_photo_spread_cream_patch_cradle_essay
-breakout_description: 17_78_mm_width_33_02_mm_height_24_pin
-breakout_pcb_height: 33.02
-breakout_pcb_width: 17.78
-directory: parts/electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-id: electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-id_no_class: electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-id_no_size: electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-id_no_type: electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-manufacturer: sparkfun_dev
-md5: e9321d9a280720f4e8ee9832f418c7a6
-md5_10: e9321d9a28
-md5_10_upper: E9321D9A28
-md5_5: e9321
-md5_5_upper: E9321
-md5_6: e9321d
-md5_6_alpha: 93k7x
-md5_6_alpha_upper: 93K7X
-md5_6_upper: E9321D
-name: Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width 33 02 Mm
-  Height 24 Pin Sparkfun Dev 18288
-name_no_class: Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width
-  33 02 Mm Height 24 Pin Sparkfun Dev 18288
-name_no_size: Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width
-  33 02 Mm Height 24 Pin Sparkfun Dev 18288
-name_no_type: Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width
-  33 02 Mm Height 24 Pin Sparkfun Dev 18288
-name_proper: Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width 33
-  02 Mm Height 24 Pin Sparkfun Dev 18288
-name_space: electronic breakout microcontroller rp2040 pro micro 17 78 mm width 33
-  02 mm height 24 pin sparkfun dev 18288
-name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 PRO MICRO 17 78 MM WIDTH 33
-  02 MM HEIGHT 24 PIN SPARKFUN DEV 18288
-oobb_details: []
-oomlout_ai_roboclick_1:
-  action_name: step_0_jinja_template_label_oomp.svg
-  actions:
-  - command: text_jinja_template
-    convert_to_pdf: false
-    convert_to_png: false
-    dict_data:
-      breakout_description: 17_78_mm_width_33_02_mm_height_24_pin
-      breakout_pcb_height: 33.02
-      breakout_pcb_width: 17.78
-      directory: parts\electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-      manufacturer: sparkfun_dev
-      name: electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-      name_proper: Electronic Breakout Microcontroller Rp2040 Pro Micro 17 78 Mm Width
-        33 02 Mm Height 24 Pin Sparkfun Dev 18288
-      name_space: electronic breakout microcontroller rp2040 pro micro 17 78 mm width
-        33 02 mm height 24 pin sparkfun dev 18288
-      name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER RP2040 PRO MICRO 17 78 MM WIDTH
-        33 02 MM HEIGHT 24 PIN SPARKFUN DEV 18288
-      oobb_details: []
-      part_number: '18288'
-      taxonomy_1: electronic
-      taxonomy_10: ''
-      taxonomy_11: ''
-      taxonomy_12: ''
-      taxonomy_13: ''
-      taxonomy_14: sparkfun_dev
-      taxonomy_15: '18288'
-      taxonomy_2: breakout
-      taxonomy_3: microcontroller
-      taxonomy_4: rp2040
-      taxonomy_5: pro_micro
-      taxonomy_6: 17_78_mm_width_33_02_mm_height_24_pin
-      taxonomy_7: ''
-      taxonomy_8: ''
-      taxonomy_9: ''
-      type_1: microcontroller
-      type_2: rp2040
-      type_3: pro_micro
-      url_chat: ''
-    dict_data_files: {}
-    dict_data_files_exists: {}
-    file_output: label_oomp.svg
-    file_template: C:\gh\oomp_electronic_breakout_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
-    search_and_replace: []
-  file_test: label_oomp.pdf
-  retries_until_complete: 0
-oomp_key: oomp_electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288
-part_number: '18288'
-taxonomy_1: electronic
-taxonomy_10: ''
-taxonomy_11: ''
-taxonomy_12: ''
-taxonomy_13: ''
-taxonomy_14: sparkfun_dev
-taxonomy_14_capital: Sparkfun Dev
-taxonomy_14_first_letter: s
-taxonomy_14_first_letter_upper: S
-taxonomy_14_length_1: s
-taxonomy_14_length_2: sp
-taxonomy_14_length_3: spa
-taxonomy_14_length_4: spar
-taxonomy_14_length_5: spark
-taxonomy_14_upper: SPARKFUN_DEV
-taxonomy_14_upper_length_1: S
-taxonomy_14_upper_length_2: SP
-taxonomy_14_upper_length_3: SPA
-taxonomy_14_upper_length_4: SPAR
-taxonomy_14_upper_length_5: SPARK
-taxonomy_15: '18288'
-taxonomy_15_capital: '18288'
-taxonomy_15_first_letter: '1'
-taxonomy_15_first_letter_upper: '1'
-taxonomy_15_length_1: '1'
-taxonomy_15_length_2: '18'
-taxonomy_15_length_3: '182'
-taxonomy_15_length_4: '1828'
-taxonomy_15_length_5: '18288'
-taxonomy_15_upper: '18288'
-taxonomy_15_upper_length_1: '1'
-taxonomy_15_upper_length_2: '18'
-taxonomy_15_upper_length_3: '182'
-taxonomy_15_upper_length_4: '1828'
-taxonomy_15_upper_length_5: '18288'
-taxonomy_1_capital: Electronic
-taxonomy_1_first_letter: e
-taxonomy_1_first_letter_upper: E
-taxonomy_1_length_1: e
-taxonomy_1_length_2: el
-taxonomy_1_length_3: ele
-taxonomy_1_length_4: elec
-taxonomy_1_length_5: elect
-taxonomy_1_upper: ELECTRONIC
-taxonomy_1_upper_length_1: E
-taxonomy_1_upper_length_2: EL
-taxonomy_1_upper_length_3: ELE
-taxonomy_1_upper_length_4: ELEC
-taxonomy_1_upper_length_5: ELECT
-taxonomy_2: breakout
-taxonomy_2_capital: Breakout
-taxonomy_2_first_letter: b
-taxonomy_2_first_letter_upper: B
-taxonomy_2_length_1: b
-taxonomy_2_length_2: br
-taxonomy_2_length_3: bre
-taxonomy_2_length_4: brea
-taxonomy_2_length_5: break
-taxonomy_2_upper: BREAKOUT
-taxonomy_2_upper_length_1: B
-taxonomy_2_upper_length_2: BR
-taxonomy_2_upper_length_3: BRE
-taxonomy_2_upper_length_4: BREA
-taxonomy_2_upper_length_5: BREAK
-taxonomy_3: microcontroller
-taxonomy_3_capital: Microcontroller
-taxonomy_3_first_letter: m
-taxonomy_3_first_letter_upper: M
-taxonomy_3_length_1: m
-taxonomy_3_length_2: mi
-taxonomy_3_length_3: mic
-taxonomy_3_length_4: micr
-taxonomy_3_length_5: micro
-taxonomy_3_upper: MICROCONTROLLER
-taxonomy_3_upper_length_1: M
-taxonomy_3_upper_length_2: MI
-taxonomy_3_upper_length_3: MIC
-taxonomy_3_upper_length_4: MICR
-taxonomy_3_upper_length_5: MICRO
-taxonomy_4: rp2040
-taxonomy_4_capital: Rp2040
-taxonomy_4_first_letter: r
-taxonomy_4_first_letter_upper: R
-taxonomy_4_length_1: r
-taxonomy_4_length_2: rp
-taxonomy_4_length_3: rp2
-taxonomy_4_length_4: rp20
-taxonomy_4_length_5: rp204
-taxonomy_4_upper: RP2040
-taxonomy_4_upper_length_1: R
-taxonomy_4_upper_length_2: RP
-taxonomy_4_upper_length_3: RP2
-taxonomy_4_upper_length_4: RP20
-taxonomy_4_upper_length_5: RP204
-taxonomy_5: pro_micro
-taxonomy_5_capital: Pro Micro
-taxonomy_5_first_letter: p
-taxonomy_5_first_letter_upper: P
-taxonomy_5_length_1: p
-taxonomy_5_length_2: pr
-taxonomy_5_length_3: pro
-taxonomy_5_length_4: pro_
-taxonomy_5_length_5: pro_m
-taxonomy_5_upper: PRO_MICRO
-taxonomy_5_upper_length_1: P
-taxonomy_5_upper_length_2: PR
-taxonomy_5_upper_length_3: PRO
-taxonomy_5_upper_length_4: PRO_
-taxonomy_5_upper_length_5: PRO_M
-taxonomy_6: 17_78_mm_width_33_02_mm_height_24_pin
-taxonomy_6_capital: 17.78 mm Width 33 02 mm Height 24 Pin
-taxonomy_6_first_letter: '1'
-taxonomy_6_first_letter_upper: '1'
-taxonomy_6_length_1: '1'
-taxonomy_6_length_2: '17'
-taxonomy_6_length_3: '17_'
-taxonomy_6_length_4: '17_7'
-taxonomy_6_length_5: '17_78'
-taxonomy_6_upper: 17_78_MM_WIDTH_33_02_MM_HEIGHT_24_PIN
-taxonomy_6_upper_length_1: '1'
-taxonomy_6_upper_length_2: '17'
-taxonomy_6_upper_length_3: '17_'
-taxonomy_6_upper_length_4: '17_7'
-taxonomy_6_upper_length_5: '17_78'
-taxonomy_7: ''
-taxonomy_8: ''
-taxonomy_9: ''
-type_1: microcontroller
-type_2: rp2040
-type_3: pro_micro
-url_chat: ''
-```
+[Open the native KiCad PCB](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/board/board.kicad_pcb) · [Source checksum and import record](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/board/source.json)
+
+The import record lists the layer repairs applied to this layout.
+
+| Source | Files |
+| --- | --- |
+| PCB layout · board.brd | [Upstream](https://raw.githubusercontent.com/sparkfun/SparkFun_Pro_Micro-RP2040/main/Hardware/SparkFun_ProMicro-RP2040.brd) · [Archived file](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/source/reference/board.brd) |
+| Hardware repository at the recorded revision | [Upstream](https://github.com/sparkfun/SparkFun_Pro_Micro-RP2040/tree/main) |
+| Schematic · schematic | [Upstream](https://raw.githubusercontent.com/sparkfun/SparkFun_Pro_Micro-RP2040/main/Hardware/SparkFun_ProMicro-RP2040.sch) · [Archived file](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/source/reference/schematic.sch) |
+| Product | [Upstream](https://www.sparkfun.com/sparkfun-pro-micro-rp2040.html) |
+| Hardware source · cad 17717 | [Upstream](https://raw.githubusercontent.com/sparkfun/SparkFun_Pro_Micro-RP2040/6d461a6c0654f616d3c3a9033668a68160f70fcb/Hardware/SparkFun_ProMicro-RP2040.brd) · [Archived file](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/source/reference/board.brd) |
+| Drawing | [Upstream](https://cdn.sparkfun.com/assets/learn_tutorials/1/5/6/0/SparkFun_Pro_Micro_RP2040_Board_Dimensions.png) · [Archived file](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/source/mounting_evidence/sparkfun_board_dimensions.png) |
+| Repo readme | [Upstream](https://raw.githubusercontent.com/sparkfun/SparkFun_Pro_Micro-RP2040/6d461a6c0654f616d3c3a9033668a68160f70fcb/README.md) · [Archived file](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/source/mounting_evidence/repository_README.md) |
+
+[Revision evidence and research notes](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/source/mounting.yaml)
+
+### Electronic project archive
+
+The saved Eagle layout matches this board after line-ending normalization.
+
+[Project files](https://github.com/oomlout/oomp_electronic_project_version_5/tree/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current) · [KiCad schematic](https://github.com/oomlout/oomp_electronic_project_version_5/blob/44ee412ee5f3708f166e2a58b3380410dedfe43d/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/data/kicad_file.kicad_sch) · [Interactive board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/board_explorer.html)
+
+## Local asset files
+
+<details><summary>31 files in this part</summary>
+
+Shared hardware files are indexed on the [researched board page](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/README.md#local-asset-files).
+
+- [legacy_navigation/](legacy_navigation/) · 1 files · Distinct files preserved from the former navigation copies
+- [presentation/](presentation/) · 10 files · Images and descriptions of this part
+
+Files at the top of this part folder
+
+[3dpr.png](3dpr.png) · [3dpr.scad](3dpr.scad) · [3dpr_long_side.scad](3dpr_long_side.scad) · [3dpr_long_side_presentation.png](3dpr_long_side_presentation.png) · [3dpr_presentation.png](3dpr_presentation.png) · [3dpr_short_sides.scad](3dpr_short_sides.scad) · [3dpr_short_sides_presentation.png](3dpr_short_sides_presentation.png) · [label_oomp.svg](label_oomp.svg) · [mounting_variants.json](mounting_variants.json) · [thing.yaml](thing.yaml) · [working.yaml](working.yaml) · [working_oobb.png](working_oobb.png) · [working_oobb.scad](working_oobb.scad) · [working_oobb.yaml](working_oobb.yaml) · [working_oobb_long_side.scad](working_oobb_long_side.scad) · [working_oobb_long_side_presentation.png](working_oobb_long_side_presentation.png) · [working_oobb_presentation.png](working_oobb_presentation.png) · [working_oobb_short_sides.scad](working_oobb_short_sides.scad) · [working_oobb_short_sides_presentation.png](working_oobb_short_sides_presentation.png) · [working_oobb_thing.yaml](working_oobb_thing.yaml)
 
 </details>
 
-## Parts
-
-[Open the canonical part folder](./) for the files available for this variant. Alternative model formats describe the same record; they are not extra components.
-
-## Assembly
-
-No assembly procedure is inferred from this catalogue record. Use any retained technical notes and the original manufacturer documentation for installation details.
+[Board catalogue](../../README.md) · [Part record](working.yaml) · [Hardware archive](../electronic_breakout_microcontroller_rp2040_pro_micro_without_headers_17_78_mm_width_33_02_mm_height_sparkfun_dev_18288/source/)
 <!-- oomp-documentation:end -->
 
-<details>
-<summary>Existing technical notes</summary>
 
-<!-- oobb-presentation:start -->
-# Sparkfun Dev RP2040 pro micro
 
-AI-generated images and instructions. Errors possible.
+<!-- oobb-breakout-holder:start -->
+## OOBB holder
 
-![AI-generated CAD renders of Sparkfun Dev RP2040 pro micro mounting plates](presentation/images/standard-layouts.png)
-
-Mounting plates for the listed board. Board not shown.
-
-M6: Ø6.5 mm holes, Ø13 mm head/nut clearance, 15 mm pitch.
-
-## Parts
-
-One board and one plate. Choose a plate variant.
-
-| Part | Type | Specification | Qty | MD5 alpha |
-| --- | --- | --- | ---: | --- |
-| [Standard — Full wrap](3dpr.stl) | Printed | 59 × 73.98 × 3 mm | 1 | — |
-| [Standard — Two short sides](3dpr_short_sides.stl) | Printed | 29 × 73.98 × 3 mm | 1 | — |
-| [Standard — One long side](3dpr_long_side.stl) | Printed | 44 × 43.98 × 3 mm | 1 | — |
-| [Wire-holder — Full wrap](working_oobb.stl) | Printed | 59 × 73.98 × 3 mm | 1 | — |
-| [Wire-holder — Two short sides](working_oobb_short_sides.stl) | Printed | 44 × 73.98 × 3 mm | 1 | — |
-| [Wire-holder — One long side](working_oobb_long_side.stl) | Printed | 44 × 58.98 × 3 mm | 1 | — |
-| [Sparkfun Dev RP2040 pro micro](working.yaml) | Hardware | 17.78 × 33.02 mm | 1 | [93k7x](working.yaml) |
-
-## Wire-holder plates
-
-![AI-generated CAD renders of wire-holder plate layouts](presentation/images/wire-holder-layouts.png)
-
-## Installation
-
-Select a plate and download its STL. Board fixing hardware is not specified in this record.
-
-## Files
-
-[Catalogue record](working.yaml) · [Render sources](presentation/manifest.json)
-<!-- oobb-presentation:end -->
-
-</details>
+[OOBB holder status](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pro_micro_17_78_mm_width_33_02_mm_height_24_pin_sparkfun_dev_18288) · The source has no usable mounting-hole pattern.
+<!-- oobb-breakout-holder:end -->

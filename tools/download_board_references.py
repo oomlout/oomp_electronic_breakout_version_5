@@ -7,7 +7,12 @@ from pathlib import Path
 
 import requests
 
-ROOT = Path(__file__).resolve().parents[1] / "research" / "microcontrollers"
+if __package__:
+    from .board_research_paths import capture_path, locations
+else:
+    from board_research_paths import capture_path, locations
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def fetch(**kwargs):
@@ -27,7 +32,10 @@ def fetch(**kwargs):
 
 def main(**kwargs):
     jobs = {}
-    for path in ROOT.glob("*.json"):
+    for key in sorted(locations(root=ROOT)):
+        if "/" in key or not key.endswith(".json"):
+            continue
+        path = capture_path(root=ROOT, relative=key)
         page = json.loads(path.read_text(encoding="utf-8"))
         if "links" not in page:
             continue
@@ -35,7 +43,7 @@ def main(**kwargs):
             url = link["url"]
             title = link["title"].lower()
             if url.lower().endswith((".pdf", ".dxf", ".zip")) and any(word in title for word in ("dimension", "schematic", "kicad", "bottom pad")):
-                destination = ROOT / path.stem / (url.split("/")[-1].replace("%20", " ").replace("&", "_"))
+                destination = capture_path(root=ROOT, relative=path.stem) / (url.split("/")[-1].replace("%20", " ").replace("&", "_"))
                 jobs[url] = destination
     repositories = {}
     repositories["qtpy_c3"] = "Adafruit-QT-Py-ESP32-C3-PCB"
@@ -47,7 +55,7 @@ def main(**kwargs):
         response.raise_for_status()
         for item in response.json():
             if item["name"].endswith((".brd", ".sch")):
-                jobs[item["download_url"]] = ROOT / key / item["name"]
+                jobs[item["download_url"]] = capture_path(root=ROOT, relative=key) / item["name"]
     results = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         futures = []
@@ -60,7 +68,7 @@ def main(**kwargs):
                 print(result["local_file"])
             except Exception as error:
                 print(type(error).__name__, str(error))
-    (ROOT / "downloads.json").write_text(json.dumps(results, indent=4) + "\n", encoding="utf-8")
+    (ROOT / "research/microcontrollers/downloads.json").write_text(json.dumps(results, indent=4) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
